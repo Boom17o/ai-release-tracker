@@ -22,6 +22,12 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Run scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # 選填：不寫就用 fetch_updates.py 裡的預設值（gemini-3.5-flash-lite、單次最多 25 則）
+          # GEMINI_MODEL: gemini-helium
+          # GEMINI_THINKING_LEVEL: low
+          # MAX_AI_ITEMS: 25
         run: python fetch_updates.py
 
       - name: Commit data.json
