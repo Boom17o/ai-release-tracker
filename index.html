@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Release Notes 追蹤看板</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen p-6">
+  <div class="max-w-5xl mx-auto">
+    <header class="mb-6 flex flex-col md:flex-row md:items-end md:justify-between gap-2">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">AI Release Notes 追蹤看板</h1>
+        <p class="text-sm text-slate-400">自動彙整 Microsoft / Google / Anthropic / OpenAI 官方更新</p>
+      </div>
+      <div id="updatedAt" class="text-xs text-slate-400">載入中...</div>
+    </header>
+
+    <div class="flex flex-col sm:flex-row gap-3 mb-6">
+      <input id="searchInput" type="text" placeholder="搜尋關鍵字（例如：Copilot、Gemini、Claude）..."
+        class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-sky-500" />
+      <select id="vendorFilter"
+        class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-sky-500">
+        <option value="">全部廠商</option>
+      </select>
+    </div>
+
+    <div id="list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+  </div>
+
+  <script>
+    let allItems = [];
+
+    async function init() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        const data = await res.json();
+        document.getElementById('updatedAt').textContent = '最後更新：' + (data.updated_at || '尚未執行');
+        allItems = data.items || [];
+
+        const vendors = [...new Set(allItems.map(i => i.vendor))];
+        const select = document.getElementById('vendorFilter');
+        vendors.forEach(v => {
+          const opt = document.createElement('option');
+          opt.value = v;
+          opt.textContent = v;
+          select.appendChild(opt);
+        });
+
+        render();
+      } catch (e) {
+        document.getElementById('list').innerHTML =
+          '<p class="text-slate-400 text-sm">尚無 data.json，請先到 GitHub Actions 手動執行一次 update.yml。</p>';
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const v = document.getElementById('vendorFilter').value;
+      const filtered = allItems.filter(item => {
+        const matchVendor = !v || item.vendor === v;
+        const matchText = !q || (item.title + ' ' + item.source + ' ' + item.vendor).toLowerCase().includes(q);
+        return matchVendor && matchText;
+      });
+
+      const container = document.getElementById('list');
+      if (filtered.length === 0) {
+        container.innerHTML = '<p class="text-slate-400 text-sm">找不到符合條件的更新。</p>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => `
+        <a href="${item.url}" target="_blank" rel="noopener"
+          class="block bg-slate-900 border border-slate-800 hover:border-sky-500/60 rounded-xl p-4 transition">
+          <div class="flex items-center justify-between text-xs mb-2">
+            <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 font-medium">${item.vendor}</span>
+            <span class="text-slate-500">${item.fetched_at || ''}</span>
+          </div>
+          <h2 class="text-sm font-semibold text-slate-100 leading-snug mb-1">${item.title}</h2>
+          <p class="text-xs text-slate-400">${item.source}</p>
+        </a>
+      `).join('');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('vendorFilter').addEventListener('change', render);
+    init();
+  </script>
+</body>
+</html>
