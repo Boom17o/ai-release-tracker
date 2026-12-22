@@ -1,313 +1,1757 @@
 {
-  "updated_at": "2026-12-22 21:44",
+  "updated_at": "2026-12-22 23:09",
+  "total_count": 107,
   "items": [
     {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "2026 年 12 月 15 日",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 系統管理中心",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot 應用程式",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot 擴充性",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot Studio",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 SharePoint",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Outlook",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026年12月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "Enhancements",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026年11月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026 年 10 月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026 年 9 月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026 年 8 月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026 年 6 月 (正式發行)",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "2026 年 5 月",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
       "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 18, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
+      "source": "Gemini Blog",
+      "release_date": "2026-12-22",
+      "category": "文章快訊",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "highlights": [],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "fetched_at": "2026-12-22",
+      "id": "7c44de03d4e3"
     },
     {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 16, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 15, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 11, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 10, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 8, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 4, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 3, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 2, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "December 1, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "November 19, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "November 18, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "November 17, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "November 12, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Google (Gemini)",
-      "source": "AI Studio Changelog",
-      "title": "November 11, 2026",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "fetched_at": "2026-12-22"
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-21",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedr…",
+        "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement.",
+        "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them…",
+        "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedro…",
+        "On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.",
+        "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning e…",
+        "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output never matched your schema. Before you switch models, handle thi…",
+        "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to org…"
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
+      "fetched_at": "2026-12-22",
+      "id": "58cd40875aff"
     },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
-      "title": "Innovation & AI",
-      "url": "https://blog.google/products-and-platforms/products/gemini/",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-19",
+      "category": "文章快訊",
+      "title": "Introducing Gemini Helium",
+      "highlights": [],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "fetched_at": "2026-12-22",
+      "id": "6229ea28661a"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-18",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Helium (gemini-helium) generally available (GA): Released",
+        "Gemini Helium (gemini-helium) on both",
+        "the free and paid tiers in Google AI Studio and the Gemini API (across both",
+        "the Interactions API and generateContent). Succeeding gemini-4-hydrogen,",
+        "Helium delivers best-in-class intelligence with speed and efficiency for",
+        "high-volume workloads, parallel subagents, computer use, coding, and complex",
+        "everyday tasks. It provides a unified 1M-token context window (with a 64K-token per-request",
+        "default), five configurable"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
+      "fetched_at": "2026-12-22",
+      "id": "31a15c69712d"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-18",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images fro…",
+        "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API…",
+        "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served…",
+        "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools.",
+        "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors.",
+        "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+      "fetched_at": "2026-12-22",
+      "id": "c91fe51fd0ef"
     },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
-      "title": "Products & platforms",
-      "url": "https://blog.google/products-and-platforms/products/gemini/",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-18",
+      "category": "文章快訊",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "highlights": [
+        "Two people in lab coats standing at a lab bench holding lab equipment"
+      ],
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "fetched_at": "2026-12-22",
+      "id": "fdb818329143"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-17",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s available."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
+      "fetched_at": "2026-12-22",
+      "id": "efa7a72cf9e5"
     },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
-      "title": "Company news",
-      "url": "https://blog.google/products-and-platforms/products/gemini/",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-17",
+      "category": "文章快訊",
+      "title": "What artists taught us about creative tools in 2026",
+      "highlights": [
+        "Scrolling collage of various artistic works"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "fetched_at": "2026-12-22",
+      "id": "c2aac552799c"
     },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
-      "title": "Gemini App",
-      "url": "https://blog.google/products-and-platforms/products/gemini/",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-17",
+      "category": "文章快訊",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "highlights": [
+        "a text card reading \"Gemini Live 1 & Gemini Live Duplex 1\""
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "fetched_at": "2026-12-22",
+      "id": "1a90da67fa5a"
     },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
-      "title": "Gemini Models",
-      "url": "https://blog.google/products-and-platforms/products/gemini/",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-17",
+      "category": "文章快訊",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "highlights": [
+        "Gemini Titanium logo on a metallic blue background"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "fetched_at": "2026-12-22",
+      "id": "48467d02e375"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-16",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Live 1 (gemini-live-1) generally available (GA): Released",
+        "Gemini Live 1, our production real-time",
+        "conversational audio and video model on both the Free and Paid tiers. Serves",
+        "on both the Live Interactions API",
+        "(WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers",
+        "stronger multi-step tool completion, smoother spoken narration during",
+        "background reasoning, consistent voice stability across long multi-turn",
+        "sessions, 70+ languages, and over 2,000 preset voices. See"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
+      "fetched_at": "2026-12-22",
+      "id": "b158213f695a"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 21, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-16",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.",
+        "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.co…",
+        "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
+        "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app.",
+        "API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+        "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction.",
+        "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo ad…",
+        "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and ses…"
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "fetched_at": "2026-12-22",
+      "id": "cec8a78a79bb"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-16",
+      "category": "文章快訊",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "highlights": [
+        "A blue background with text reading: \"Gemini Decision 2\""
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "fetched_at": "2026-12-22",
+      "id": "62262c4bf826"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-16",
+      "category": "文章快訊",
+      "title": "A more helpful creative agent in Google Flow",
+      "highlights": [
+        "a video showing the flow launch film"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "fetched_at": "2026-12-22",
+      "id": "545757ab7ebc"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-16",
+      "category": "文章快訊",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "highlights": [
+        "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "fetched_at": "2026-12-22",
+      "id": "46c1b32a0206"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "匯報於 2026 年 12 月 2 日到 2026 年 12 月 15 日之間發行。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#december-15-2026",
+      "fetched_at": "2026-12-22",
+      "id": "26874f85cf1e"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 系統管理中心",
+      "title": "",
+      "highlights": [
+        "ServiceNow 連接器的 URL 屬性編輯功能 [Web] 先前的系統管理員必須為 ServiceNow 連接器建立新連線，才能使用 URL 自訂功能;現在他們可以編輯現有的連線並定義預設 URL。 詳細資料： 變更的內容： 系統管理員現在可以在現有 ServiceNow 連接器連線上編輯 URL 屬性，並定義預設 URL。 先前，使用 URL 自訂需要建立新的連線。 此變更減少了重新建立現有連接器組態的需求，同時維持已建立的連線設定。 為什麼： 組織在部署之後通常需…",
+        "在 ServiceNow 票證連接器中定義權限的編輯功能 [Web] 先前的系統管理員建立了一個新連線，用於使用 ServiceNow Tickets 連接器的角色型權限功能。 現在，他們可以輕鬆編輯現有連線，以根據所選資料表的角色來定義擷取權限。 詳細資料： 變更的內容： 管理員現在可以編輯現有的 ServiceNow 票證連接器連線，以定義用於擷取的選定表的角色型權限。 先前，使用角色型權限需要建立新的連線。 此更新簡化了權限管理，同時有助於維護擷取的 ServiceN…",
+        "適用於 Microsoft 365 設定檔資料的資料品質報告 [Web] 新的報告可讓組織資料系統管理員、People 系統管理員和 AI 系統管理員了解 Microsoft 365 中可用的人員屬性完整性和品質。 系統管理員可以使用這些深入解析來識別資料差距、改善屬性涵蓋範圍，並協助確保使用者和 AI 支援的體驗能夠存取準確的組織資訊。 主要優點： 監視整個組織人員設定檔屬性的健康情況和完整性。 識別可能影響使用者和 AI 體驗的缺失或不完整的組織資料。 改善 Peopl…",
+        "ServiceNow 連接器的 URL 屬性編輯功能 [Web] 先前的系統管理員必須為 ServiceNow 連接器建立新連線，才能使用 URL 自訂功能;現在他們可以編輯現有的連線並定義預設 URL。 詳細資料： 變更的內容： 系統管理員現在可以在現有 ServiceNow 連接器連線上編輯 URL 屬性，並定義預設 URL。 先前，使用 URL 自訂需要建立新的連線。 此變更減少了重新建立現有連接器組態的需求，同時維持已建立的連線設定。 為什麼： 組織在部署之後通常需要更新 URL 設定。 允許編輯現有連線可減少管理工作並簡化連接器管理。 請嘗試這樣做： 開啟 Microsoft 365 系統管理中心，並找到您的 ServiceNow 連接器連線。 編輯現有的連線，並視需要更新 URL 屬性。",
+        "在 ServiceNow 票證連接器中定義權限的編輯功能 [Web] 先前的系統管理員建立了一個新連線，用於使用 ServiceNow Tickets 連接器的角色型權限功能。 現在，他們可以輕鬆編輯現有連線，以根據所選資料表的角色來定義擷取權限。 詳細資料： 變更的內容： 管理員現在可以編輯現有的 ServiceNow 票證連接器連線，以定義用於擷取的選定表的角色型權限。 先前，使用角色型權限需要建立新的連線。 此更新簡化了權限管理，同時有助於維護擷取的 ServiceNow 票證資料的適當存取控制。 為什麼： 組織需要隨著資料存取需求的變化調整權限。 允許編輯現有連線可減少管理工作，並支援一致的安全性管理，而不需要重新建立連線。",
+        "適用於 Microsoft 365 設定檔資料的資料品質報告 [Web] 新的報告可讓組織資料系統管理員、People 系統管理員和 AI 系統管理員了解 Microsoft 365 中可用的人員屬性完整性和品質。 系統管理員可以使用這些深入解析來識別資料差距、改善屬性涵蓋範圍，並協助確保使用者和 AI 支援的體驗能夠存取準確的組織資訊。 主要優點： 監視整個組織人員設定檔屬性的健康情況和完整性。 識別可能影響使用者和 AI 體驗的缺失或不完整的組織資料。 改善 People Card 和組織總管中的可探索性和組織理解。 改善基礎人員資料的品質，協助提升 Microsoft 365 Copilot 和 Microsoft 365 Cowork 的效率。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-admin-center",
+      "fetched_at": "2026-12-22",
+      "id": "6a80a5a4e81b"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 Copilot",
+      "title": "",
+      "highlights": [
+        "研究工具輸出格式 [Web] Microsoft 365 Copilot 中的研究工具代理程式可讓使用者針對他們選擇的任何主題，無論是從工作或網頁內容，建立豐富且詳細的報告。 我們在研究工具代理程式中引進新的輸出格式，可讓使用者以其慣用的格式匯出和使用產生的報告。 用戶將能夠將他們的研究人員報告導出為 PowerPoint、PDF、信息圖或音頻概述。 我們也將更新先前現有輸出格式 （Word 和 Pages） 的 UX。 詳細資料： 變更的內容： 研究工具現在支援將產生的報…",
+        "Microsoft Edge：升級的 Copilot 新索引標籤頁面 [網頁] 透過 Copilot 建議的動作和精選的工作內容，從一個搜尋方塊搜尋、聊天和探索網路，以協助您的使用者在 Copilot 新索引標籤頁面上更快速地完成工作。 使用者將會看到升級的 Copilot 新索引標籤頁面功能和特性。 詳細資料： 變更的內容： Microsoft Edge 中的 Copilot 新索引標籤頁面現在將搜尋、聊天和網頁探索整合到單一搜尋方塊中。 它提供 Copilot 建議的動…",
+        "在 Copilot Cowork 中使用銷售技能 [Web] Dynamics 365 Sales 外掛程式預設會安裝在 Copilot Cowork 中，可協助銷售人員瞭解客戶內容、排定工作優先順序，並識別建議的後續動作。 詳細資料： 變更的內容： Copilot Cowork 現在透過預設安裝的外掛程式包含 Dynamics 365 Sales 技能。 系統管理員可控制誰可以存取 Copilot Cowork，而擁有存取權的使用者可以使用以銷售為導向的技能，而不需要手動…",
+        "使用 Sales Opportunity Agent [Web] 中的差異優先指引隨時掌握最新資訊 銷售機會代理突出顯示自上次研究更新以來最重要的變化，以便賣家可以快速了解新功能。 詳細資料： 變更的內容： 銷售商機代理程式現在包含差異區段，摘要說明自上次產生研究以來最重要的更新。 賣家可以將新資訊與先前審查過的研究區分開來，而無需手動比較報告。 該體驗還包括新識別或更新的見解的時間順序，例如客戶互動、競爭活動、市場新聞和其他相關信號。 用戶仍然可以展開完整的研究報告以獲取…",
+        "從 現場執行追蹤實際專案進度 [Web] Dynamics 365 Project Operations 現在在工作分解結構追蹤中包含核准的現場服務時間，可在啟用整合時改善專案進度、預測和排程可見性。 詳細資料： 變更的內容： 當針對專案工作擷取時間並啟用 Field Service 整合時，核准的 Field Service 時間現在有助於 Project Operations 中的 WBS) 執行度量 (任務層級工作分解結構。 包括已完成的投入量、剩餘投入量、完成百分比…",
+        "連結客戶交談，並針對帳戶、連絡人和潛在客戶建議 CRM 更新 [Web] AI 支援的資料擴充會將相關客戶電子郵件和 Teams 會議連結至支援的 CRM 記錄，並建議支援的連絡人和潛在客戶欄位的更新，並提供來源引文以供檢閱。 詳細資料： 變更的內容： 資料擴充會將相關電子郵件和 Teams 會議與帳戶、連絡人和潛在客戶記錄建立關聯。 它會根據已啟用資料來源中的資訊，建議更新支援的連絡人和潛在客戶欄位。 聯絡人擴充涵蓋職稱、電子郵件地址、行動電話、公司電話和首選聯絡方式。…",
+        "在 Teams 和 LMS 作業中提供 Copilot 入門提示 [Windows、Web、Android、iOS、Mac] 教育者可以從 Teams 和 LMS 作業中的學生 AI 指導方針提供 Copilot 入門提示。 學生會在聊天中開啟 Copilot，並準備好授課者的提示，協助他們開始使用針對作業量身打造的指示。 詳細資料： 變更的內容： 授課者現在可以從 Teams 和學習管理系統中的學生 AI 指導方針 (LMS) 作業提供 Copilot 入門提示。 當學生…",
+        "員工參與管理 - 修改和覆寫提交的評估 [Web] 此功能使品質經理能夠編輯和覆蓋評估結果，即使在評估結果標記為已完成或過期之後也是如此。 雖然已完成的評估預設為唯讀以保持完整性，但監督者可以在識別出差異時啟動 編輯動作， 例如不正確的 AI 預測或手動評估中的錯誤。 在編輯模式下，主管可以更新評估回應、調整分數並精簡評論以反映準確的評估。 這可確保評估記錄代表客服專員績效和互動品質的最終、經過驗證的視圖。 此功能適用於 AI 輔助、AI 代理程式產生和手動評估，提供一致的…"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot",
+      "fetched_at": "2026-12-22",
+      "id": "3c5370ac29e4"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 Copilot 應用程式",
+      "title": "",
+      "highlights": [
+        "在 Microsoft 365 Copilot 行動裝置應用程式中錄製 [Android、iOS] 有了 Microsoft 365 Copilot 授權，使用者就可以使用 Microsoft 365 Copilot 行動應用程式中的錄製來擷取面對面的交談或語音筆記，並在 Copilot Chat 中取得 AI 產生的文字記錄和摘要。 使用者可以從Copilot Chat提示方塊中的加號 (+) 功能表，或長按 [聽寫] 按鈕來存取錄製。 詳細資料： 變更的內容： 您可以在…",
+        "Microsoft Copilot 應用程式中的品牌頁尾 [Windows、Web、Android、iOS、Mac] 此更新在 Microsoft Copilot 應用程式中引進了自訂組織商標體驗，可協助組織直接在 Chat 畫面中呈現系統管理員核准的視覺識別碼。 具體而言，該體驗可讓系統管理員利用已在 Microsoft 管理員中心佈景主題設定中管理的組織支援標誌，並將其顯示在 Chat 畫面的頁尾中，並搭配固定標籤：「核准者」。 詳細資料： 變更的內容： 系統管理員現在…",
+        "在 Microsoft 365 Copilot 行動裝置應用程式中錄製 [Android、iOS] 有了 Microsoft 365 Copilot 授權，使用者就可以使用 Microsoft 365 Copilot 行動應用程式中的錄製來擷取面對面的交談或語音筆記，並在 Copilot Chat 中取得 AI 產生的文字記錄和摘要。 使用者可以從Copilot Chat提示方塊中的加號 (+) 功能表，或長按 [聽寫] 按鈕來存取錄製。 詳細資料： 變更的內容： 您可以在 Microsoft 365 Copilot 行動裝置應用程式中透過Copilot Chat提示方塊中的加號 (+) 功能表或長按 [聽寫] 按鈕來進行錄製。",
+        "Microsoft Copilot 應用程式中的品牌頁尾 [Windows、Web、Android、iOS、Mac] 此更新在 Microsoft Copilot 應用程式中引進了自訂組織商標體驗，可協助組織直接在 Chat 畫面中呈現系統管理員核准的視覺識別碼。 具體而言，該體驗可讓系統管理員利用已在 Microsoft 管理員中心佈景主題設定中管理的組織支援標誌，並將其顯示在 Chat 畫面的頁尾中，並搭配固定標籤：「核准者」。 詳細資料： 變更的內容： 系統管理員現在可以為其組織設定 Microsoft Copilot 應用程式，以在 Chat 螢幕頁尾顯示其組織標誌。 系統管理員可以從 管理員 Center 佈景主題設定套用其組織Microsoft標誌，並搭配「核准者」標籤。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-app",
+      "fetched_at": "2026-12-22",
+      "id": "53643a87d58e"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 Copilot 擴充性",
+      "title": "",
+      "highlights": [
+        "在 Salesforce CRM 連接器中管理 Salesforce 自訂欄位 [Web] Salesforce CRM 連接器現在支援自訂欄位的管理，使組織能夠更好地控制連接的 Salesforce 資料。 詳細資料： 變更的內容： 新增了對管理 Salesforce CRM 連接器中自訂欄位的支援。 之前，無法透過 Salesforce CRM 連接器使用自訂欄位管理。 組織可以包含相關的 Salesforce 自訂欄位，作為 Salesforce CRM 連接器設定和…",
+        "支援增量編目中遺漏的權限同步 [Web] 先前，權限僅在定期完整編目中同步，大多數連接器的預設頻率通常為 1 天。 現在，我們支援以遞增方式更頻繁地執行權限同步處理。 詳細資料： 變更的內容： 先前，權限更新僅在定期完整編目期間同步，對於許多連接器來說，這會以預設的每日步調執行。 權限同步處理現在支援累加式更新，可更頻繁地處理在完整編目之間發生的權限變更。 這項變更有助於讓 Copilot 中的存取控制與來源系統保持一致，並減少權限變更可能不會反映的視窗。 為什麼： 權限變…",
+        "經常更新群組成員資格，以加快 ServiceNow KB 同步連接器中的權限同步 [Web] Copilot 連接器現在會在使用者或群組變更時數小時內更新、允許或拒絕所擷取項目的存取權限，而非等待每日完整編目。 詳細資料： 變更的內容： 先前，在資料來源中新增或移除之使用者或群組的權限同步處理只會在完整編目期間發生，預設每 24 小時執行一次。 現在，Copilot 連接器會更頻繁地更新權限，每當資料來源系統中的權限規則新增或移除任何使用者或群組時，根據增量編目頻率和 #…",
+        "客戶可以將 Microsoft 365 Copilot 與 Trello 連線，以使用 Copilot 連接器 [Web] 整理面板和卡片 客戶可以將 Microsoft 365 Copilot 與 Trello 連線，以使用 Copilot 連接器來整理面板和卡片。 詳細資料： 變更內容： Microsoft 365 Copilot 現在透過 Copilot 連接器與 Trello 連線。 之前，無法透過 Copilot 中這種連接器型整合來使用 Trello 面板和卡片…",
+        "客戶可以使用 Microsoft 365 Copilot 與 Zendesk 票證連線，以使用 Copilot 連接器 [Web] 進行分類並解決客戶問題 客戶可以將 Microsoft 365 Copilot 與 Zendesk Tickets 連線，以使用 Copilot Connector 進行分類和解決客戶問題。 詳細資料： 變更內容： Microsoft 365 Copilot 現在透過 Copilot 連接器連線至 Zendesk 票證。 使用者可以存取 Cop…",
+        "在 Salesforce CRM 連接器中管理 Salesforce 自訂欄位 [Web] Salesforce CRM 連接器現在支援自訂欄位的管理，使組織能夠更好地控制連接的 Salesforce 資料。 詳細資料： 變更的內容： 新增了對管理 Salesforce CRM 連接器中自訂欄位的支援。 之前，無法透過 Salesforce CRM 連接器使用自訂欄位管理。 組織可以包含相關的 Salesforce 自訂欄位，作為 Salesforce CRM 連接器設定和資料管理工作流程的一部分。 為什麼： 許多組織依賴 Salesforce 自訂欄位來儲存特定於企業的資訊。 支援這些欄位有助於確保連線的資料更能反映現有的 Salesforce 設定。",
+        "支援增量編目中遺漏的權限同步 [Web] 先前，權限僅在定期完整編目中同步，大多數連接器的預設頻率通常為 1 天。 現在，我們支援以遞增方式更頻繁地執行權限同步處理。 詳細資料： 變更的內容： 先前，權限更新僅在定期完整編目期間同步，對於許多連接器來說，這會以預設的每日步調執行。 權限同步處理現在支援累加式更新，可更頻繁地處理在完整編目之間發生的權限變更。 這項變更有助於讓 Copilot 中的存取控制與來源系統保持一致，並減少權限變更可能不會反映的視窗。 為什麼： 權限變更可能會在一天中發生，而且可能需要在下一次排定的完全編目之前反映。 增量權限同步處理提高了存取更新的及時性，並有助於保持一致的安全行為。 請嘗試這樣做： 開啟連接器組態，並檢閱其編目和同步設定。",
+        "經常更新群組成員資格，以加快 ServiceNow KB 同步連接器中的權限同步 [Web] Copilot 連接器現在會在使用者或群組變更時數小時內更新、允許或拒絕所擷取項目的存取權限，而非等待每日完整編目。 詳細資料： 變更的內容： 先前，在資料來源中新增或移除之使用者或群組的權限同步處理只會在完整編目期間發生，預設每 24 小時執行一次。 現在，Copilot 連接器會更頻繁地更新權限，每當資料來源系統中的權限規則新增或移除任何使用者或群組時，根據增量編目頻率和 # ACL 變更) 數小時 (2-3 小時內更新權限。 這減少了反映權限變更的延遲，並提高了安全合規性。 為什麼： 權限變更需要快速反映，以防止未經授權的存取或延遲授予存取權限。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-extensibility",
+      "fetched_at": "2026-12-22",
+      "id": "6356ca3256c0"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 Copilot Studio",
+      "title": "",
+      "highlights": [
+        "在工作流程中使用符合 MCP 規範的工具 [Web] 透過 MCP 支援將專有系統、動態知識來源和自訂操作整合到您的代理工作流程中，加速可擴展性，同時保持工作流程的可靠性。 這種整合改善了代理和工作流程之間的重複使用，減少了整合的重複，並擁抱新興的開放且可擴展的代理生態系統。 詳細資料： 變更的內容： 工作流程現在支援符合 MCP 規範的工具，用於整合專有系統、動態知識來源和自訂動作。 以前，這些整合可能需要跨代理程式和工作流程進行單獨的實作。 此變更可促進整合的重複使用，…",
+        "在工作流程中使用符合 MCP 規範的工具 [Web] 透過 MCP 支援將專有系統、動態知識來源和自訂操作整合到您的代理工作流程中，加速可擴展性，同時保持工作流程的可靠性。 這種整合改善了代理和工作流程之間的重複使用，減少了整合的重複，並擁抱新興的開放且可擴展的代理生態系統。 詳細資料： 變更的內容： 工作流程現在支援符合 MCP 規範的工具，用於整合專有系統、動態知識來源和自訂動作。 以前，這些整合可能需要跨代理程式和工作流程進行單獨的實作。 此變更可促進整合的重複使用，並支援開放、可延伸的代理程式生態系統，同時維持工作流程可靠性。 為什麼： 組織通常需要代理程式來連接到業務系統和自訂功能。 MCP 支援可減少實作之間的重複，並可讓您更輕鬆地在多個工作流程和代理程式中重複使用整合。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-studio",
+      "fetched_at": "2026-12-22",
+      "id": "6aa2d6664717"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Microsoft 365 SharePoint",
+      "title": "",
+      "highlights": [
+        "使用 Forms 產生結構化文件 [Windows、Web] 使用 Forms 產生結構化文件可讓組織利用 SharePoint 中的內建控管與合規性，大規模建立、管理和產生標準化文件。 商務流程擁有者可以集中建立和維護表單導向範本，例如合約、合約、提案和人力資源文件，確保內容保持正確且最新狀態。 然後，使用者每次只需填寫表單即可產生正確的文檔，而不會出現手動格式設定、版本設定問題或合規性風險，從而簡化整個組織的大容量結構化文件工作流程。 詳細資料： 變更的內容： 組織現在…",
+        "SharePoint 和 OneDrive 網站的代理程式存取深入解析熱度圖 [Web] 提供客服專員活動的視覺化熱圖，以幫助管理員快速偵測模式、熱點和異常存取行為。 詳細資料： 變更的內容： 系統管理員現在可以在 SharePoint 和 OneDrive 網站上看到代理程式存取活動的熱度圖視覺化。 以前，存取資料僅能以清單或記錄格式提供。 熱圖突出顯示了頻繁存取和異常行為的區域，提高了對潛在安全風險的可見性。 為什麼： 可視化代理訪問可幫助管理員更快地識別可疑或意外活動…",
+        "SharePoint [網頁] 中 Copilot 的個人技能 在 SharePoint 中的 Copilot 中建立您自己的個人技能，並在您工作的任何位置使用。 個人技能會在 SharePoint 網站和 OneDrive 上隨身攜帶，因此像文件產生這樣的技能可在任何地方運作，而不必在每個網站重新建立。 您擁有自己的技能，並儲存為 OneDrive 中的標記檔案。 詳細資料： 變更的內容： SharePoint 中的 Copilot 現在支援您建立並擁有的個人技能。 以前…",
+        "使用外掛程式擴充 SharePoint 中的 Copilot [網頁] 外掛程式在 Copilot 應用程式中的運作方式相同，包括 Microsoft 365 Copilot、Copilot Cowork 和 SharePoint 中的 Copilot。 安裝一個插件一次，您就可以在所有插件中使用它。 外掛程式來自您公司的外掛程式登錄檔，可以捆綁技能、MCP 伺服器、連接器和其他功能。 例如，如果您的組織發佈了協助工具外掛程式，那麼無論您在何處工作，您都能獲得相同的無障礙體…",
+        "使用 Copilot 建立即時自訂清單檢視 [Web] 藉由描述您想要查看的內容，在 SharePoint 清單或文件庫中建立即時自訂檢視，而 Copilot 會隨著來源資料的變更而保持更新。 詳細資料： 變更的內容： SharePoint 中的 Copilot 可以從自然語言描述建立清單和文件庫的即時自訂檢視。 使用者可以從現有的清單資料或文件產生儀錶板或時間表等體驗，而無須手動設定視覺版面配置。 當基礎內容變更時，產生的檢視會自動重新整理，協助團隊使用目前資訊，而不需要…",
+        "使用 Forms 產生結構化文件 [Windows、Web] 使用 Forms 產生結構化文件可讓組織利用 SharePoint 中的內建控管與合規性，大規模建立、管理和產生標準化文件。 商務流程擁有者可以集中建立和維護表單導向範本，例如合約、合約、提案和人力資源文件，確保內容保持正確且最新狀態。 然後，使用者每次只需填寫表單即可產生正確的文檔，而不會出現手動格式設定、版本設定問題或合規性風險，從而簡化整個組織的大容量結構化文件工作流程。 詳細資料： 變更的內容： 組織現在可以在 SharePoint 中建立和維護表單導向文件範本，並根據使用者提交的表單資料產生標準化文件。 以前，建立合約、協議、提案和人力資源文件等文件通常需要手動格式化和文件管理。 新方法有助於保持內容最新，並支援治理和合規性需求。",
+        "SharePoint 和 OneDrive 網站的代理程式存取深入解析熱度圖 [Web] 提供客服專員活動的視覺化熱圖，以幫助管理員快速偵測模式、熱點和異常存取行為。 詳細資料： 變更的內容： 系統管理員現在可以在 SharePoint 和 OneDrive 網站上看到代理程式存取活動的熱度圖視覺化。 以前，存取資料僅能以清單或記錄格式提供。 熱圖突出顯示了頻繁存取和異常行為的區域，提高了對潛在安全風險的可見性。 為什麼： 可視化代理訪問可幫助管理員更快地識別可疑或意外活動，從而增強安全監控和響應能力。 請嘗試這樣做： 開啟 SharePoint 系統管理中心並選取 [代理程式存取深入解析]。 選擇 SharePoint 或 OneDrive 網站以檢視其存取熱度圖。 分析熱度圖上強調顯示的熱點和異常模式。",
+        "SharePoint [網頁] 中 Copilot 的個人技能 在 SharePoint 中的 Copilot 中建立您自己的個人技能，並在您工作的任何位置使用。 個人技能會在 SharePoint 網站和 OneDrive 上隨身攜帶，因此像文件產生這樣的技能可在任何地方運作，而不必在每個網站重新建立。 您擁有自己的技能，並儲存為 OneDrive 中的標記檔案。 詳細資料： 變更的內容： SharePoint 中的 Copilot 現在支援您建立並擁有的個人技能。 以前，技能與特定的工作環境相關聯;個人技能會在各個 SharePoint 網站和 OneDrive 中跟隨您。 技能會以標記檔案儲存在您的 OneDrive 中，以便重複使用，而不需要在每個網站重新建立相同的技能。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-sharepoint",
+      "fetched_at": "2026-12-22",
+      "id": "cb13dacd5fac"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Outlook",
+      "title": "",
+      "highlights": [
+        "使用適用於 Outlook 行動裝置版的 Copilot 語音隨時隨地分級收件匣 [Android、iOS] 使用 Outlook 行動裝置應用程式中的全新 Copilot 語音體驗，隨時掌握收件匣的最新現況。 要求 Copilot 摘要您最近未讀取的電子郵件，然後採取動作，例如標幟、釘選、封存或標示為已讀取，完全都無需手動瀏覽收件匣的麻煩。 您可以在交談的任何時間點中斷或重新導向 Copilot。 詳細資料： 變更的內容： Outlook 行動裝置應用程式中的 Copil…",
+        "使用適用於 Outlook 行動裝置版的 Copilot 語音隨時隨地分級收件匣 [Android、iOS] 使用 Outlook 行動裝置應用程式中的全新 Copilot 語音體驗，隨時掌握收件匣的最新現況。 要求 Copilot 摘要您最近未讀取的電子郵件，然後採取動作，例如標幟、釘選、封存或標示為已讀取，完全都無需手動瀏覽收件匣的麻煩。 您可以在交談的任何時間點中斷或重新導向 Copilot。 詳細資料： 變更的內容： Outlook 行動裝置應用程式中的 Copilot 現在支援以語音為基礎的收件匣跟進體驗。 使用者可以要求 Copilot 摘要最近未讀取的電子郵件，並採取動作，例如標幟、釘選、封存、刪除、將訊息標示為已讀取或撰寫草稿回覆。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#outlook",
+      "fetched_at": "2026-12-22",
+      "id": "7d2d122cda8d"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Viva Insights",
+      "title": "",
+      "highlights": [
+        "Copilot 分析報告 - 適用於領導者的上線電子郵件 [Web] 這項功能為領導者引入了自動化的、以角色為目標的上線電子郵件，以推動對 Viva Insights 中的 Copilot 儀表板的探索。 詳細資料： 變更的內容： 領導者現在會收到專為其角色量身打造的自動上線電子郵件，以鼓勵使用 Viva Insights 中的 Copilot 儀表板。 先前，探索 Copilot 分析功能更依賴使用者獨立尋找儀表板。 這些電子郵件提供相關分析體驗的目標進入點。 為什麼：…",
+        "自訂人員查詢 & 報告中的全新 Copilot 計量 - Viva 進階分析 [Web] 日層級自訂人員查詢和報告中的重要 Microsoft 365 Copilot 計量，其值最多為從目前日期起 2-3 天。 這會為 Viva Advanced 分析中的分析師提供較新的 Copilot 使用情況分析。 詳細資料： 變更的內容： Viva Advanced Analysis 中新的日層級自訂人員查詢和報告中包含的 Microsoft 365 Copilot 計量現在會反映僅…",
+        "Copilot 分析報告 - 適用於領導者的上線電子郵件 [Web] 這項功能為領導者引入了自動化的、以角色為目標的上線電子郵件，以推動對 Viva Insights 中的 Copilot 儀表板的探索。 詳細資料： 變更的內容： 領導者現在會收到專為其角色量身打造的自動上線電子郵件，以鼓勵使用 Viva Insights 中的 Copilot 儀表板。 先前，探索 Copilot 分析功能更依賴使用者獨立尋找儀表板。 這些電子郵件提供相關分析體驗的目標進入點。 為什麼： 角色型上線可協助領導者更早找到相關的 Copilot 分析功能。 及早提高意識可改善 Copilot 儀表板的採用率，並支援明智的決策。 請嘗試這樣做： 開啟上線電子郵件，然後選取 Copilot 儀表板的連結。",
+        "自訂人員查詢 & 報告中的全新 Copilot 計量 - Viva 進階分析 [Web] 日層級自訂人員查詢和報告中的重要 Microsoft 365 Copilot 計量，其值最多為從目前日期起 2-3 天。 這會為 Viva Advanced 分析中的分析師提供較新的 Copilot 使用情況分析。 詳細資料： 變更的內容： Viva Advanced Analysis 中新的日層級自訂人員查詢和報告中包含的 Microsoft 365 Copilot 計量現在會反映僅 2-3 天前的資料。 以前，這些指標可能較舊，限制了及時的見解。 此更新可確保分析師能夠存取較新的 Copilot 使用狀況資料，以進行更準確且相關的分析。 為什麼： 分析師需要新的資料，才能有效監控 Copilot 的採用和使用趨勢。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#viva-insights",
+      "fetched_at": "2026-12-22",
+      "id": "214d36dfbb67"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "猜字",
+      "title": "",
+      "highlights": [
+        "Word 中的 Copilot 可處理複雜的編輯並處理註解 [iOS] Word 中的 Copilot 現在可以更有效地處理複雜的編輯，包括閱讀、新增、回覆、編輯、刪除及解決註解。 詳細資料： 變更的內容： Word 中的 Copilot 現在可以更有效地處理複雜的編輯要求，包括涉及文件註解的要求。 您可以要求 Copilot 讀取、新增、回覆、編輯和刪除註解，並將註解標示為已解決。 以前，複雜的編輯可能需要額外的手動精簡或多個提示。 更新的行為可改善 Copilot 在…",
+        "Android 版 Word 中的 Copilot [Android] Android 版 Word 中的 Copilot 可讓行動使用者在 Android 裝置上以更代理程式化、工作導向的體驗使用 Copilot。 使用者可以要求 Copilot 協助草擬、推理及精簡 Word 內容，同時在行動裝置上保持生產力。 詳細資料： 變更的內容： Android 版 Word 中的 Copilot 現在包含行動裝置上以工作為導向的撰寫體驗。 使用者可以要求 Copilot 草擬內…",
+        "Word 中的 Copilot 可處理複雜的編輯並處理註解 [iOS] Word 中的 Copilot 現在可以更有效地處理複雜的編輯，包括閱讀、新增、回覆、編輯、刪除及解決註解。 詳細資料： 變更的內容： Word 中的 Copilot 現在可以更有效地處理複雜的編輯要求，包括涉及文件註解的要求。 您可以要求 Copilot 讀取、新增、回覆、編輯和刪除註解，並將註解標示為已解決。 以前，複雜的編輯可能需要額外的手動精簡或多個提示。 更新的行為可改善 Copilot 在 Word 文件中解譯和套用所要求變更的方式。 為什麼： 複雜的文件編輯可能涉及內容和註解之間的多個相關變更。 此更新有助於減少修訂文件和管理註解所需的工作量，並改善 Copilot 產生編輯的一致性。",
+        "Android 版 Word 中的 Copilot [Android] Android 版 Word 中的 Copilot 可讓行動使用者在 Android 裝置上以更代理程式化、工作導向的體驗使用 Copilot。 使用者可以要求 Copilot 協助草擬、推理及精簡 Word 內容，同時在行動裝置上保持生產力。 詳細資料： 變更的內容： Android 版 Word 中的 Copilot 現在包含行動裝置上以工作為導向的撰寫體驗。 使用者可以要求 Copilot 草擬內容、推理現有文字，以及直接在 Android 應用程式中精簡文件。 這些互動先前無法在 Android 版 Word 中使用，如本版所述。 為什麼： 這項變更可為行動工作流程帶來進階 Copilot 協助，讓使用者在離開桌面時也能處理文件。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#word",
+      "fetched_at": "2026-12-22",
+      "id": "62e614cec327"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-15",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 4 Argon deprecation: gemini-4-argon is",
+        "deprecated and is no longer available",
+        "to select in Google AI Studio. Effective December 15, 2026, API requests to",
+        "gemini-4-argon from existing projects automatically route to",
+        "gemini-4-carbon at",
+        "Gemini Carbon rates. New projects cannot",
+        "call gemini-4-argon. Update your model string to gemini-4-carbon, or use",
+        "gemini-4-neon for faster responses. Review"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "fetched_at": "2026-12-22",
+      "id": "cec0238f4dd3"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 18, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-15",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how…",
+        "API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests…",
+        "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span. A destination set to Full content also receives these requests’ prompts and responses.",
+        "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call. Each one has an MCP client span on the Messages API and in Managed Agents sessions. The tracep…",
+        "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan. Comparing one with a string gives no error and can make Terraform change, destro…",
+        "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes.",
+        "API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See OpenTelemetry tracing for the Claude API.",
+        "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call. Each one has an MCP client span on the Messages API and in Managed Agents sessions. The traceparent that your server receives references that span."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+      "fetched_at": "2026-12-22",
+      "id": "ccb71a551913"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-15",
+      "category": "文章快訊",
+      "title": "How scientists really use AI, according to new data",
+      "highlights": [
+        "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "fetched_at": "2026-12-22",
+      "id": "fd4dfe885285"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-15",
+      "category": "文章快訊",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "highlights": [
+        "Gemini capabilities rendering"
+      ],
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "fetched_at": "2026-12-22",
+      "id": "fcff471e319a"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-15",
+      "category": "文章快訊",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "highlights": [
+        "Ask Gemini animation"
+      ],
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "fetched_at": "2026-12-22",
+      "id": "433127999ef8"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 17, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-14",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place…",
+        "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
+      "fetched_at": "2026-12-22",
+      "id": "a2abdc6bb9e1"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-12",
+      "category": "文章快訊",
+      "title": "14 of the top Nano Banana trends of 2026",
+      "highlights": [
+        "A bunch of three bananas rendered in multiple styles, including stained glass, embroidery, and chocolate"
+      ],
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "fetched_at": "2026-12-22",
+      "id": "413884055ad6"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-11",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Upcoming Gemini 4 prompt caching updates and pricing changes (effective",
+        "January 12, 2027): Starting January 12, 2027, cache writes on all Gemini",
+        "4 models cost 1.25x your service tier's base input rate. In exchange,",
+        "prompt caching becomes more predictable with a default minimum 5-minute TTL",
+        "for the 95% read discount (0.05x). See",
+        "Upcoming Gemini 4 caching and pricing changes",
+        "for details and how to opt out ahead of time."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
+      "fetched_at": "2026-12-22",
+      "id": "c1abb8d22b92"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 16, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-11",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a pr…",
+        "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-11-2026",
+      "fetched_at": "2026-12-22",
+      "id": "22e1ea39f5da"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-11",
+      "category": "文章快訊",
+      "title": "Get more done in Chrome with 3 updates to skills",
+      "highlights": [
+        "With their team’s brand guide open in Chrome, a user asks Gemini in Chrome to create a skill that checks drafts against it. Later, on a colleague’s draft in Gmail, they ask “Is this ready to send?” and Gemini applies the skill and lists th…",
+        "With their team’s brand guide open in Chrome, a user asks Gemini in Chrome to create a skill that checks drafts against it. Later, on a colleague’s draft in Gmail, they ask “Is this ready to send?” and Gemini applies the skill and lists three fixes from t"
+      ],
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "fetched_at": "2026-12-22",
+      "id": "fa67db5a093f"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-11",
+      "category": "文章快訊",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "highlights": [
+        "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…"
+      ],
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "fetched_at": "2026-12-22",
+      "id": "6b3220128a4e"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-10",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Transcribe 1 (gemini-transcribe-1): Released",
+        "Gemini Transcribe 1 on the",
+        "Interactions API and",
+        "generateContent API as a drop-in",
+        "upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and",
+        "word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term",
+        "custom vocabulary, up to 93 languages, and Smart transcription with voice",
+        "editing (sourcetext). Paid-tier pricing is 37% lower than"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
+      "fetched_at": "2026-12-22",
+      "id": "cb8ef03c51ce"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 15, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-10",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems.…",
+        "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans…",
+        "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and proje…",
+        "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags.",
+        "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
+        "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-10-2026",
+      "fetched_at": "2026-12-22",
+      "id": "e9ce83eac09f"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 14, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-09",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now s…",
+        "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta…",
+        "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the tool’s result when it’s ready. Declare…",
+        "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. T…",
+        "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too.…",
+        "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a ses…",
+        "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admi…",
+        "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
+      "fetched_at": "2026-12-22",
+      "id": "1b9d677d664b"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-08",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Managed Agents Dashboard in Google AI Studio: Launched the",
+        "Managed Agents Dashboard",
+        "(Observe > Agents) to observe, configure, trigger, and debug",
+        "API-deployed Gemini Managed Agents per Google Cloud project. Inspect",
+        "multi-turn Interactions (including tool calls and token usage), edit",
+        "Configuration inline, manage Cron and Webhook Triggers (and run",
+        "scheduled triggers on demand), browse /workspace files in Files &",
+        "environment, and verify outbound allowlists and bound credentials in"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "fetched_at": "2026-12-22",
+      "id": "a931ed44b548"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 11, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-08",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys fr…",
+        "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys fo…",
+        "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request a…",
+        "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access.",
+        "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before.",
+        "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
+      "fetched_at": "2026-12-22",
+      "id": "d0b76e7dd1e2"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-04",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can",
+        "now store evicted implicit cache prefixes in encrypted durable storage (SSD)",
+        "for up to 12 hours to increase cache hit rates, at no extra storage fee.",
+        "Projects with an approved zero data retention (ZDR) exception remain on",
+        "in-memory caching. See Implicit caching",
+        "Zero data retention",
+        "for details."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
+      "fetched_at": "2026-12-22",
+      "id": "57d5aa2dd90d"
     },
     {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
-      "title": "December 10, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fetched_at": "2026-12-22"
+      "release_date": "2026-12-04",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-4-2026",
+      "fetched_at": "2026-12-22",
+      "id": "669d92b8e43d"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-03",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Mid-conversation system instructions (Public Preview): The Interactions",
+        "API now supports systeminput steps (v1beta). Send new system",
+        "instructions or update function tools (addedtools and removedtools)",
+        "mid-conversation without invalidating the prompt cache.",
+        "Mid-conversation system instructions work with Gemini 4 models",
+        "(gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the",
+        "Interactions API. See the",
+        "Mid-conversation system instructions"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
+      "fetched_at": "2026-12-22",
+      "id": "45b82103f8df"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-03",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a C…",
+        "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.",
+        "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It als…",
+        "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
+        "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
+      "fetched_at": "2026-12-22",
+      "id": "61d322b6e2df"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-02",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 4 Live (gemini-4-live): Released",
+        "Gemini 4 Live (gemini-4-live) on the",
+        "Gemini Live API. It unifies fast default dialogue and",
+        "deeper background reasoning on one endpoint. Omit thinkinglevel (or set",
+        "MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set",
+        "thinkinglevel to LOW, MEDIUM, or HIGH for multi-step reasoning and",
+        "asynchronous tool use.",
+        "New capabilities include the extended voice library (over 2,000 preset"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "fetched_at": "2026-12-22",
+      "id": "c530a6f6f3d8"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-01",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "匯報於 2026 年 11 月 17 日到 2026 年 12 月 1 日之間發行。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#december-01-2026",
+      "fetched_at": "2026-12-22",
+      "id": "2904382216a7"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-01",
+      "category": "Microsoft 365 Copilot",
+      "title": "",
+      "highlights": [
+        "Planner：基本方案中的 Planner 代理程式聊天 功能 [Windows、Web] 隆重推出內建的 Planner 代理程式聊天功能，搭配自然語言 Q&A、智慧工作探索和計劃內工作管理。 詳細資料： 變更的內容： Planner 現在在基本方案中包含整合式的 Agent 聊天功能，讓使用者能夠使用自然語言查詢來互動。 此前，此功能在基本方案中有限或不可用。 使用者可以智慧地發現任務並直接在 Planner 介面中進行管理，提高任務處理效率。 為什麼： 將 Plan…",
+        "同盟 Copilot 連接器支援寫入、更新和刪除動作 [Windows、Web] 同盟 Copilot 連接器現在可讓 Microsoft 365 Copilot 直接在 Copilot Chat 中建立、更新及刪除第三方服務中的內容，改善工作流程的持續性。 詳細資料： 變更的內容： 先前， (Microsoft Copilot 平台類型) 的同盟 Copilot 連接器只允許Microsoft 365 Copilot即時從第三方服務讀取資料。 現在，這些連接器支援寫入、更…",
+        "使用 Copilot Cowork 來協調服務工作 [Web] Copilot Cowork 中的客戶服務外掛程式可現成使用，可協助代表確定案例優先順序、檢閱緊急性、草擬回應，以及在系統管理員啟用後管理呈報。 詳細資料： 變更內容： Copilot Cowork 現在包含客戶服務外掛程式，系統管理員可以在 Cowork 設定中為服務代表啟用該外掛程式。 該插件顯示高度關注的案例，根據緊急信號審查嚴重性，提供包含客戶歷史記錄和服務級別協議 (SLA) 上下文的接收簡報，並建議…",
+        "與 銷售專員討論商機深入解析 Chat [Web] 銷售人員可以在 [銷售代理] 中詢問有關商機研究的問題，並在要求更深入的分析之前，先從簡潔、以動作為導向的深入解析開始。 詳細資料： 變更的內容： 銷售代理現在支援直接在銷售工作流程中進行有關機會研究的交談式問題。 使用者可以從簡潔、以行動為中心的指導開始，然後在需要更多細節時請求其他分析。 這種方法提供了上下文中的機會見解，而不是要求用戶搜索單獨的研究成果。 為什麼： 銷售對話和交易決策通常在不同階段需要不同程度的細節。…",
+        "Dynamics 365 Contact Center：統一路由 - 使用自然語言劇本協調交談發佈 [Web] Dynamics 365 Contact Center 中的對話協調使每個對話從發起到解決的整個生命週期都得到積極管理。 對話協調不是在對話旅程的不同階段應用固定規則，而是隨著條件的變化（例如等待時間增加、快速填滿隊列或服務代表離線）監控每個對話，並以正確的行動自動回應。 例如，管理員可以使用自然語言劇本定義意圖，如下所示：「如果進階客戶等待超過三分鐘且沒有高級客…",
+        "Planner：基本方案中的 Planner 代理程式聊天 功能 [Windows、Web] 隆重推出內建的 Planner 代理程式聊天功能，搭配自然語言 Q&A、智慧工作探索和計劃內工作管理。 詳細資料： 變更的內容： Planner 現在在基本方案中包含整合式的 Agent 聊天功能，讓使用者能夠使用自然語言查詢來互動。 此前，此功能在基本方案中有限或不可用。 使用者可以智慧地發現任務並直接在 Planner 介面中進行管理，提高任務處理效率。 為什麼： 將 Planner 代理聊天新增至基本方案可降低工作管理的門檻並提高使用者生產力。 使用者現在可以： 使用自然語言詢問工作相關問題 自動探索相關工作 無需離開聊天介面即可管理工作 請嘗試這樣做： 開啟 Planner 並選取計畫。",
+        "同盟 Copilot 連接器支援寫入、更新和刪除動作 [Windows、Web] 同盟 Copilot 連接器現在可讓 Microsoft 365 Copilot 直接在 Copilot Chat 中建立、更新及刪除第三方服務中的內容，改善工作流程的持續性。 詳細資料： 變更的內容： 先前， (Microsoft Copilot 平台類型) 的同盟 Copilot 連接器只允許Microsoft 365 Copilot即時從第三方服務讀取資料。 現在，這些連接器支援寫入、更新和刪除動作，讓使用者無需離開 Copilot Chat 即可完成工作。 Copilot 會使用使用者自己的帳戶和第三方服務的權限來執行這些動作。 每個建立、更新或刪除動作都需要在執行前明確使用者確認。",
+        "使用 Copilot Cowork 來協調服務工作 [Web] Copilot Cowork 中的客戶服務外掛程式可現成使用，可協助代表確定案例優先順序、檢閱緊急性、草擬回應，以及在系統管理員啟用後管理呈報。 詳細資料： 變更內容： Copilot Cowork 現在包含客戶服務外掛程式，系統管理員可以在 Cowork 設定中為服務代表啟用該外掛程式。 該插件顯示高度關注的案例，根據緊急信號審查嚴重性，提供包含客戶歷史記錄和服務級別協議 (SLA) 上下文的接收簡報，並建議可能的原因和解決方案。 它還匹配知識文章，識別內容差距，起草客戶電子郵件回复以供審查，並收集用於升級和交接的信息。 人工檢閱檢查點有助於在認可變更之前支援控管。 為什麼： 服務代表經常花時間收集案例、歷史和知識來源的資訊。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-1",
+      "fetched_at": "2026-12-22",
+      "id": "441b2ae0927e"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-01",
+      "category": "Microsoft 365 Copilot Studio",
+      "title": "",
+      "highlights": [
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 詳細資料： 變更的內容： 工作流程現在包含一個代理節點，可在單一步驟中執行資料推理、呼叫工具並傳回回應。 先前，這些動作需要多個工作流程步驟和手動協調。 此更新使工作流程能夠處理細緻入微的決策，而無需額外的開發工作，從而提高了自動化並減少了運營開…",
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 詳細資料： 變更的內容： 工作流程現在包含一個代理節點，可在單一步驟中執行資料推理、呼叫工具並傳回回應。 先前，這些動作需要多個工作流程步驟和手動協調。 此更新使工作流程能夠處理細緻入微的決策，而無需額外的開發工作，從而提高了自動化並減少了運營開銷。 為什麼： 將推理嵌入工作流程中可以簡化自動化並加速處理。 Teams 可以： 端對端自動化更複雜的流程。 透過最大限度地減少手動工作流程步驟來減少營運開銷。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-studio-1",
+      "fetched_at": "2026-12-22",
+      "id": "1410e60905ed"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-01",
+      "category": "Teams",
+      "title": "",
+      "highlights": [
+        "Teams 中煥然一新的 Copilot 體驗 [Windows、Web、Android、iOS、Mac] Teams 中的 Copilot 更新為以聊天為中心的精簡設計，可改善瀏覽、聊天和工作組織。 詳細資料： 變更的內容： 我們正在推出 Microsoft Teams 中的 Microsoft Copilot 體驗更新，以提供更簡化、以聊天為中心的體驗，與重新整理的 Microsoft Copilot 應用程式設計一致。 這些更新可簡化瀏覽、改善聊天體驗，並提供使用者整…",
+        "Teams 中煥然一新的 Copilot 體驗 [Windows、Web、Android、iOS、Mac] Teams 中的 Copilot 更新為以聊天為中心的精簡設計，可改善瀏覽、聊天和工作組織。 詳細資料： 變更的內容： 我們正在推出 Microsoft Teams 中的 Microsoft Copilot 體驗更新，以提供更簡化、以聊天為中心的體驗，與重新整理的 Microsoft Copilot 應用程式設計一致。 這些更新可簡化瀏覽、改善聊天體驗，並提供使用者整理工作的新方式，協助他們保持專注、維護內容，並有效率地推動工作進度。 為什麼： 更新 Teams 中的 Copilot 體驗可標準化跨 Microsoft 應用程式的使用者介面，減少認知負載並提高效率。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#teams",
+      "fetched_at": "2026-12-22",
+      "id": "447d83aa32ca"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-01",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 4 Argon deprecation:",
+        "gemini-4-argon is",
+        "deprecated. Effective December 15,",
+        "2026, Gemini 4 Argon will no longer be available to select in Google AI",
+        "Studio. All API requests to gemini-4-argon will automatically route to",
+        "gemini-4-carbon at",
+        "Gemini Carbon rates. Both models share",
+        "the same API schema and rate limits, so existing integrations keep working."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "fetched_at": "2026-12-22",
+      "id": "d09fe649833b"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-01",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+      "fetched_at": "2026-12-22",
+      "id": "75b7ac869236"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-12",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "影像生成主機與日本處理 ｜ 釐清貴組織的 OpenAI 子處理器設定如何決定全球影像生成主機，以及為何目前兩種主機方案都不提供日本境內影像處理。 ｜ 影像生成主機與處理",
+        "ChatGPT 圖片 2.6 ｜ Cowork 使用 ChatGPT Images 2.6 來生成圖片。 ｜ 產生圖片",
+        "控制本機瀏覽器操作 ｜ Cowork 可以在使用者的裝置上執行 Microsoft Edge 的網頁任務，使用該使用者的瀏覽器設定檔及現有登入紀錄。管理員可以控制誰可以使用本機瀏覽器動作，以及這些動作可以存取哪些網站。 ｜ 管理 Copilot Cowork 的本機瀏覽器使用",
+        "在 Copilot Cowork 與 Chat 中使用專案 ｜ 在 Copilot Cowork 和 Chat 中使用專案，將相關任務、指示與情境整合在一起。 ｜ 在 Copilot Cowork 與 Chat 中使用專案",
+        "Mistral Large 4 型號 ｜ 用於日常文件與資料處理。 Mistral Large 4 是一款開放權重模型，從未包含在 Auto 裡。 ｜ 開源與開放權重模型"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features",
+      "fetched_at": "2026-12-22",
+      "id": "afded84b6e82"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-12",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "設定推理投入程度，以平衡品質、速度和成本 ｜ 如果你改變模型的推理努力程度，它會持續存在，直到你再次更改它為止。 如果您更改後決定使用自動指派的推理努力等級，請確保開啟 「自動調整努力」 切換。 ｜ 設定推理努力程度，以平衡品質、速度與成本",
+        "角色型和產業外掛程式 ｜ Cowork 中的會計功能已正式推出，並新增了新技能。 ｜ Cowork 會計",
+        "GPT 6.2 Sol 在政府社群雲（GCC） ｜ GPT 6.2 Sol 可在 GCC 租戶中使用，並託管於 Azure Government。 它取代了 GPT-6.1 模型。 ｜ GCC 的共同作業功能"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements",
+      "fetched_at": "2026-12-22",
+      "id": "e2aed9b17730"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-30",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects. The classic project usage endpoint reports classic proje…",
+        "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check…",
+        "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_, and the remote session endp…",
+        "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast…",
+        "In Claude Managed Agents, update each agent that sets speed: \"fast\" on Claude Opus 4.8 (see Update semantics). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update cre…",
+        "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware.",
+        "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects. The classic project usage endpoint reports classic projects only. See How metrics are defined.",
+        "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+      "fetched_at": "2026-12-22",
+      "id": "5820e5412027"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-24",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud’s Agent Platform. Setting a key or bucket needs Anthropic’s approval…",
+        "We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud’s Agent Platform. Setting a key or bucket needs Anthropic’s approval. See Set a project’s keys and buckets."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-24-2026",
+      "fetched_at": "2026-12-22",
+      "id": "535ed923b7b0"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-23",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "A fix is live for an undercount of web searches in the List User Activity Preview with links to the API reference available — press Tab until focus enters the card, Escape to return. endpoint of the Claude Enterprise Analytics API. The to…",
+        "The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
+        "A fix is live for an undercount in the Get Connector Usage Preview with links to the API reference available — press Tab until focus enters the card, Escape to return. endpoint of the Claude Enterprise Analytics API. In chats that the ses…",
+        "The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
+        "On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The Get Chat Project Usage Preview with links to the API reference available — press Tab until focus enters the card, Es…",
+        "The List User Activity Preview with links to the API reference available — press Tab until focus enters the card, Escape to return. endpoint will change in the same way when you filter by project_id. message_count and distinct_conversatio…",
+        "The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
+        "We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates a…"
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026",
+      "fetched_at": "2026-12-22",
+      "id": "92686726d3d8"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-20",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Claude Enterprise Analytics API has a new rule for when a chat in Chat and Cowork unified counts as a session. New rule: A session starts the first time on a UTC day that Claude successfully runs a Bash command, creates a file, or edit…",
+        "In List User Activity Preview with links to the API reference available — press Tab until focus enters the card, Escape to return., these counts can change. chat and sessions are the objects in chat_cowork_unified_metrics. Sessions: sess…",
+        "For chats that the change reached, the API does not get the names of some skills and plugins that Anthropic did not make, such as your own. List User Activity: distinct_skills_used_count can leave out these skills. Added up across both obj…",
+        "In Get Connector Usage Preview with links to the API reference available — press Tab until focus enters the card, Escape to return., individual_auth_distinct_user_count and managed_auth_distinct_user_count can leave out some users of chat…",
+        "Other counts from the connector, skill, and plugin usage endpoints can be higher or lower.",
+        "The Claude Enterprise Analytics API has a new rule for when a chat in Chat and Cowork unified counts as a session. New rule: A session starts the first time on a UTC day that Claude successfully runs a Bash command, creates a file, or edits a file in the chat. It ends when that day ends.",
+        "In List User Activity Preview with links to the API reference available — press Tab until focus enters the card, Escape to return., these counts can change. chat and sessions are the objects in chat_cowork_unified_metrics. Sessions: sessions.distinct_session_count can be higher, or lower for some users.",
+        "For chats that the change reached, the API does not get the names of some skills and plugins that Anthropic did not make, such as your own. List User Activity: distinct_skills_used_count can leave out these skills. Added up across both objects, it can be lower."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-20-2026",
+      "fetched_at": "2026-12-22",
+      "id": "26231f7f81c3"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-19",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Genie 4 (genie-4) generally available (GA): Released",
+        "Genie 4 (genie-4) on the",
+        "Interactions API (v1beta) for real-time interactive world",
+        "generation, streaming steerable 24 fps 16:9 video with synchronized",
+        "48 kHz stereo audio over WebRTC and WebSockets. Seed worlds from text, a",
+        "16:9 reference image, or both, and steer live with WASD/arrow keys and",
+        "mid-session text events. Available on the paid tier at",
+        "pricing of $1.50 per 1M input tokens, $9.00"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-19-2026",
+      "fetched_at": "2026-12-22",
+      "id": "d6f07a10ed34"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-18",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Neon (gemini-4-neon) generally available (GA): Released",
+        "Gemini Neon (gemini-4-neon), bringing",
+        "frontier-level intelligence with fast end-to-end task completion across",
+        "complex software engineering, knowledge work, and science workflows.",
+        "Available on the paid tier at pricing of",
+        "$3.00 per 1M input tokens and $15.00 per 1M output tokens, gemini-4-neon",
+        "supports four thinking levels",
+        "(low, medium, default high, and xhigh), a unified 1M-token context"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-18-2026",
+      "fetched_at": "2026-12-22",
+      "id": "0826703fb6a5"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "匯報於 2026 年 11 月 3 日到 2026 年 11 月 17 日之間發行。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#november-17-2026",
+      "fetched_at": "2026-12-22",
+      "id": "f0c36b6da26e"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Microsoft 365 系統管理中心",
+      "title": "",
+      "highlights": [
+        "與 Microsoft 365 人員體驗共用自訂組織屬性 [Web] 我們在 Microsoft 365 組織資料服務中引進新功能，可讓組織與 Microsoft 365 人員存放區共用選取的自訂組織屬性。 詳細資料： 變更的內容： Microsoft 365 組織資料服務現在包含一項設定，可讓系統管理員與 Microsoft 365 人員存放區共用選取的自訂組織屬性。 共用至 Microsoft 365 體驗的自訂屬性將對租用戶中的所有使用者和來賓可見。 此功能預設為關閉…",
+        "與 Microsoft 365 人員體驗共用自訂組織屬性 [Web] 我們在 Microsoft 365 組織資料服務中引進新功能，可讓組織與 Microsoft 365 人員存放區共用選取的自訂組織屬性。 詳細資料： 變更的內容： Microsoft 365 組織資料服務現在包含一項設定，可讓系統管理員與 Microsoft 365 人員存放區共用選取的自訂組織屬性。 共用至 Microsoft 365 體驗的自訂屬性將對租用戶中的所有使用者和來賓可見。 此功能預設為關閉，需要系統管理員動作才能啟用。 在設定期間，管理員會先設定每個屬性的可見性，然後再進行共用。 未使用 Microsoft 365 組織資料服務或未啟用此功能的組織不會遇到任何變更。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-admin-center-1",
+      "fetched_at": "2026-12-22",
+      "id": "73f66d2647da"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Microsoft 365 Copilot 擴充性",
+      "title": "",
+      "highlights": [
+        "支援 精簡 Confluence Cloud Copilot 連接器的查詢篩選條件 [Web] 這項功能可讓系統管理員更進一步控制 Confluence Cloud 連接器索引的內容。 根據預設，連接器會為所有部落格和頁面編制索引。 系統管理員現在可以包含或排除特定空間。 針對進階案例，他們可以撰寫 Confluence 查詢語言 (CQL) 字串，以設定同步頁面的條件。 藍圖 ID： 503571 詳細資料： 變更的內容： Confluence Cloud 連接器現在支援…",
+        "將 Tableau 資料連線至 Copilot [Web] 客戶可以將 Microsoft Copilot 與 Tableau 連線，以透過 Copilot 連接器探索和解譯儀表板和視覺效果。 詳細資料： 變更內容： Microsoft Copilot 現在支援 Tableau Copilot 連接器。 使用者可以使用連線的 Tableau 內容，透過 Copilot 探索和解譯 Tableau 儀表板和視覺效果。 以前，無法透過此連接器型整合取得 Tableau 資料。…",
+        "直接在 Outlook 中存取自訂引擎代理程式 [網頁] 使用者現在可以在 Outlook 中存取自訂引擎代理程式，以自動化工作並擴充電子郵件工作流程。 詳細資料： 變更的內容： 自訂引擎代理程式現在可在 Outlook 中使用，讓使用者無需離開應用程式就能執行量身打造的自動化工作流程。 以前，存取這些代理程式需要單獨的工具或平台。 此整合支援跨 Microsoft 365 應用程式提供一致的代理程式體驗，並透過在 Outlook 的受信任環境中執行代理程式來增強安全性。…",
+        "支援 精簡 Confluence Cloud Copilot 連接器的查詢篩選條件 [Web] 這項功能可讓系統管理員更進一步控制 Confluence Cloud 連接器索引的內容。 根據預設，連接器會為所有部落格和頁面編制索引。 系統管理員現在可以包含或排除特定空間。 針對進階案例，他們可以撰寫 Confluence 查詢語言 (CQL) 字串，以設定同步頁面的條件。 藍圖 ID： 503571 詳細資料： 變更的內容： Confluence Cloud 連接器現在支援兩種篩選。 您可以包含或排除空格，也可以使用 CQL 字串僅同步處理符合您條件的頁面。 例如，您只能為過去兩年修改過的頁面編制索引。 在此版本之前，連接器會為所有部落格和頁面編製索引，而您幾乎無法控制其範圍。",
+        "將 Tableau 資料連線至 Copilot [Web] 客戶可以將 Microsoft Copilot 與 Tableau 連線，以透過 Copilot 連接器探索和解譯儀表板和視覺效果。 詳細資料： 變更內容： Microsoft Copilot 現在支援 Tableau Copilot 連接器。 使用者可以使用連線的 Tableau 內容，透過 Copilot 探索和解譯 Tableau 儀表板和視覺效果。 以前，無法透過此連接器型整合取得 Tableau 資料。 連線內容的存取權繼續依賴來源系統強制執行的權限。 為什麼： 業務資訊通常分佈在分析平台和生產力工具中。 此整合可協助使用者透過 Copilot 中的自然語言互動來瞭解儀表板內容。",
+        "直接在 Outlook 中存取自訂引擎代理程式 [網頁] 使用者現在可以在 Outlook 中存取自訂引擎代理程式，以自動化工作並擴充電子郵件工作流程。 詳細資料： 變更的內容： 自訂引擎代理程式現在可在 Outlook 中使用，讓使用者無需離開應用程式就能執行量身打造的自動化工作流程。 以前，存取這些代理程式需要單獨的工具或平台。 此整合支援跨 Microsoft 365 應用程式提供一致的代理程式體驗，並透過在 Outlook 的受信任環境中執行代理程式來增強安全性。 為什麼： 在 Outlook 中提供自訂代理程式的存取權，可簡化電子郵件相關的自動化，並減少內容切換。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-extensibility-1",
+      "fetched_at": "2026-12-22",
+      "id": "99bac2ec9a3b"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Microsoft 365 Copilot Studio",
+      "title": "",
+      "highlights": [
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 將代理節點添加到您的工作流程中，以推理數據、調用工具並返回響應，所有這些都在一個步驟中完成。 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 藍圖 ID： 562222 變更的內容： 代理節點現在允許工作流程直接在單個步驟中嵌入推理，取代先前的多步驟手動交接。 此整合支援在一個工作流程節點中進…",
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 藍圖 ID： 566998 變更的內容： 工作流程現在包含一個代理節點，可在單一步驟中執行資料推理、呼叫工具並傳回回應。 先前，這些動作需要多個工作流程步驟和手動協調。 此更新使工作流程能夠處理細緻入微的決策，而無需額外的開發工作，從而提高了自動…",
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 將代理節點添加到您的工作流程中，以推理數據、調用工具並返回響應，所有這些都在一個步驟中完成。 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 藍圖 ID： 562222 變更的內容： 代理節點現在允許工作流程直接在單個步驟中嵌入推理，取代先前的多步驟手動交接。 此整合支援在一個工作流程節點中進行資料推理、工具呼叫和回應產生，從而降低複雜性並加快處理時間。 工作流程現在可以處理細微的決策，而無需額外的開發工作，從而提高了自動化功能並降低了營運開銷。 為什麼： 在工作流程中嵌入推理可以減少人工干預並加快流程執行速度。",
+        "使用代理節點將代理叫用為工作流程步驟 [Web] 代理節點可讓您將推理直接內嵌至工作流程中。 這意味著更少的手動交接、更快的處理時間以及無需額外開發工作即可處理細緻入微的決策的工作流程，幫助團隊自動化更多端到端流程並減少營運開銷。 藍圖 ID： 566998 變更的內容： 工作流程現在包含一個代理節點，可在單一步驟中執行資料推理、呼叫工具並傳回回應。 先前，這些動作需要多個工作流程步驟和手動協調。 此更新使工作流程能夠處理細緻入微的決策，而無需額外的開發工作，從而提高了自動化並減少了運營開銷。 為什麼： 將推理嵌入工作流程中可以簡化自動化並加速處理。 Teams 可以： 端對端自動化更複雜的流程。 透過最大限度地減少手動工作流程步驟來減少營運開銷。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-studio-2",
+      "fetched_at": "2026-12-22",
+      "id": "aa0766b9eb4a"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Outlook",
+      "title": "",
+      "highlights": [
+        "郵件清單的排序改善 [Windows] 在網頁版 Outlook 或 Windows 版 Outlook 上排序時，如果 [排序依據] 欄位不是 [寄件者]、[主旨] 或 [接收日期] 之一，我們現在會顯示 [排序依據] 值的額外欄 (例如，大小)。 我們也會支援依 [旗標到期日] 排序。 藍圖 ID： 564803 變更的內容： 之前，網頁版和 Windows 版 Outlook 中的排序只會顯示 [寄件者]、[主旨] 或 [接收日期] 欄。 現在，當依 [大小] 或…",
+        "郵件清單的排序改善 [Windows] 在網頁版 Outlook 或 Windows 版 Outlook 上排序時，如果 [排序依據] 欄位不是 [寄件者]、[主旨] 或 [接收日期] 之一，我們現在會顯示 [排序依據] 值的額外欄 (例如，大小)。 我們也會支援依 [旗標到期日] 排序。 藍圖 ID： 564803 變更的內容： 之前，網頁版和 Windows 版 Outlook 中的排序只會顯示 [寄件者]、[主旨] 或 [接收日期] 欄。 現在，當依 [大小] 或 [標幟到期日] 等其他欄位排序時，Outlook 會新增顯示排序值的新欄。 這項變更同時適用於網頁版 Outlook 和 Windows 版 Outlook，改善排序準則的可見度。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#outlook-1",
+      "fetched_at": "2026-12-22",
+      "id": "55fc89584fed"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Teams",
+      "title": "",
+      "highlights": [
+        "Microsoft Teams 中的快速語音註冊 [Windows、Mac] Express 語音註冊可讓您快速輕鬆地在 Teams 中註冊語音。 您的設定檔可啟用語音隔離、演講者辨識、會議室中的身分識別、文字記錄，以及來自 Microsoft 365 Copilot 的增強型會議回顧和深入解析等功能。 如果您還沒有語音設定檔，請移至 Teams 設定中的辨識索引標籤，然後選擇加入以在 Teams 會議期間從音訊註冊您的語音。 系統管理員可以啟用或停用此功能。 藍圖 ID：…",
+        "IT 系統管理員能夠自訂使用者通知訊息，以在通話中錄製和轉錄 [Windows、Mac] 這項功能可讓 IT 系統管理員在 Teams 通話期間自訂部分使用者通知訊息，以進行錄製和謄寫。 藍圖 ID： 567302 詳細資料： 變更的內容： Microsoft Teams 現在可讓 IT 系統管理員自訂在通話期間顯示用於錄製和轉錄的某些使用者通知訊息。 先前，這些通知使用系統提供的標準文字。 這項變更為錄製和謄寫資訊傳達給使用者的方式提供了更大的靈活性，同時在通話期間維持通…",
+        "Microsoft Teams 中的快速語音註冊 [Windows、Mac] Express 語音註冊可讓您快速輕鬆地在 Teams 中註冊語音。 您的設定檔可啟用語音隔離、演講者辨識、會議室中的身分識別、文字記錄，以及來自 Microsoft 365 Copilot 的增強型會議回顧和深入解析等功能。 如果您還沒有語音設定檔，請移至 Teams 設定中的辨識索引標籤，然後選擇加入以在 Teams 會議期間從音訊註冊您的語音。 系統管理員可以啟用或停用此功能。 藍圖 ID： 537269 詳細資料： 變更的內容： Teams 現在提供快速語音註冊，讓使用者在 Teams 會議期間選擇從音訊註冊其語音，以建立語音設定檔。 還沒有語音設定檔的使用者可以透過 Teams 設定中的 [辨識] 索引標籤註冊。",
+        "IT 系統管理員能夠自訂使用者通知訊息，以在通話中錄製和轉錄 [Windows、Mac] 這項功能可讓 IT 系統管理員在 Teams 通話期間自訂部分使用者通知訊息，以進行錄製和謄寫。 藍圖 ID： 567302 詳細資料： 變更的內容： Microsoft Teams 現在可讓 IT 系統管理員自訂在通話期間顯示用於錄製和轉錄的某些使用者通知訊息。 先前，這些通知使用系統提供的標準文字。 這項變更為錄製和謄寫資訊傳達給使用者的方式提供了更大的靈活性，同時在通話期間維持通知體驗。 為什麼： 組織可能需要更符合內部策略、合規性要求或使用者指導的通知措辭。 可自訂的訊息有助於以符合組織需求的方式呈現錄製和謄寫資訊。 請嘗試這樣做： 開啟錄製和轉錄通知的 Teams 系統管理設定。 設定可用的自訂通知訊息文字。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#teams-1",
+      "fetched_at": "2026-12-22",
+      "id": "d314268b4a53"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-17",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Voice editing in Gemini 3.5 Transcribe:",
+        "gemini-3.5-transcribe and",
+        "gemini-3.5-transcribe-live now support voice-driven editing, rewriting,",
+        "and formatting of dictated speech or pre-existing text (sourcetext). See",
+        "the Audio transcription and",
+        "Live transcription guides."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-17-2026",
+      "fetched_at": "2026-12-22",
+      "id": "b63874e910fb"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-17",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched Linked billing in beta with the user-profiles-billing-2026-10-01 beta header. Your customers can now pay for the Claude usage in your app through their own Claude organization. Once a customer links their organization, set b…",
+        "We’ve launched Linked billing in beta with the user-profiles-billing-2026-10-01 beta header. Your customers can now pay for the Claude usage in your app through their own Claude organization. Once a customer links their organization, set billing_policy on each /v1/messages or /v1/chat/completions request to choose who pays."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-17-2026",
+      "fetched_at": "2026-12-22",
+      "id": "c94091183b02"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-16",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms. How Claude marks AI-generated content lists those platforms. If a request to one of thes…",
+        "We’ve added two event types to organization webhooks, which are in beta. We send external_key.failed when your key management service keeps refusing a customer-managed encryption key, and external_key.recovered when the key works again.",
+        "Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms. How Claude marks AI-generated content lists those platforms. If a request to one of these models sets temperature, top_p, or top_k to a non-default value, the text might not carry the watermark."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-16-2026",
+      "fetched_at": "2026-12-22",
+      "id": "ed93dcebf0cb"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-13",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activit…",
+        "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-13-2026",
+      "fetched_at": "2026-12-22",
+      "id": "f1097e87a6dc"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-12",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA): Released",
+        "Gemini Hydrogen (gemini-4-hydrogen),",
+        "bringing cutting-edge intelligence to everyone, with speed and efficiency",
+        "for everyday coding and agentic workflows.",
+        "Available on the free tier and at paid-tier",
+        "pricing of $1.50 per 1M input tokens and",
+        "$7.50 per 1M output tokens, gemini-4-hydrogen introduces a fourth",
+        "xhigh thinking level alongside low,"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-12-2026",
+      "fetched_at": "2026-12-22",
+      "id": "be5ddca66a4a"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-12",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched self-hosted Claude Managed Agents. You run the whole Managed Agents service, not only self-hosted sandboxes, on your own infrastructure, and you store agents, sessions, and session history there. The server sends model req…",
+        "We’ve launched self-hosted Claude Managed Agents. You run the whole Managed Agents service, not only self-hosted sandboxes, on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-12-2026",
+      "fetched_at": "2026-12-22",
+      "id": "1695ffe0d6c6"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-11",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Decision 1 and the Decisions API: Released",
+        "Gemini Decision 1 (gemini-decision-1) and",
+        "the Decisions API for fast, calibrated binary,",
+        "categorical, and rubric decisions across text, images, audio, video, and",
+        "PDFs with zero output tokens. View pricing",
+        "and rate limits, or see the",
+        "Decisions API guide to get started."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-11-2026",
+      "fetched_at": "2026-12-22",
+      "id": "941ad377640c"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-10",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Carbon (gemini-4-carbon) generally available (GA): Released",
+        "Gemini Carbon (gemini-4-carbon), our",
+        "most capable reasoning model built for sustained agentic coding, multimodal",
+        "knowledge work, scientific reasoning, and cybersecurity defense, available",
+        "at introductory pricing of $2.00 per 1M",
+        "input tokens and $10.00 per 1M output tokens through November 30, 2026. See",
+        "What's new in Gemini Carbon to get started."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-10-2026",
+      "fetched_at": "2026-12-22",
+      "id": "04214172f718"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-09",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’…",
+        "Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, to…",
+        "Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized by Anthropic.",
+        "Dreams (research preview) now supports Claude Fable 5.2. See Supported models.",
+        "We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: \"fast\" on your…",
+        "We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program.",
+        "Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, tools, or earlier messages.",
+        "We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: \"fast\" on your request, with no beta header."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-9-2026",
+      "fetched_at": "2026-12-22",
+      "id": "c656db7d69a9"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-06",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Embedding 2 Preview deprecation:",
+        "gemini-embedding-2-preview is",
+        "deprecated. Effective",
+        "November 6, 2026, API requests to gemini-embedding-2-preview route to",
+        "gemini-embedding-2 at",
+        "Gemini Embedding 2 rates. Update your",
+        "model string to gemini-embedding-2. gemini-embedding-2 uses the same API",
+        "schema, pricing, and embedding space, so no other code changes or vector"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-06-2026",
+      "fetched_at": "2026-12-22",
+      "id": "da60cad9e7ed"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-05",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini Omni 1.2 Flash generally available (GA): Released",
+        "Gemini Omni 1.2 Flash",
+        "(gemini-omni-1.2-flash), featuring up to 15-second video generation and",
+        "conversational editing (3 to 10 seconds for first and last frame",
+        "interpolation, and 3 to 10 seconds per-turn video extension up to 30 seconds",
+        "total length), improved character and subject consistency across up to 6",
+        "reference images, 30% lower video output",
+        "pricing ($12.00 per 1M tokens), and"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-05-2026",
+      "fetched_at": "2026-12-22",
+      "id": "b206a46d3376"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-05",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations. The Activity Feed records changes to attestations on the Security posture page in claude.ai Organization settings. The GET /v1/compliance/…",
+        "You can now set up an IP allowlist for your organization in the Claude Console, in beta. Requests to covered services from addresses not on your list are refused, which limits where a leaked API key can be used. Add IPv4 and IPv6 addresses…",
+        "You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API. This capability is in beta. See the Admin API reference. The member stays in the organization and can sign in again.…",
+        "The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations. The Activity Feed records changes to attestations on the Security posture page in claude.ai Organization settings. The GET /v1/compliance/organizations/{organization_id}/security_posture endpoint returns an organization’s current Security posture results.",
+        "You can now set up an IP allowlist for your organization in the Claude Console, in beta. Requests to covered services from addresses not on your list are refused, which limits where a leaked API key can be used. Add IPv4 and IPv6 addresses or CIDR ranges, up to 1,000 per organization. See IP allowlisting for what’s covered and how to set it up.",
+        "You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API. This capability is in beta. See the Admin API reference. The member stays in the organization and can sign in again. See Sign a member out everywhere for the beta header and what the request doesn’t end."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-5-2026",
+      "fetched_at": "2026-12-22",
+      "id": "8c315f05bb80"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-04",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "匯報於 2026 年 10 月 28 日至 2026 年 11 月 3 日之間發行。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#november-4-2026",
+      "fetched_at": "2026-12-22",
+      "id": "86be7c75f2e2"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-04",
+      "category": "Excel",
+      "title": "",
+      "highlights": [
+        "直接從 Copilot 聊天窗格回應瀏覽至您的活頁簿變更 [Windows、Web、Mac] 在 Excel 中的 Copilot 中，回應包含醒目提示在活頁簿中進行變更之處的連結。 直接瀏覽至新的工作表、表格、範圍和圖表和圖形等物件。 變更的內容： 在 Copilot 聊天回應中，現在您可以按一下連結，直接進入活頁簿中的變更。 先前，您必須在回應中尋找變更，並自行在工作表中瀏覽。 為什麼： 我們希望您瞭解 Copilot 在何處進行編輯，並直接從聊天回應將您與之連繫。 這…",
+        "直接從 Copilot 聊天窗格回應瀏覽至您的活頁簿變更 [Windows、Web、Mac] 在 Excel 中的 Copilot 中，回應包含醒目提示在活頁簿中進行變更之處的連結。 直接瀏覽至新的工作表、表格、範圍和圖表和圖形等物件。 變更的內容： 在 Copilot 聊天回應中，現在您可以按一下連結，直接進入活頁簿中的變更。 先前，您必須在回應中尋找變更，並自行在工作表中瀏覽。 為什麼： 我們希望您瞭解 Copilot 在何處進行編輯，並直接從聊天回應將您與之連繫。 這有助於建立對變更的信心，並讓您在閱讀聊天窗格中的回應時進行檢閱。 請嘗試這樣做： 傳送提示給 Copilot 修改活頁簿的位置。 聊天回應會以不同的格式顯示變更，並帶有醒目提示，指出您可以按一下進行瀏覽的連結。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#excel",
+      "fetched_at": "2026-12-22",
+      "id": "62ff7b8dd1c5"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-04",
+      "category": "Microsoft 365 系統管理中心",
+      "title": "",
+      "highlights": [
+        "代理使用情況報告 [Web] 新的代理程式使用情況報告將在 Microsoft 365 系統管理中心提供。 報告的範圍將包括 Microsoft 365 Copilot 和 Copilot Chat 中的代理程式，以及 M365 Copilot 授權和未授權使用者的使用情況。 該報告將包括作用中客服專員使用者總數、作用中客服專員總數、按授權和未授權使用者細分的活躍使用者，以及按發行者類型 (（即使用者建立的代理程式、由您的組織建立的代理程式、Microsoft建立的代理程式…",
+        "Microsoft 365 Copilot 搜尋 的權威內容管理 [網頁] 指定和管理視為權威內容的 SharePoint 網站，以增強其在 Microsoft 365 Copilot 搜尋中的相關性和排名。 在 Microsoft 365 系統管理中心中的 [Copilot > 搜尋>授權內容] 底下，新增及管理最多 100 個 SharePoint 網站。 #copilotcontrolsystem 藍圖 ID： 503553 變更的內容： Microsoft 365…",
+        "代理使用情況報告 [Web] 新的代理程式使用情況報告將在 Microsoft 365 系統管理中心提供。 報告的範圍將包括 Microsoft 365 Copilot 和 Copilot Chat 中的代理程式，以及 M365 Copilot 授權和未授權使用者的使用情況。 該報告將包括作用中客服專員使用者總數、作用中客服專員總數、按授權和未授權使用者細分的活躍使用者，以及按發行者類型 (（即使用者建立的代理程式、由您的組織建立的代理程式、Microsoft建立的代理程式、Microsoft合作夥伴建立的代理程式)。 該報告還將包括每個使用者、代理和使用者-代理對的使用詳細資訊。",
+        "Microsoft 365 Copilot 搜尋 的權威內容管理 [網頁] 指定和管理視為權威內容的 SharePoint 網站，以增強其在 Microsoft 365 Copilot 搜尋中的相關性和排名。 在 Microsoft 365 系統管理中心中的 [Copilot > 搜尋>授權內容] 底下，新增及管理最多 100 個 SharePoint 網站。 #copilotcontrolsystem 藍圖 ID： 503553 變更的內容： Microsoft 365 系統管理中心會在 Copilot > 搜尋>授權內容下引進集中式控管層。 具有全域系統管理員或全域讀取者角色的系統管理員可以檢視、新增、刪除及大量匯入或匯出多達 100 個權威 SharePoint 網站。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-admin-center-2",
+      "fetched_at": "2026-12-22",
+      "id": "003f4a5aac4b"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-04",
+      "category": "Microsoft 365 Copilot",
+      "title": "",
+      "highlights": [
+        "SharePoint 清單代理程式 [Web] 透過智慧型結構描述產生和設定，讓 Copilot 使用者能夠透過提示輕鬆建立清單。 此代理程式可協助團隊快速將結構化資訊和 Copilot 回應轉換成 Microsoft 清單。 藍圖 ID： 534606 變更的內容： Copilot 使用者現在可以使用 SharePoint 清單代理程式，透過自然語言提示建立 Microsoft 清單。 代理程式會根據提供的資訊產生清單結構和設定。 Teams 可以將結構化資訊和 Copi…",
+        "Copilot Cowork 支援在本機 Microsoft Edge 瀏覽器中使用 [Web] Copilot Cowork 可以在您的裝置上使用 Microsoft Edge，以完成工作中的 Web 型步驟，包括在您已登入的網站上。 Cowork 會在個別的 Edge 索引標籤中運作，而您會在 Cowork 交談中追蹤其進度。 變更的內容： 當工作需要瀏覽器時，Cowork 可以使用您的本機 Microsoft Edge 瀏覽器代表您瀏覽頁面、收集資訊、填寫表單，並完成…",
+        "SharePoint 清單代理程式 [Web] 透過智慧型結構描述產生和設定，讓 Copilot 使用者能夠透過提示輕鬆建立清單。 此代理程式可協助團隊快速將結構化資訊和 Copilot 回應轉換成 Microsoft 清單。 藍圖 ID： 534606 變更的內容： Copilot 使用者現在可以使用 SharePoint 清單代理程式，透過自然語言提示建立 Microsoft 清單。 代理程式會根據提供的資訊產生清單結構和設定。 Teams 可以將結構化資訊和 Copilot 產生的內容轉換成清單，只需較少手動設定。 為什麼： 建立清單通常需要手動規劃和設定，才能擷取資料。 自動結構描述產生可減少設定工作量，並協助團隊更快速地組織資訊。 請嘗試這樣做： 開啟 Copilot 並描述您要建立的清單。",
+        "Copilot Cowork 支援在本機 Microsoft Edge 瀏覽器中使用 [Web] Copilot Cowork 可以在您的裝置上使用 Microsoft Edge，以完成工作中的 Web 型步驟，包括在您已登入的網站上。 Cowork 會在個別的 Edge 索引標籤中運作，而您會在 Cowork 交談中追蹤其進度。 變更的內容： 當工作需要瀏覽器時，Cowork 可以使用您的本機 Microsoft Edge 瀏覽器代表您瀏覽頁面、收集資訊、填寫表單，並完成支援的動作。 由於 Cowork 會透過您的本機 Edge 工作階段運作，因此它可以使用您已登入的網站，並具有您相同的存取權。 認證、Cookie 和工作階段權杖會保留在您的裝置上。 為什麼： 許多工作流程都包含網站上發生的步驟。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-2",
+      "fetched_at": "2026-12-22",
+      "id": "56090d948529"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-11-04",
+      "category": "Microsoft 365 Copilot 擴充性",
+      "title": "",
+      "highlights": [
+        "使用者可以在研究工具中使用 HubSpot 連接器 [Web] HubSpot 連接器允許使用 Researcher 代理的使用者能夠利用來自 HubSpot 的第三方資訊，使用相關資訊豐富產生的回應。 藍圖 ID： 501292 變更的內容： 研究員代理現在支援 HubSpot 連接器，允許用戶從 HubSpot 提取相關數據以增強產生的回應。 以前，Researcher 並未與 HubSpot 資料整合。 此更新透過整合 HubSpot 資訊，實現更明智且上下文豐富的輸…",
+        "使用者可以在研究工具中使用 HubSpot 連接器 [Web] HubSpot 連接器允許使用 Researcher 代理的使用者能夠利用來自 HubSpot 的第三方資訊，使用相關資訊豐富產生的回應。 藍圖 ID： 501292 變更的內容： 研究員代理現在支援 HubSpot 連接器，允許用戶從 HubSpot 提取相關數據以增強產生的回應。 以前，Researcher 並未與 HubSpot 資料整合。 此更新透過整合 HubSpot 資訊，實現更明智且上下文豐富的輸出。 為什麼： 新增 HubSpot 資料可提高研究員代理回應的準確性和相關性，支援更好的決策和內容創建。 請嘗試這樣做： 在 Microsoft 365 中開啟研究工具代理程式。 連接到 HubSpot 連接器。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes#microsoft-365-copilot-extensibility-2",
+      "fetched_at": "2026-12-22",
+      "id": "d45c9da41a86"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-04",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Voice remixing for Gemini 3.8 TTS: Released",
+        "Voice remixing, which lets you modify an existing",
+        "prebuilt or designed voice using natural-language",
+        "instructions to create a new, independent stored voice. Use",
+        "POST /v1beta/voices with gemini-3.8-flash-tts (or remix interactively in",
+        "Google AI Studio) to generate",
+        "a voice... ID, then synthesize speech with",
+        "Gemini 3.8 Flash TTS or"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-04-2026",
+      "fetched_at": "2026-12-22",
+      "id": "11c503599f4c"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-04",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body. Each API error now carries the API’s error code, message, and details, and each error code has its own exception class (in Go, a…",
+        "We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body. Each API error now carries the API’s error code, message, and details, and each error code has its own exception class (in Go, a constant). To use error codes, update to the latest version of the SDK. See Handle errors."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-4-2026",
+      "fetched_at": "2026-12-22",
+      "id": "cb96753d3cb2"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-11-03",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Text generated by Claude Mythos 5, Claude Opus 4.7, and Claude Sonnet 4.6 carries Anthropic’s text watermark on the platforms listed in How Claude marks AI-generated content. On Claude Sonnet 4.6, text generated for a request that sets te…",
+        "Text generated by Claude Mythos 5, Claude Opus 4.7, and Claude Sonnet 4.6 carries Anthropic’s text watermark on the platforms listed in How Claude marks AI-generated content. On Claude Sonnet 4.6, text generated for a request that sets temperature, top_p, or top_k to a non-default value might not carry it. See Text watermark."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-3-2026",
+      "fetched_at": "2026-12-22",
+      "id": "2c55884a247c"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-11-02",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 2.5 Pro deprecation:",
+        "gemini-2.5-pro is",
+        "deprecated and is no longer",
+        "available to select in Google AI Studio. Effective December 1, 2026, all API",
+        "requests to gemini-2.5-pro will automatically route to",
+        "gemini-3.8-flash and be billed at",
+        "Gemini 3.8 Flash rates. Before December 1,",
+        "2026, update your model string to gemini-3.8-flash and review the"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#11-02-2026",
+      "fetched_at": "2026-12-22",
+      "id": "49dfda976864"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-11",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "自動模型選擇器 ｜ 任務的最佳模型。 包含 快速 選項，可更快回應。 ｜ 何時使用自動",
+        "GPT 6.2 Sol 模型 ｜ 聰明且有效率，適合繁重工作。 包含 快速 選項，可更快回應。 ｜ 為 Cowork 選擇模型",
+        "GPT 6.2 Astra 模型 ｜ 解決棘手問題的最新型號。 ｜ 為 Cowork 選擇模型",
+        "Copilot Cowork 的 Planner 外掛程式 ｜ Planner 外掛將 Planner 與 Cowork 連結起來。 ｜ 什麼是 Planner 外掛？",
+        "OneNote 支援 ｜ 閱讀 OneNote 筆記本，並在可編輯時，經你同意更新頁面。 ｜ 使用 OneNote 筆記本",
+        "Claude Fable 5.2 模型 ｜ Fable 5.2 可在型號選擇器中提供給特定客戶，取代 Fable 5.1。 Fable 5.2 需要資料保留。 ｜ 為 Cowork 選擇模型",
+        "Claude Opus 5.5 快速選項 ｜ Claude Opus 5.5 包含 快速 選項，可加快回應速度。 ｜ 為 Cowork 選擇模型",
+        "GPT 5.5 與 5.6 Terra 已退役 ｜ GPT 5.5 與 5.6 Terra 已不再在模型選擇器中提供。 由 Microsoft 在 Azure 上架的 GPT 6.1 Sol 取代了 GPT 5.5。 ｜ 為 Cowork 選擇模型"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-1",
+      "fetched_at": "2026-12-22",
+      "id": "9eca820cedca"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-11",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "新增指導文件 ｜ 新增了關於使用 Cowork 規劃與實施業務流程的指引，關於根據業務成果、證據與控制措施選擇實施方式的指引，以及利用試點計畫決定是否擴展。 ｜ 規劃並實施 Copilot Cowork 的業務流程",
+        "新增政府雲端文件 ｜ 新增有關在政府社群雲（GCC）中使用 Cowork 的資訊，包括存取需求、功能差異及疑難排解。 ｜ 在 Government Community Cloud (GCC) 中使用 Cowork",
+        "將 自訂 頁面重新命名為 外掛程式 ｜ 「插件」 頁面是你的插件和技能所在。 在同一個地方瀏覽、安裝並分享外掛與技能。 透過引導式對話創造新技能。 ｜ 自訂 Cowork"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-1",
+      "fetched_at": "2026-12-22",
+      "id": "0dc35a16cecc"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-10-30",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Computer Use generally available (GA): Released the",
+        "Computer Use tool to general availability (GA) across",
+        "the Interactions and GenerateContent APIs."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#10-30-2026",
+      "fetched_at": "2026-12-22",
+      "id": "d4eb4e01d59a"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-10-27",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini API CLI (gemini-api) beta: Released the [Gemini API",
+        "CLI](/docs/cli) (gemini-api), a stateless, zero-dependency command-line",
+        "client for AI coding agents, scripts, and CI pipelines. Use gemini-api on",
+        "the Interactions API to generate text and",
+        "media, analyze files, and run Gemini managed agents. See the",
+        "Gemini API CLI guide to get started."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#10-27-2026",
+      "fetched_at": "2026-12-22",
+      "id": "225344ba527a"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-10-26",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Generate Content API storage on by default: New projects using the",
+        "Generate Content API (generateContent, streamGenerateContent, and",
+        "batchGenerateContent) on the paid tier now store requests by default",
+        "(store=true), matching the Interactions API. Existing projects",
+        "keep their current setting. To opt out, set store=false on individual",
+        "requests or turn off Generate Content API logging in the Settings panel",
+        "of the Logs and Datasets dashboard. See",
+        "Logs and datasets for details."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#10-26-2026",
+      "fetched_at": "2026-12-22",
+      "id": "47dbac965626"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-10-13",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 4 Argon (gemini-4-argon) generally available (GA): Released",
+        "Gemini 4 Argon (gemini-4-argon), our most",
+        "capable model built for complex coding, agentic, math, and science tasks.",
+        "For API changes, pricing, and migration guidance, see",
+        "What's new in Gemini 4 Argon."
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#10-13-2026",
+      "fetched_at": "2026-12-22",
+      "id": "e1eec597976c"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-10-08",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Gemini 3.7 Flash deprecation:",
+        "gemini-3.7-flash is deprecated and has been",
+        "replaced by gemini-3.8-flash. It is no longer",
+        "available to select in Google AI Studio, and API requests to",
+        "gemini-3.7-flash are automatically routed to gemini-3.8-flash. Update",
+        "your model string to gemini-3.8-flash and review the",
+        "Gemini 3.8 Flash guide.",
+        "Gemini 3.5 Flash deprecation:"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#10-08-2026",
+      "fetched_at": "2026-12-22",
+      "id": "d91651ac0be1"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-10",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "在 首頁 索引標籤中開啟 Cowork (Frontier) ｜ 選取 首頁 索引標籤。 聊天 和 Cowork 切換按鈕會出現在交談方塊中。 ｜ Copilot Cowork 概述",
+        "會計、財務與資本市場外掛 ｜ Accounting for Cowork (Frontier Public)、Finance for Cowork 和 Capital Markets for Cowork 新增適用於會計工作、財務規劃與模型以及投資研究和交易資料的角色特定技能。 ｜ 基於角色與產業的外掛",
+        "GPT 6.1 Sol 模型 ｜ GPT 6.1 Sol 可在模型選擇器中提供，作為一個智能且高效的辛勤工作模型，取代 GPT 6 Sol。 ｜ 為 Cowork 選擇模型",
+        "Grok 4.7 模型 ｜ Grok 4.7 可在模型選擇器中使用，適用於長篇文件、程式設計及多步驟任務。 Grok 4.7 由 xAI 作為獨立處理器提供。 ｜ 為 Cowork 選擇模型",
+        "專案 ｜ 在 Copilot Cowork 中使用專案來整合相關任務、指示和上下文。 從專案啟動任務，回到相關聊天室，並檢視這些任務產生的檔案。 ｜ 在 Copilot Cowork 中使用專案",
+        "參考過去的聊天和任務 ｜ 在內容選擇器中，從 Copilot 將先前的 Copilot Chat 交談和 Cowork 工作新增至提示，以延續之前的決策與結果。 ｜ 參考之前的聊天與任務"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-2",
+      "fetched_at": "2026-12-22",
+      "id": "9b45e6ac9808"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-10",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "這些更新擴充了你可以在 Cowork 中使用的連接器和事件驅動觸發器。",
+        "擴充連接器支援 ｜ 使用 Power Platform 和 Copilot 連接器，將 Cowork 連接到更多外部資料來源和服務。 ｜ 在 Cowork 中使用插件",
+        "非 Microsoft 事件驅動觸發器 ｜ 從支援的非 Microsoft 連接器與外掛中的事件開始任務，例如在客戶關係管理系統中新增案件時。 ｜ 設定事件驅動任務"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-2",
+      "fetched_at": "2026-12-22",
+      "id": "4985ebf6bd8a"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-09",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "應用程式技能 (Frontier) ｜ 從描述建立輕量型互動式應用程式，而不需要撰寫程式碼。 在聊天中微調您的應用程式，然後開啟、發佈應用程式，並與組織中的人員共用。 ｜ 在 Copilot Cowork 中建立應用程式（預覽版）",
+        "Claude Fable 5.1 模型 ｜ Fable 5.1 現已可在模型選擇器中選用，作為適合高要求工作的最先進模型，並已取代 Fable 5。 ｜ 為 Cowork 選擇模型",
+        "GPT 6 Astra 模型 ｜ GPT 6 Astra 可於模型選擇器中取得，作為解決困難問題的最新模型。 ｜ 為 Cowork 選擇模型",
+        "行動應用程式上的外掛程式 ｜ 外掛程式可在行動應用程式中找到並進行設定。 若要找到這些技能，請選取「附加功能表 (+) > 技能」。 ｜ Cowork 常見問題"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-3",
+      "fetched_at": "2026-12-22",
+      "id": "f8b23e6aa437"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-09",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "編輯現有的 Office 檔案 ｜ 編輯 OneDrive 和 SharePoint 中的 Word、Excel 和 PowerPoint 檔案，同時保留共用檔案及其現有的版本歷程記錄。 ｜ 編輯現有的 Office 檔案"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-3",
+      "fetched_at": "2026-12-22",
+      "id": "60ddbb40b2fb"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-08",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "外掛程式工具的工作區檔案輸入 ｜ 外掛程式連接器工具可以接收來自您工作階段的檔案作為輸入。 外掛程式作者以 contentEncoding: base64 宣告工具參數，而 Cowork 會在呼叫工具之前將工作區檔案解析成內容，讓工具得以轉換文件、分析影像，或將檔案附加至另一個系統。 ｜ 接受來自 Cowork 工作區的檔案",
+        "使用本機瀏覽器 ｜ 這項功能已從 Frontier 轉為正式發行，提供給所有 Microsoft 365 Copilot 租用戶。 Cowork 可以在您的裝置上的 Microsoft Edge 中，使用您現有的登入資訊和貴組織的原則，為您執行網頁工作。 需要安裝 Edge。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-4",
+      "fetched_at": "2026-12-22",
+      "id": "381976a9bd22"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-08",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "事件導向任務 ｜ 設定在發生特定事件時執行的工作，例如收到符合條件的電子郵件或 Teams 訊息時 (包括您被 @mentioned)。 在訊息中描述要留意的事項，Cowork 就會提出自動化建議，供您檢閱並確認。 事件驅動的工作會與排程提示一起顯示在「自動化」頁面上。 ｜ 設定事件驅動任務"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-4",
+      "fetched_at": "2026-12-22",
+      "id": "eecc3d6b6f39"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-06",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Cowork 現已正式提供給所有 Microsoft 365 Copilot 租戶使用。 此版本帶來了新模型、圖像生成、瀏覽器操作、自訂頁面，以及用量計費。"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#june-2026-general-availability",
+      "fetched_at": "2026-12-22",
+      "id": "862d0b652eaf"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-06",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "一般可用性 ｜ Microsoft Copilot Cowork 已正式發行，支援第 1 層語言，提供給全球所有 Microsoft 365 Copilot 租用戶。 ｜ Cowork 概覽",
+        "Claude Opus 4.8 模型 ｜ Opus 4.8 可作為模型選擇器中的模型選項提供。 ｜ 使用 Cowork",
+        "Claude Sonnet 5 模型 ｜ Sonnet 5 可在模型選擇器中選用，作為日常任務的高效選擇，取代 Sonnet 4.6。 ｜ 為 Cowork 選擇模型",
+        "Claude Fable 5（預覽）模型 ｜ Fable 5 可在模型選擇器中以預覽版使用，協助你因應最艱鉅的挑戰。 《神鬼寓言 5》預設為關閉;系統管理員會在 Microsoft 365 系統管理中心中的 Copilot 設定底下將它開啟。 Fable 5 需要資料保留，因此您對該模型的提示和回應會由模型提供者保留，而 Cowork 會在選取時顯示橫幅。 ｜ 資料保留",
+        "影像產生 ｜ Cowork 可以使用 ChatGPT Images 2.0 生成圖像。 在聊天中要求產生影像，Cowork 就會將影像儲存到您的交談和 OneDrive 輸出資料夾。 ｜ 產生圖片",
+        "使用本機瀏覽器（Frontier） ｜ Cowork 可以在您的裝置上的 Microsoft Edge 中，使用您現有的登入資訊和貴組織的原則，為您執行網頁工作。 屬於 Frontier 功能，且需要安裝 Edge。 ｜ 使用本地瀏覽器搭配 Cowork",
+        "自訂頁面 ｜ 單一的 自訂 頁面集中顯示你的外掛和技能。 在一個地方瀏覽、安裝和共享插件和技能;透過引導式交談建立新技能。 ｜ 自訂 Cowork",
+        "引導式技能建立器 ｜ 在 自訂 > 技能 索引標籤中，選取 新增 > 建立新的 來建立新技能。Cowork 會在引導式交談中引導您命名、描述及撰寫技能。 ｜ 創建自訂技能"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-5",
+      "fetched_at": "2026-12-22",
+      "id": "772065c7dedd"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-06",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "擴充的外掛程式目錄 ｜ Microsoft 365 App Store 在推出時列出了 Microsoft 及合作夥伴為 Cowork 提供的外掛，包括 Microsoft 外掛（Dynamics 365 Customer Service、Dynamics 365 Sales、Dynamics 365 ERP，Fabric IQ）以及合作夥伴連接器（Jira、Salesforce、ServiceNow、SAP ERP、Workday HCM、Zendesk 等）。 ｜ Co…",
+        "改版的系統管理員治理 ｜ 管理指南涵蓋模型切換、瀏覽器使用控制、消費可見性及 Purview 整合，集中於一處。 ｜ 管理您組織的 Cowork",
+        "MCP 應用程式支援 ｜ 在 Copilot Cowork 中製作及轉譯來自 MCP 伺服器的互動式 UI Widget ｜ Copilot Cowork MCP 應用程式外掛作者指南",
+        "擴充的外掛程式目錄 ｜ Microsoft 365 App Store 在推出時列出了 Microsoft 及合作夥伴為 Cowork 提供的外掛，包括 Microsoft 外掛（Dynamics 365 Customer Service、Dynamics 365 Sales、Dynamics 365 ERP，Fabric IQ）以及合作夥伴連接器（Jira、Salesforce、ServiceNow、SAP ERP、Workday HCM、Zendesk 等）。 ｜ Cowork 可用的外掛"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-5",
+      "fetched_at": "2026-12-22",
+      "id": "46d668bfe1a2"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-05",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "Claude Opus 4.7 模型 ｜ Opus 4.7 可在模型選擇器中選用。 ｜ 使用 Cowork",
+        "行動應用程式支援 ｜ Cowork 可透過 Microsoft Copilot 行動裝置應用程式 在 iPhone 和 Android 上使用。 ｜ 在行動裝置上使用 Cowork"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-6",
+      "fetched_at": "2026-12-22",
+      "id": "73158d2fe8f9"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-04",
+      "category": "新功能",
+      "title": "",
+      "highlights": [
+        "擴充的技能支援 ｜ 您可以透過自然語言或 OneDrive 新增 50 項自訂技能。 ｜ 管理你的任務",
+        "OneDrive 中的 Markdown 支援 ｜ OneDrive 和 SharePoint 原生支援 Markdown 檔案，包括自訂技能檔案。 ｜ 在 SharePoint 與 OneDrive 中引入 Markdown 支援",
+        "搜尋任務歷史記錄 ｜ 首頁工作清單可捲動，包含搜尋和狀態篩選，取代靜態的五個項目檢視。 ｜ 管理你的任務",
+        "應用程式中的通知 ｜ 當需要使用者輸入或任務完成時，系統會透過快顯視窗通知使用者。 ｜ 管理你的任務",
+        "Plugins ｜ 從 Microsoft 365 App Store 瀏覽、安裝及管理外掛程式，以新增技能和連接器。 ｜ 使用插件"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-7",
+      "fetched_at": "2026-12-22",
+      "id": "a160a9a9fb3a"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-04",
+      "category": "Enhancements",
+      "title": "",
+      "highlights": [
+        "較長的提示詞 ｜ 對話框最多支援 250,000 個字元，較 16,000 字元有所增加。 ｜ 輸入訊息",
+        "改善貼上處理 ｜ 從 Teams、Outlook 或瀏覽器貼上混合內容可正確保留文字。 ｜ 附加檔案",
+        "更豐富的 Teams 訊息 ｜ 張貼至 Teams 的訊息可以包含含有結構化資料的格式化卡片。 ｜ 通訊",
+        "行事曆時區顯示 ｜ 活動時間會以您當地的時區顯示，並附帶時區縮寫。 ｜ 行事曆與會議"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-6",
+      "fetched_at": "2026-12-22",
+      "id": "bdf205737760"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "release_date": "2026-04",
+      "category": "相關資訊",
+      "title": "",
+      "highlights": [
+        "Cowork 概覽",
+        "開始使用 Cowork",
+        "使用 Cowork",
+        "Cowork 常見問題"
+      ],
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#related-information",
+      "fetched_at": "2026-12-22",
+      "id": "d2e7bf999ca8"
     }
   ]
 }

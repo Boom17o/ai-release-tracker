@@ -1,44 +1,909 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Release Notes 追蹤看板</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root, [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0f1419;
+      --bg-glass: rgba(15, 20, 25, 0.9);
+      --surface: #171e26;
+      --surface-hover: #1d2630;
+      --surface-2: #121820;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text: #e6edf3;
+      --text-secondary: #bcc8d6;
+      --muted: #8b98a8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.14);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.14);
+      --violet: #a78bfa;
+      --violet-soft: rgba(167, 139, 250, 0.15);
+      --code-bg: rgba(148, 163, 184, 0.14);
+      --code-text: #bae6fd;
+      --price-bg: rgba(52, 211, 153, 0.13);
+      --price-text: #6ee7b7;
+      --radius: 12px;
+    }
+
+    [data-theme="light"] {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --bg-glass: rgba(246, 247, 249, 0.92);
+      --surface: #ffffff;
+      --surface-hover: #f9fafb;
+      --surface-2: #eef1f5;
+      --border: rgba(15, 23, 42, 0.1);
+      --border-strong: rgba(15, 23, 42, 0.22);
+      --text: #111827;
+      --text-secondary: #374151;
+      --muted: #6b7280;
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.1);
+      --amber: #b45309;
+      --amber-soft: rgba(217, 119, 6, 0.12);
+      --emerald: #047857;
+      --emerald-soft: rgba(5, 150, 105, 0.11);
+      --rose: #be123c;
+      --rose-soft: rgba(225, 29, 72, 0.1);
+      --violet: #6d28d9;
+      --violet-soft: rgba(124, 58, 237, 0.1);
+      --code-bg: rgba(15, 23, 42, 0.06);
+      --code-text: #0369a1;
+      --price-bg: rgba(5, 150, 105, 0.1);
+      --price-text: #047857;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 16px;
+      margin-bottom: 18px;
+    }
+
+    .title {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .stats-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stats-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    /* Sticky Toolbar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin: 0 -20px 24px;
+      padding: 12px 20px;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 240px;
+      min-width: 180px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 15px;
+      height: 15px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .input, .select, .btn {
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.83rem;
+      font-family: inherit;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .input {
+      width: 100%;
+      padding: 0 12px 0 33px;
+    }
+
+    .input::placeholder { color: var(--muted); }
+
+    .input:focus, .select:focus, .btn:focus-visible {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .select {
+      appearance: none;
+      -webkit-appearance: none;
+      padding: 0 28px 0 10px;
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238b98a8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 9px center;
+    }
+
+    .btn {
+      padding: 0 11px;
+      cursor: pointer;
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+      background: var(--surface-2);
+    }
+
+    .seg button {
+      height: 34px;
+      padding: 0 10px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .seg button.active {
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    /* Source Pills */
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--surface);
+    }
+
+    .pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .pill-count {
+      font-size: 0.69rem;
+      opacity: 0.78;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Timeline Groups */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .date-header {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 10px;
+      padding-left: 2px;
+    }
+
+    .date-title {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .date-count {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .entry-list {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    /* Entry Row (Reader Style) */
+    .entry {
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.14s ease, opacity 0.14s ease;
+    }
+
+    .entry:last-child { border-bottom: none; }
+
+    .entry.is-read { opacity: 0.54; }
+    .entry.is-read:hover, .entry.is-open { opacity: 1; }
+
+    .entry-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 16px;
+      cursor: pointer;
+    }
+
+    .entry-head:hover { background: var(--surface-hover); }
+
+    .entry-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .entry-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 5px;
+      font-size: 0.72rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-ms { background: var(--accent-soft); color: var(--accent); }
+    .badge-google { background: var(--emerald-soft); color: var(--emerald); }
+    .badge-anthropic { background: var(--amber-soft); color: var(--amber); }
+    .badge-openai { background: var(--violet-soft); color: var(--violet); }
+    .badge-default { background: var(--surface-2); color: var(--text-secondary); }
+
+    .source-label { color: var(--muted); }
+
+    .tag {
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .tag-launch { background: var(--violet-soft); color: var(--violet); }
+    .tag-price { background: var(--emerald-soft); color: var(--emerald); }
+    .tag-break { background: var(--rose-soft); color: var(--rose); }
+    .tag-dev { background: var(--surface-2); color: var(--text-secondary); border-color: var(--border); }
+
+    .entry-title-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .unread-dot {
+      flex-shrink: 0;
+      width: 6px;
+      height: 6px;
+      margin-top: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .entry.is-read .unread-dot { display: none; }
+
+    .entry-title {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--text);
+      max-width: 72ch;
+      overflow-wrap: anywhere;
+    }
+
+    .entry-preview {
+      margin: 4px 0 0;
+      font-size: 0.83rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 74ch;
+    }
+
+    .entry.is-open .entry-preview { display: none; }
+
+    .entry-side {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .icon-btn {
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .icon-btn:hover { background: var(--surface-2); color: var(--amber); }
+    .icon-btn.active { color: var(--amber); background: var(--amber-soft); }
+
+    .read-btn {
+      height: 26px;
+      padding: 0 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.71rem;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .read-btn:hover { background: var(--surface-2); color: var(--text); }
+    .read-btn.active { color: var(--muted); }
+
+    .chevron {
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.75rem;
+      transition: transform 0.16s ease;
+    }
+
+    .entry.is-open .chevron { transform: rotate(180deg); color: var(--accent); }
+
+    /* Expanded Body */
+    .entry-body {
+      display: none;
+      padding: 0 18px 16px 30px;
+      border-top: 1px dashed var(--border);
+      background: rgba(0, 0, 0, 0.08);
+    }
+
+    [data-theme="light"] .entry-body {
+      background: rgba(15, 23, 42, 0.018);
+    }
+
+    .entry.is-open .entry-body { display: block; }
+
+    .highlights {
+      margin: 14px 0 12px;
+      padding-left: 18px;
+      max-width: 72ch;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      color: var(--text-secondary);
+      font-size: 0.89rem;
+      line-height: 1.68;
+      overflow-wrap: anywhere;
+    }
+
+    .highlights li::marker { color: var(--muted); }
+
+    .inline-code {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--code-bg);
+      color: var(--code-text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82em;
+    }
+
+    .pill-price {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: var(--price-bg);
+      color: var(--price-text);
+      font-weight: 600;
+      font-size: 0.86em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .no-summary {
+      margin: 12px 0 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .body-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .source-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .source-link:hover { text-decoration: underline; }
+
+    .empty {
+      padding: 48px 20px;
+      text-align: center;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 680px) {
+      .container { padding: 18px 12px 56px; }
+      .toolbar { margin: 0 -12px 18px; padding: 10px 12px; }
+      .entry-head { flex-direction: column; gap: 8px; padding: 12px 13px; }
+      .entry-side { align-self: flex-end; }
+      .entry-body { padding: 0 14px 14px 16px; }
+      .read-btn { font-size: 0.7rem; }
+    }
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen p-6">
-  <div class="max-w-5xl mx-auto">
-    <header class="mb-6 flex flex-col md:flex-row md:items-end md:justify-between gap-2">
+<body>
+  <div class="container">
+    <header class="header">
       <div>
-        <h1 class="text-2xl font-bold tracking-tight">AI Release Notes 追蹤看板</h1>
-        <p class="text-sm text-slate-400">自動彙整 Microsoft / Google / Anthropic / OpenAI 官方更新</p>
+        <h1 class="title">AI Release Notes 追蹤看板</h1>
+        <p class="subtitle">預設精簡快掃，點開單則閱讀完整重點與原文段落</p>
       </div>
-      <div id="updatedAt" class="text-xs text-slate-400">載入中...</div>
+      <div class="meta">
+        <span id="statsBadge" class="stats-badge">
+          <span class="stats-dot"></span>
+          <span>載入中...</span>
+        </span>
+        <span id="updatedAt"></span>
+        <button id="themeBtn" class="btn" type="button" aria-label="切換深淺色主題">☀ 淺色</button>
+      </div>
     </header>
 
-    <div class="flex flex-col sm:flex-row gap-3 mb-6">
-      <input id="searchInput" type="text" placeholder="搜尋關鍵字（例如：Copilot、Gemini、Claude）..."
-        class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-sky-500" />
-      <select id="vendorFilter"
-        class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-sky-500">
-        <option value="">全部廠商</option>
-      </select>
-    </div>
+    <section class="toolbar" aria-label="篩選與搜尋">
+      <div class="controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="searchInput" class="input" type="text" placeholder="搜尋關鍵字（Outlook、Opus、Gemini、API）..." />
+        </div>
+        <div class="control-group">
+          <select id="vendorFilter" class="select" aria-label="篩選廠商">
+            <option value="">全部廠商</option>
+          </select>
+          <select id="viewFilter" class="select" aria-label="篩選閱讀狀態">
+            <option value="all">全部狀態</option>
+            <option value="unread">只看未讀</option>
+            <option value="bookmarked">★ 收藏</option>
+          </select>
+          <div class="seg" role="group" aria-label="檢視模式">
+            <button type="button" data-mode="compact" class="active">精簡</button>
+            <button type="button" data-mode="expanded">展開</button>
+          </div>
+          <button id="markAllReadBtn" class="btn" type="button">全部已讀</button>
+        </div>
+      </div>
+      <div id="sourcePills" class="pills"></div>
+    </section>
 
-    <div id="list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    <main id="timeline" class="timeline"></main>
   </div>
 
   <script>
+    const READ_KEY = 'ai_tracker_read_v1';
+    const BOOKMARK_KEY = 'ai_tracker_bookmarks_v1';
+    const THEME_KEY = 'ai_tracker_theme_v1';
+    const MODE_KEY = 'ai_tracker_mode_v1';
+    const GENERIC_TITLES = new Set(['一般更新', 'Changelog', '更新', 'General', '']);
+
     let allItems = [];
+    let selectedSource = '';
+    let viewMode = localStorage.getItem(MODE_KEY) || 'compact';
+    const openIds = new Set();
+    const closedIds = new Set();
+
+    function loadSet(key) {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(key) || '[]'));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveSet(key, set) {
+      try {
+        localStorage.setItem(key, JSON.stringify([...set]));
+      } catch {}
+    }
+
+    const readIds = loadSet(READ_KEY);
+    const bookmarkIds = loadSet(BOOKMARK_KEY);
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function fixSpacing(str) {
+      return String(str ?? '')
+        .replace(/\(\s+/g, '(')
+        .replace(/\s+\)/g, ')')
+        .replace(/\s+([,.;:!?%])/g, '$1')
+        .replace(/\s+([，。；：！？、）」』])/g, '$1')
+        .replace(/([（「『])\s+/g, '$1')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+    }
+
+    function formatHighlight(raw) {
+      let s = escapeHtml(fixSpacing(raw));
+      s = s.replace(/(\$[\d,]+(?:\.\d+)?(?:\s*USD)?)/g, '<span class="pill-price">$1</span>');
+      s = s.replace(/\b([a-z]+(?:-[a-z0-9.]+)+)\b/g, (match) => (
+        /\d/.test(match) ? `<code class="inline-code">${match}</code>` : match
+      ));
+      return s;
+    }
+
+    function safeUrl(url) {
+      try {
+        const parsed = new URL(url);
+        if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+          return parsed.href;
+        }
+      } catch {}
+      return '#';
+    }
+
+    function shortVendor(vendor) {
+      if (vendor.includes('Microsoft')) return { label: 'Microsoft', cls: 'badge-ms' };
+      if (vendor.includes('Google')) return { label: 'Google', cls: 'badge-google' };
+      if (vendor.includes('Anthropic')) return { label: 'Anthropic', cls: 'badge-anthropic' };
+      if (vendor.includes('OpenAI')) return { label: 'OpenAI', cls: 'badge-openai' };
+      return { label: vendor, cls: 'badge-default' };
+    }
+
+    function deriveTitle(item) {
+      const t = fixSpacing(item.title || '');
+      if (t) return { title: t, fromHighlight: false };
+      const c = fixSpacing(item.category || '');
+      if (!GENERIC_TITLES.has(c)) return { title: c, fromHighlight: false };
+      const first = fixSpacing((item.highlights && item.highlights[0]) || '');
+      if (!first) return { title: '更新項目', fromHighlight: false };
+      const m = first.match(/^(.{12,92}?)(?:[。；;.!?](?:\s|$))/);
+      if (m) return { title: m[1].trim(), fromHighlight: true };
+      if (first.length <= 92) return { title: first, fromHighlight: true };
+      const cut = first.slice(0, 92);
+      const sp = cut.lastIndexOf(' ');
+      return { title: (sp > 45 ? cut.slice(0, sp) : cut).trim() + '…', fromHighlight: true };
+    }
+
+    function detectTags(item) {
+      const text = [item.title, item.category, ...(item.highlights || [])].join(' ');
+      const tags = [];
+      if (/\b(launched|introducing|new model|now available|rollout)\b|推出|發布|上線/i.test(text)) {
+        tags.push({ label: '發布', cls: 'tag-launch' });
+      }
+      if (/\$[\d.]+\s*(?:usd|per|\/)|\bpricing\b|計費|定價/i.test(text)) {
+        tags.push({ label: '價格', cls: 'tag-price' });
+      }
+      if (/\b(break(?:ing)?|deprecat\w*|retir\w*|data retention)\b|淘汰|停用|不相容/i.test(text)) {
+        tags.push({ label: '注意', cls: 'tag-break' });
+      }
+      if (tags.length < 2 && /\b(api|sdk|endpoint|mtok|cli|agentic)\b/i.test(text)) {
+        tags.push({ label: '開發', cls: 'tag-dev' });
+      }
+      return tags.slice(0, 2);
+    }
+
+    function formatDateHeading(dateKey) {
+      if (!dateKey) return '近期更新（未標示發布日）';
+      if (/^\d{4}-\d{2}$/.test(dateKey)) return `${dateKey}（月份彙整）`;
+      return dateKey;
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('themeBtn').textContent = theme === 'dark' ? '☀ 淺色' : '☾ 深色';
+      localStorage.setItem(THEME_KEY, theme);
+    }
+
+    function syncModeButtons() {
+      document.querySelectorAll('.seg button[data-mode]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === viewMode);
+      });
+    }
+
+    function renderSourcePills() {
+      const vendor = document.getElementById('vendorFilter').value;
+      const scoped = allItems.filter(i => !vendor || i.vendor === vendor);
+      const countMap = new Map();
+      scoped.forEach(i => {
+        if (!i.source) return;
+        countMap.set(i.source, (countMap.get(i.source) || 0) + 1);
+      });
+      if (selectedSource && !countMap.has(selectedSource)) selectedSource = '';
+
+      const pills = [{ src: '', label: '全部來源', count: scoped.length }].concat(
+        [...countMap.keys()].map(src => ({ src, label: src, count: countMap.get(src) }))
+      );
+
+      document.getElementById('sourcePills').innerHTML = pills.map(p => `
+        <button type="button" data-source="${escapeHtml(p.src)}" class="pill${selectedSource === p.src ? ' active' : ''}">
+          <span>${escapeHtml(p.label)}</span>
+          <span class="pill-count">${p.count}</span>
+        </button>
+      `).join('');
+    }
+
+    function getFilteredItems() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const vendor = document.getElementById('vendorFilter').value;
+      const view = document.getElementById('viewFilter').value;
+
+      return allItems.filter(item => {
+        if (vendor && item.vendor !== vendor) return false;
+        if (selectedSource && item.source !== selectedSource) return false;
+        if (view === 'unread' && readIds.has(item.id)) return false;
+        if (view === 'bookmarked' && !bookmarkIds.has(item.id)) return false;
+        if (q) {
+          const hay = [
+            item.vendor, item.source, item.release_date,
+            item.category, item.title, ...(item.highlights || []),
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function render() {
+      const unreadTotal = allItems.filter(i => !readIds.has(i.id)).length;
+      document.getElementById('statsBadge').innerHTML =
+        `<span class="stats-dot"></span><span>共 ${allItems.length} 則｜未讀 ${unreadTotal} 則</span>`;
+
+      const filtered = getFilteredItems();
+      const container = document.getElementById('timeline');
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="empty">找不到符合篩選條件的更新紀錄。</div>';
+        return;
+      }
+
+      const groups = new Map();
+      filtered.forEach(item => {
+        const key = item.release_date || '';
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(item);
+      });
+
+      const sections = [];
+      groups.forEach((items, dateKey) => {
+        const rowsHtml = items.map(item => {
+          const id = item.id || '';
+          const isRead = readIds.has(id);
+          const isBookmarked = bookmarkIds.has(id);
+          const isOpen = viewMode === 'expanded' ? !closedIds.has(id) : openIds.has(id);
+          const v = shortVendor(item.vendor || '');
+          const { title, fromHighlight } = deriveTitle(item);
+          const tags = detectTags(item);
+          const highlights = Array.isArray(item.highlights) ? item.highlights : [];
+          const previewText = highlights.length > 0
+            ? fixSpacing(fromHighlight && highlights[1] ? highlights[1] : highlights[0])
+            : '';
+          const link = safeUrl(item.url);
+
+          return `
+            <article class="entry${isRead ? ' is-read' : ''}${isOpen ? ' is-open' : ''}" data-id="${escapeHtml(id)}">
+              <div class="entry-head" data-action="toggle" data-id="${escapeHtml(id)}">
+                <div class="entry-main">
+                  <div class="entry-meta">
+                    <span class="badge ${v.cls}">${escapeHtml(v.label)}</span>
+                    <span class="source-label">${escapeHtml(item.source || '')}</span>
+                    ${tags.map(t => `<span class="tag ${t.cls}">${t.label}</span>`).join('')}
+                    ${highlights.length > 1 ? `<span class="source-label">· ${highlights.length} 條重點</span>` : ''}
+                  </div>
+                  <div class="entry-title-row">
+                    <span class="unread-dot" aria-hidden="true"></span>
+                    <h3 class="entry-title">${escapeHtml(title)}</h3>
+                  </div>
+                  ${previewText ? `<p class="entry-preview">${escapeHtml(previewText)}</p>` : ''}
+                </div>
+                <div class="entry-side">
+                  <button type="button" data-action="bookmark" data-id="${escapeHtml(id)}" title="${isBookmarked ? '取消收藏' : '加入收藏'}" class="icon-btn${isBookmarked ? ' active' : ''}">${isBookmarked ? '★' : '☆'}</button>
+                  <button type="button" data-action="read" data-id="${escapeHtml(id)}" class="read-btn${isRead ? ' active' : ''}">${isRead ? '已讀' : '標記已讀'}</button>
+                  <span class="chevron" aria-hidden="true">▾</span>
+                </div>
+              </div>
+
+              <div class="entry-body">
+                ${highlights.length > 0 ? `
+                  <ul class="highlights">
+                    ${highlights.map(line => `<li>${formatHighlight(line)}</li>`).join('')}
+                  </ul>
+                ` : `<p class="no-summary">此則無內文摘要，請直接開啟原文查看。</p>`}
+                <div class="body-footer">
+                  <span>擷取日期：${escapeHtml(item.fetched_at || '-')}</span>
+                  <a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" class="source-link">
+                    ${link.includes('#') ? '前往原文段落 ↗' : '開啟原文 ↗'}
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        sections.push(`
+          <section>
+            <div class="date-header">
+              <h2 class="date-title">${escapeHtml(formatDateHeading(dateKey))}</h2>
+              <span class="date-count">${items.length} 則</span>
+            </div>
+            <div class="entry-list">${rowsHtml}</div>
+          </section>
+        `);
+      });
+
+      container.innerHTML = sections.join('');
+    }
 
     async function init() {
+      applyTheme(localStorage.getItem(THEME_KEY) || 'dark');
+      syncModeButtons();
+
       try {
         const res = await fetch('./data.json?t=' + Date.now());
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
-        document.getElementById('updatedAt').textContent = '最後更新：' + (data.updated_at || '尚未執行');
-        allItems = data.items || [];
+        document.getElementById('updatedAt').textContent = '更新：' + (data.updated_at || '-');
+        allItems = (data.items || []).filter(i => i && (i.highlights || i.title || i.category));
 
-        const vendors = [...new Set(allItems.map(i => i.vendor))];
+        const vendors = [...new Set(allItems.map(i => i.vendor).filter(Boolean))];
         const select = document.getElementById('vendorFilter');
         vendors.forEach(v => {
           const opt = document.createElement('option');
@@ -47,43 +912,76 @@
           select.appendChild(opt);
         });
 
+        renderSourcePills();
         render();
-      } catch (e) {
-        document.getElementById('list').innerHTML =
-          '<p class="text-slate-400 text-sm">尚無 data.json，請先到 GitHub Actions 手動執行一次 update.yml。</p>';
+      } catch {
+        const tip = window.location.protocol === 'file:'
+          ? '請在專案資料夾執行 python -m http.server 8000，再開啟 http://localhost:8000 預覽。'
+          : '尚無 data.json 或讀取失敗，請先執行一次 fetch_updates.py。';
+        document.getElementById('statsBadge').textContent = '尚未載入資料';
+        document.getElementById('timeline').innerHTML = `<div class="empty">${escapeHtml(tip)}</div>`;
       }
     }
 
-    function render() {
-      const q = document.getElementById('searchInput').value.trim().toLowerCase();
-      const v = document.getElementById('vendorFilter').value;
-      const filtered = allItems.filter(item => {
-        const matchVendor = !v || item.vendor === v;
-        const matchText = !q || (item.title + ' ' + item.source + ' ' + item.vendor).toLowerCase().includes(q);
-        return matchVendor && matchText;
-      });
-
-      const container = document.getElementById('list');
-      if (filtered.length === 0) {
-        container.innerHTML = '<p class="text-slate-400 text-sm">找不到符合條件的更新。</p>';
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+    });
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('vendorFilter').addEventListener('change', () => {
+      renderSourcePills();
+      render();
+    });
+    document.getElementById('viewFilter').addEventListener('change', render);
+    document.getElementById('markAllReadBtn').addEventListener('click', () => {
+      getFilteredItems().forEach(i => { if (i.id) readIds.add(i.id); });
+      saveSet(READ_KEY, readIds);
+      render();
+    });
+    document.querySelector('.seg').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-mode]');
+      if (!btn) return;
+      viewMode = btn.dataset.mode;
+      localStorage.setItem(MODE_KEY, viewMode);
+      openIds.clear();
+      closedIds.clear();
+      syncModeButtons();
+      render();
+    });
+    document.getElementById('sourcePills').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-source]');
+      if (!btn) return;
+      selectedSource = btn.dataset.source;
+      renderSourcePills();
+      render();
+    });
+    document.getElementById('timeline').addEventListener('click', e => {
+      if (e.target.closest('a')) return;
+      const btn = e.target.closest('button[data-action]');
+      if (btn) {
+        e.stopPropagation();
+        const { action, id } = btn.dataset;
+        if (action === 'read') {
+          readIds.has(id) ? readIds.delete(id) : readIds.add(id);
+          saveSet(READ_KEY, readIds);
+        } else if (action === 'bookmark') {
+          bookmarkIds.has(id) ? bookmarkIds.delete(id) : bookmarkIds.add(id);
+          saveSet(BOOKMARK_KEY, bookmarkIds);
+        }
+        render();
         return;
       }
+      const head = e.target.closest('[data-action="toggle"]');
+      if (!head) return;
+      const id = head.dataset.id;
+      if (viewMode === 'expanded') {
+        closedIds.has(id) ? closedIds.delete(id) : closedIds.add(id);
+      } else {
+        openIds.has(id) ? openIds.delete(id) : openIds.add(id);
+      }
+      render();
+    });
 
-      container.innerHTML = filtered.map(item => `
-        <a href="${item.url}" target="_blank" rel="noopener"
-          class="block bg-slate-900 border border-slate-800 hover:border-sky-500/60 rounded-xl p-4 transition">
-          <div class="flex items-center justify-between text-xs mb-2">
-            <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 font-medium">${item.vendor}</span>
-            <span class="text-slate-500">${item.fetched_at || ''}</span>
-          </div>
-          <h2 class="text-sm font-semibold text-slate-100 leading-snug mb-1">${item.title}</h2>
-          <p class="text-xs text-slate-400">${item.source}</p>
-        </a>
-      `).join('');
-    }
-
-    document.getElementById('searchInput').addEventListener('input', render);
-    document.getElementById('vendorFilter').addEventListener('change', render);
     init();
   </script>
 </body>
