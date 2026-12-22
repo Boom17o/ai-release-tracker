@@ -29,8 +29,8 @@ SOURCES = [
     {
         "vendor": "Google (Gemini)",
         "source": "AI Studio Changelog",
-        "url": "https://aistudio.google.com/docs/changelog",
-        "selector": "h2, h3"
+        "url": "https://aistudio.google.com/docs/changelog.md",
+        "type": "markdown"
     },
     {
         "vendor": "Google (Gemini)",
@@ -55,8 +55,30 @@ def load_existing():
 def scrape_source(cfg):
     resp = requests.get(cfg["url"], headers=HEADERS, timeout=15)
     resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "html.parser")
+    resp.encoding = "utf-8"
 
+    results = []
+    seen = set()
+
+    # 如果是 Markdown 格式，直接抓 ## 開頭的標題
+    if cfg.get("type") == "markdown":
+        for line in resp.text.splitlines():
+            if line.startswith("## "):
+                title = line.replace("## ", "").split("{#")[0].strip()
+                if title and title not in seen:
+                    seen.add(title)
+                    results.append({
+                        "vendor": cfg["vendor"],
+                        "source": cfg["source"],
+                        "title": title,
+                        "url": cfg["url"].replace(".md", ""),
+                        "fetched_at": datetime.now(TW_TZ).strftime("%Y-%m-%d")
+                    })
+                    if len(results) >= 15:
+                        break
+        return results
+
+    soup = BeautifulSoup(resp.content, "html.parser")
     results = []
     seen = set()
     # 先抓頁面中的標題作為最新動態清單，取前 8 筆

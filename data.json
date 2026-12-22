@@ -1,24 +1,17 @@
 {
-  "updated_at": "2026-12-22 21:27",
+  "updated_at": "2026-12-22 21:44",
   "items": [
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Release Notes (zh-TW)",
-      "title": "æ¬æå §å®¹",
+      "title": "2026 年 12 月 15 日",
       "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Release Notes (zh-TW)",
-      "title": "2026 å¹´ 12 æ 15 æ¥",
-      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 ç³»çµ±ç®¡çä¸­å¿",
+      "title": "Microsoft 365 系統管理中心",
       "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
       "fetched_at": "2026-12-22"
     },
@@ -32,14 +25,14 @@
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot æç¨ç¨å¼",
+      "title": "Microsoft 365 Copilot 應用程式",
       "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Release Notes (zh-TW)",
-      "title": "Microsoft 365 Copilot æ´å æ§",
+      "title": "Microsoft 365 Copilot 擴充性",
       "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
       "fetched_at": "2026-12-22"
     },
@@ -59,22 +52,15 @@
     },
     {
       "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "æ¬æå §å®¹",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
+      "source": "Release Notes (zh-TW)",
+      "title": "Outlook",
+      "url": "https://learn.microsoft.com/zh-tw/copilot/improve/release-notes",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
-      "title": "2026å¹´12æ",
-      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
-      "fetched_at": "2026-12-22"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Cowork What's New (zh-TW)",
-      "title": "æ°åè½",
+      "title": "2026年12月",
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
       "fetched_at": "2026-12-22"
     },
@@ -88,29 +74,148 @@
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
-      "title": "2026å¹´11æ",
+      "title": "2026年11月",
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
-      "title": "2026 å¹´ 10 æ",
+      "title": "2026 年 10 月",
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
-      "title": "2026 å¹´ 9 æ",
+      "title": "2026 年 9 月",
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
       "fetched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
-      "title": "2026 å¹´ 8 æ",
+      "title": "2026 年 8 月",
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "title": "2026 年 6 月 (正式發行)",
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Cowork What's New (zh-TW)",
+      "title": "2026 年 5 月",
+      "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 18, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 16, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 15, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 11, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 10, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 8, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 4, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 3, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 2, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "December 1, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "November 19, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "November 18, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "November 17, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "November 12, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "fetched_at": "2026-12-22"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "title": "November 11, 2026",
+      "url": "https://aistudio.google.com/docs/changelog",
       "fetched_at": "2026-12-22"
     },
     {
