@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 23:19",
+  "updated_at": "2026-12-22 23:31",
   "total_count": 107,
   "items": [
     {
@@ -11,7 +11,16 @@
       "highlights": [],
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "fetched_at": "2026-12-22",
-      "id": "7c44de03d4e3"
+      "id": "7c44de03d4e3",
+      "zh_title": "2026 年 70 個最具助益的使用技巧與提示詞彙整",
+      "zh_highlights": [
+        "彙整 2026 年最具助益的 70 個使用技巧與提示詞。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -31,7 +40,21 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
       "fetched_at": "2026-12-22",
-      "id": "58cd40875aff"
+      "id": "58cd40875aff",
+      "zh_title": "Anthropic 推出 Claude Opus 5.6 與 Claude Sonnet 5.6 並更新相關 API 與計費",
+      "zh_highlights": [
+        "推出 claude-opus-5-6 與 claude-sonnet-5-6 模型，並公布相應的輸入與輸出定價。",
+        "升級模型可能導致先前的程式碼或系統提示詞失效，需注意思考摘要與預設層級的改變。",
+        "結構化輸出或工具呼叫若不符規格，將會回傳新的 schema_enforcement_failed 停止原因。",
+        "Claude Enterprise 管理員現在可透過 Admin API 讀取成員的 Claude Academy 課程完成記錄。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -42,7 +65,16 @@
       "highlights": [],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "fetched_at": "2026-12-22",
-      "id": "6229ea28661a"
+      "id": "6229ea28661a",
+      "zh_title": "Google 推出全新的 Gemini Helium 模型預告",
+      "zh_highlights": [
+        "官方釋出關於 Gemini Helium 的全新文章快訊。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -62,7 +94,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
       "fetched_at": "2026-12-22",
-      "id": "31a15c69712d"
+      "id": "31a15c69712d",
+      "zh_title": "Gemini Helium 正式全面推出並支援 Google AI Studio 與 Gemini API",
+      "zh_highlights": [
+        "Gemini Helium (gemini-helium) 現已在 Google AI Studio 與 Gemini API 的免費和付費層級全面上市（GA）。",
+        "接續 gemini-4-hydrogen，提供高效能的智慧表現，適用於平行子代理、電腦使用與編碼等高工作量任務。",
+        "提供統一的 1M-token 上下文視窗（預設每請求 64K-token）以及五種可配置選項。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -80,7 +124,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
       "fetched_at": "2026-12-22",
-      "id": "c91fe51fd0ef"
+      "id": "c91fe51fd0ef",
+      "zh_title": "Claude 推出 MCP 工具圖片功能測試版與 TLS 金鑰更新",
+      "zh_highlights": [
+        "透過 mcp-client-2026-11-21 測試版標頭，MCP 連接器現在支援接收工具所傳回的圖片。",
+        "Claude API、Console 與 claude.ai 的 TLS 憑證正逐步更換為 P-384 金鑰。",
+        "組織擁有的外掛程式在進行 Git 同步更新時，可在內容掃描期間讓成員繼續使用現有版本。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -165,7 +221,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
       "fetched_at": "2026-12-22",
-      "id": "b158213f695a"
+      "id": "b158213f695a",
+      "zh_title": "Gemini Live 1 (gemini-live-1) 正式版全面推出",
+      "zh_highlights": [
+        "Gemini Live 1 即時語音與視訊模型在免費與付費方案中正式全面推出（GA）。",
+        "支援 Live Interactions API（WebRTC 與 WebSocket）以及 BidiGenerateContent。",
+        "提供更強的多步驟工具完成度、背景推理時更流暢的語音旁白，以及超過 70 種語言支援。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -185,7 +253,21 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
       "fetched_at": "2026-12-22",
-      "id": "cec8a78a79bb"
+      "id": "cec8a78a79bb",
+      "zh_title": "Anthropic API 與管理功能更新：支援 OpenTelemetry 正式版、Rust SDK 及 Sign in with Claude",
+      "zh_highlights": [
+        "OpenTelemetry 匯出功能已結束測試，且遙測目的地 API 不再需要 beta 標頭。",
+        "推出 Sign in with Claude 測試版，允許使用者使用其 Claude 帳號登入應用程式或網站。",
+        "推出 Rust SDK 公開測試版，支援型別請求與回應、串流、結構化輸出及追蹤。",
+        "使用與成本分析 API 現在可透過標籤細分跨專案的使用量與成本（適用於 Claude Enterprise）。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -198,7 +280,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "fetched_at": "2026-12-22",
-      "id": "62262c4bf826"
+      "id": "62262c4bf826",
+      "zh_title": "Gemini Decision 2：新一代前沿決策模型",
+      "zh_highlights": [
+        "推出全新前沿決策模型 Gemini Decision 2。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -211,7 +302,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "fetched_at": "2026-12-22",
-      "id": "545757ab7ebc"
+      "id": "545757ab7ebc",
+      "zh_title": "Google Flow 中更實用的創意代理程式",
+      "zh_highlights": [
+        "介紹 Google Flow 中更具幫助性的創意代理程式功能與視覺展示。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -224,7 +324,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "fetched_at": "2026-12-22",
-      "id": "46c1b32a0206"
+      "id": "46c1b32a0206",
+      "zh_title": "Gemini 4 如何協助科學家加速研究進展",
+      "zh_highlights": [
+        "探討 Gemini 4 在科學研究領域中加速研究與應用的實際案例。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -411,7 +520,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
       "fetched_at": "2026-12-22",
-      "id": "cec0238f4dd3"
+      "id": "cec0238f4dd3",
+      "zh_title": "Gemini 4 Argon 模型正式停用與轉址通知",
+      "zh_highlights": [
+        "gemini-4-argon 已遭停用且無法在 Google AI Studio 中選取。",
+        "自 2026 年 12 月 15 日起，現有專案的 API 請求將自動導向 gemini-4-carbon 並適用其費率。",
+        "建議將模型字串更新為 gemini-4-carbon，或改用 gemini-4-neon 以獲得更快回應。"
+      ],
+      "tags": [
+        "注意/停用",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -431,7 +552,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
       "fetched_at": "2026-12-22",
-      "id": "ccb71a551913"
+      "id": "ccb71a551913",
+      "zh_title": "Claude API 與 Terraform Provider 更新：支援追蹤與安全限制",
+      "zh_highlights": [
+        "Claude API 開始拒絕來自受限網路環境的 Claude Managed Agents 雲端沙箱的特定呼叫。",
+        "Google Cloud 上的 Claude Models 現已支援 API 追蹤功能，並可整合 OpenTelemetry。",
+        "API 追蹤現已涵蓋 OpenAI 相容端點及發送至 MCP 伺服器的請求與通知。",
+        "最新的 Terraform provider 釋出包含破壞性變更，部分引數與屬性已改為物件。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -444,7 +578,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "fetched_at": "2026-12-22",
-      "id": "fd4dfe885285"
+      "id": "fd4dfe885285",
+      "zh_title": "科學家如何真正使用人工智慧：最新數據剖析",
+      "zh_highlights": [
+        "探討科學領域中應用人工智慧的早期洞察與經濟數據。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -457,7 +600,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "fetched_at": "2026-12-22",
-      "id": "fcff471e319a"
+      "id": "fcff471e319a",
+      "zh_title": "全新 Gemini agent 登場，專為保持領先而打造",
+      "zh_highlights": [
+        "介紹專為持續超前部署而設計的全新 Gemini agent 功能與展示。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Google (Gemini)",
@@ -470,7 +622,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
       "fetched_at": "2026-12-22",
-      "id": "433127999ef8"
+      "id": "433127999ef8",
+      "zh_title": "Gemini Live 迄今最大規模升級",
+      "zh_highlights": [
+        "帶來 Gemini Live 的重大功能升級與互動動畫體驗。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-22"
     },
     {
       "vendor": "Anthropic (Claude)",
