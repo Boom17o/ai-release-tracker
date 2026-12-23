@@ -60,6 +60,41 @@ SOURCES = [
         "lang": "zh-TW",
     },
     {
+        "vendor": "Microsoft 365 Copilot",
+        "source": "M365 Roadmap (Copilot)",
+        "url": "https://www.microsoft.com/releasecommunications/api/v1/m365",
+        "mode": "m365_roadmap",
+        "lang": "en",
+    },
+    {
+        "vendor": "Microsoft 365 Copilot",
+        "source": "Copilot Blog (Tech Community)",
+        "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
+        "mode": "rss",
+        "lang": "en",
+    },
+    {
+        "vendor": "OpenAI",
+        "source": "Release Notes (zh-TW)",
+        "url": "https://openai.com/zh-Hant/products/release-notes/",
+        "mode": "openai_rn",
+        "lang": "zh-TW",
+    },
+    {
+        "vendor": "OpenAI",
+        "source": "ChatGPT Release Notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "mode": "changelog_html",
+        "lang": "en",
+    },
+    {
+        "vendor": "Google (Gemini)",
+        "source": "Gemini App Release Notes (zh-TW)",
+        "url": "https://gemini.google/release-notes/",
+        "mode": "changelog_html",
+        "lang": "zh-TW",
+    },
+    {
         "vendor": "Google (Gemini)",
         "source": "AI Studio Changelog",
         "url": "https://aistudio.google.com/docs/changelog.md",
@@ -78,6 +113,13 @@ SOURCES = [
         "source": "API Release Notes",
         "url": "https://platform.claude.com/docs/en/release-notes/overview",
         "mode": "changelog_html",
+        "lang": "en",
+    },
+    {
+        "vendor": "Anthropic (Claude)",
+        "source": "Announcements",
+        "url": "https://www.anthropic.com/news/announcements",
+        "mode": "anthropic_news",
         "lang": "en",
     },
 ]
@@ -185,7 +227,7 @@ def extract_date(text):
                 return f"{y:04d}-{mo:02d}-{int(d):02d}"
             return f"{y:04d}-{mo:02d}"
 
-    m = re.search(r"\b(20\d{2})[-/](0?[1-9]|1[0-2])(?:[-/](0?[1-9]|[12]\d|3[01]))?\b", text)
+    m = re.search(r"\b(20\d{2})[-/.](0?[1-9]|1[0-2])(?:[-/.](0?[1-9]|[12]\d|3[01]))?\b", text)
     if m:
         y, mo, d = int(m.group(1)), int(m.group(2)), m.group(3)
         if d:
@@ -651,12 +693,12 @@ def call_gemini_batch(batch):
     ]
 
     system_text = (
-        "你是熟悉 AI 產品與企業軟體的台灣繁體中文編輯。"
+        "你是熟悉 AI 產品與企業軟體的台灣繁體中文編輯，主要服務對象是企業內的 M365 Copilot 推廣單位。"
         "請針對輸入的官方更新條目，逐筆輸出繁體中文（台灣用語）重點摘要，並只回傳符合 schema 的 JSON。\n"
         "規則：\n"
         "1. id 必須與輸入完全一致，不可遺漏或新增。\n"
-        "2. zh_title：精簡標題（約 12～36 字），直接點出主要變化，不要只寫「一般更新」。\n"
-        "3. zh_highlights：整理 2～4 條短重點（每條一句話）；若輸入沒有 highlights 只有 title，請回傳空陣列或 1 條簡短說明。嚴格忠於原文，不可自行編造規格、數字或推論。\n"
+        "2. zh_title：精簡標題（約 12～36 字），直接點出主要變化與應用價值，不要只寫「一般更新」。\n"
+        "3. zh_highlights：整理 2～4 條短重點（每條一句話），優先呈現「新增了什麼功能/模型、對企業或日常工作有什麼實際應用、以及需要注意的限制/價格/合規變化」；若輸入沒有 highlights 只有 title，請回傳空陣列或 1 條簡短說明。嚴格忠於原文，不可自行編造規格、數字或推論。\n"
         "4. 模型代碼（如 claude-opus-5-6）、產品英文專有名詞、API 參數、美元價格與單位（如 $4 USD、MTok）請保留原文精確寫法。\n"
         f"5. tags：從以下清單選 1～2 個最適合的標籤：{', '.join(ALLOWED_TAGS)}。\n"
         "6. priority：high（新模型發布、價格異動、停用/淘汰、不相容變更、資料保留/合規變更）、"
@@ -807,10 +849,199 @@ def load_existing():
     return {"items": []}
 
 
+def parse_openai_release_notes(html_text, cfg, fetched_at):
+    """解析 openai.com/zh-Hant/products/release-notes/ 繁中發布說明。"""
+    soup = BeautifulSoup(html_text, "html.parser")
+    container = soup.find("main") or soup.body
+    if not container:
+        return []
+
+    base_url = cfg["url"].split("#")[0]
+    results = []
+    seen_titles = set()
+
+    for h2 in container.find_all("h2"):
+        if h2.find_parent(["nav", "aside", "footer", "header"]):
+            continue
+        title = clean_heading(h2.get_text(" ", strip=True))
+        if len(title) < 4 or is_skip_heading(title) or title in seen_titles:
+            continue
+
+        # 往上找單一卡片容器（包含日期與內文，但不要包到整個清單）
+        card = h2.parent
+        for _ in range(3):
+            if not card or card.name in ("main", "body"):
+                break
+            if len(card.find_all("h2")) > 1:
+                break
+            if extract_date(card.get_text(" ", strip=True)[:120]):
+                break
+            card = card.parent
+
+        if not card or len(card.find_all("h2")) > 1:
+            card = h2.parent
+
+        card_text = card.get_text(" ", strip=True)
+        date_str = extract_date(card_text[:160]) or ""
+        if not date_str:
+            continue
+
+        highlights = []
+        for p in card.find_all(["p", "li"]):
+            txt = clean_spacing(p.get_text(" ", strip=True))
+            if len(txt) < 10 or txt == title:
+                continue
+            if txt in ("查看來源", "在新視窗中開啟", "分享"):
+                continue
+            txt = truncate_text(txt)
+            if txt not in highlights and len(highlights) < MAX_HIGHLIGHTS_PER_GROUP:
+                highlights.append(txt)
+
+        link = base_url
+        for a in card.find_all("a", href=True):
+            href = urljoin(base_url, a["href"])
+            if href.startswith("http") and href.rstrip("/") != base_url.rstrip("/"):
+                link = href
+                break
+
+        seen_titles.add(title)
+        results.append({
+            "vendor": cfg["vendor"],
+            "source": cfg["source"],
+            "release_date": date_str,
+            "category": "產品發布",
+            "title": title,
+            "highlights": highlights,
+            "url": link,
+            "fetched_at": fetched_at,
+        })
+        if len(results) >= 15:
+            break
+
+    return results
+
+
+def parse_anthropic_announcements(html_text, cfg, fetched_at):
+    """解析 anthropic.com/news/announcements 清單頁。"""
+    soup = BeautifulSoup(html_text, "html.parser")
+    container = soup.find("main") or soup.body
+    if not container:
+        return []
+
+    base_url = cfg["url"].split("#")[0]
+    results = []
+    seen_urls = set()
+
+    for a in container.find_all("a", href=True):
+        href = a["href"].strip()
+        if "/news/" not in href or href.rstrip("/").endswith(("/news", "/news/announcements")):
+            continue
+        full_url = urljoin(base_url, href).split("#")[0].split("?")[0]
+        if full_url in seen_urls:
+            continue
+
+        title = clean_heading(a.get_text(" ", strip=True))
+        if len(title) < 12 or len(title) > 150:
+            continue
+
+        # 嘗試從鄰近區塊找日期與摘要
+        date_str = ""
+        summary = ""
+        parent = a.parent
+        for _ in range(3):
+            if not parent or parent.name in ("main", "body"):
+                break
+            p_text = parent.get_text(" ", strip=True)
+            if not date_str:
+                date_str = extract_date(p_text[:240]) or ""
+            if not summary:
+                for p in parent.find_all("p"):
+                    txt = clean_spacing(p.get_text(" ", strip=True))
+                    if len(txt) >= 20 and txt != title:
+                        summary = truncate_text(txt)
+                        break
+            if date_str and summary:
+                break
+            parent = parent.parent
+
+        seen_urls.add(full_url)
+        results.append({
+            "vendor": cfg["vendor"],
+            "source": cfg["source"],
+            "release_date": date_str,
+            "category": "官方公告",
+            "title": title,
+            "highlights": [summary] if summary else [],
+            "url": full_url,
+            "fetched_at": fetched_at,
+        })
+        if len(results) >= 15:
+            break
+
+    return results
+
+
+def parse_m365_roadmap(json_text, cfg, fetched_at):
+    """解析 Microsoft 365 Roadmap 官方公開 JSON，篩選 Copilot 相關更新。"""
+    data = json.loads(json_text)
+    if not isinstance(data, list):
+        return []
+
+    copilot_items = []
+    for entry in data:
+        if not isinstance(entry, dict):
+            continue
+        title = clean_spacing(str(entry.get("title", "")))
+        desc_raw = str(entry.get("description", ""))
+        tags = [str(t.get("tagName", "")) for t in (entry.get("tags") or []) if isinstance(t, dict)]
+        hay = " ".join([title, desc_raw, " ".join(tags)]).lower()
+        if "copilot" not in hay:
+            continue
+        copilot_items.append(entry)
+
+    copilot_items.sort(key=lambda x: str(x.get("modified") or x.get("created") or ""), reverse=True)
+
+    results = []
+    for entry in copilot_items[:15]:
+        rid = entry.get("id")
+        title = clean_spacing(str(entry.get("title", "")))
+        if not title or not rid:
+            continue
+
+        desc_soup = BeautifulSoup(str(entry.get("description", "")), "html.parser")
+        desc = truncate_text(desc_soup.get_text(" ", strip=True))
+
+        status = clean_spacing(str(entry.get("status", "")))
+        ga_date = clean_spacing(str(entry.get("publicDisclosureAvailabilityDate", "")))
+        meta_parts = [p for p in (f"Status: {status}" if status else "", f"Target: {ga_date}" if ga_date else "") if p]
+
+        highlights = []
+        if desc:
+            highlights.append(desc)
+        if meta_parts:
+            highlights.append(" ｜ ".join(meta_parts))
+
+        modified_raw = str(entry.get("modified") or entry.get("created") or "")
+        date_str = modified_raw[:10] if re.match(r"^20\d{2}-\d{2}-\d{2}", modified_raw) else ""
+
+        results.append({
+            "vendor": cfg["vendor"],
+            "source": cfg["source"],
+            "release_date": date_str,
+            "category": status or "Roadmap",
+            "title": title,
+            "highlights": highlights,
+            "url": f"https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid={rid}",
+            "fetched_at": fetched_at,
+        })
+
+    return results
+
+
 def scrape_source(cfg, fetched_at):
-    resp = requests.get(cfg["url"], headers=HEADERS, timeout=20)
+    resp = requests.get(cfg["url"], headers=HEADERS, timeout=30)
     resp.raise_for_status()
-    text = resp.content.decode("utf-8", errors="replace")
+    text = resp.content.decode("utf-8-sig", errors="replace")
 
     mode = cfg.get("mode", "changelog_html")
     if mode == "rss":
@@ -819,6 +1050,12 @@ def scrape_source(cfg, fetched_at):
         return parse_changelog_md(text, cfg, fetched_at)
     if mode == "blog_listing":
         return parse_blog_listing(text, cfg, fetched_at)
+    if mode == "openai_rn":
+        return parse_openai_release_notes(text, cfg, fetched_at)
+    if mode == "anthropic_news":
+        return parse_anthropic_announcements(text, cfg, fetched_at)
+    if mode == "m365_roadmap":
+        return parse_m365_roadmap(text, cfg, fetched_at)
     return parse_changelog_html(text, cfg, fetched_at)
 
 

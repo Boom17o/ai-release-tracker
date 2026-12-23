@@ -1,69 +1,83 @@
-# AI Release Notes 追蹤看板
+# M365 Copilot & AI 推廣情報看板
 
-彙整 AI 產品官方更新頁面的標題，並以網頁看板提供搜尋與廠商篩選。資料由 Python 腳本抓取並寫入 `data.json`；目前需手動執行更新腳本。
+專為 **M365 Copilot 推廣單位** 整理的 AI 官方更新情報看板。透過 Python 腳本自動抓取 Microsoft、OpenAI、Google Gemini 與 Anthropic Claude 的官方發布頁面與 RSS，並選用 Gemini API 將英文條目翻譯摘要為台灣繁體中文，最後在 Medium 風格三欄式網頁看板中依推廣價值排序呈現。
 
-## 功能
+## 功能特色
 
-- 抓取 Microsoft 365 Copilot、Google Gemini 與 Anthropic Claude 的官方更新頁面。
-- 顯示來源、標題與抓取日期，並提供關鍵字搜尋和廠商篩選。
-- 單一來源抓取失敗時，保留該來源上次成功的資料。
+- **涵蓋四大廠商、11 個官方來源**（繁中來源會自動略過翻譯，節省 API 額度）。
+- **AI 繁中重點摘要**：透過 `GEMINI_API_KEY` 將英文條目整理為 `zh_title`、`zh_highlights`、`tags` 與 `priority`，聚焦「功能變化、企業應用價值、管理員/合規限制」。
+- **推廣窗口推薦排序**：預設「為你推薦」頁籤會依 **M365 Copilot 主場優先、辦公應用關鍵字（Teams / Outlook / Excel / Word / PPT / SharePoint / Cowork / Agents / Purview）、重要度與新近度** 綜合排序，並將純底層開發者細節往後排。
+- **Medium 風格三欄介面**（北歐「深海暖沙」深淺色雙主題）：
+  - 左欄：分區導覽（`全部情報` / `M365 Copilot` / `其他 AI 動態` / `未讀清單` / `已收藏`）與獨立捲動的追蹤來源清單。
+  - 中欄：`為你推薦` / `最新時間軸` 雙頁籤，直接顯示完整中文摘要、應用標籤、可折疊英文原文與底部官方原文連結。
+  - 右欄：**本週推廣精選**（Top 5）與「依應用與主題」快速篩選。
+- **容錯與增量更新**：單一來源失敗會保留上次成功資料；已翻譯條目不會重複呼叫 API。
+- **每日自動更新**：透過 GitHub Actions（`.github/workflows/update.yml`）每天台灣時間早上 08:00 自動執行並更新 `data.json`。
+
+## 追蹤來源清單
+
+| 廠商 | 來源名稱 | 語言 / 是否翻譯 | 抓取方式 |
+| --- | --- | --- | --- |
+| Microsoft 365 Copilot | `Release Notes (zh-TW)` | `zh-TW`（免翻譯） | `changelog_html` |
+| Microsoft 365 Copilot | `Cowork What's New (zh-TW)` | `zh-TW`（免翻譯） | `changelog_html` |
+| Microsoft 365 Copilot | `M365 Roadmap (Copilot)` | `en`（會翻譯） | 官方 JSON API（僅篩選 Copilot） |
+| Microsoft 365 Copilot | `Copilot Blog (Tech Community)` | `en`（會翻譯） | `rss` |
+| OpenAI | `Release Notes (zh-TW)` | `zh-TW`（免翻譯） | `openai_rn` |
+| OpenAI | `ChatGPT Release Notes` | `en`（會翻譯） | `changelog_html` |
+| Google (Gemini) | `Gemini App Release Notes (zh-TW)` | `zh-TW`（免翻譯） | `changelog_html` |
+| Google (Gemini) | `AI Studio Changelog` | `en`（會翻譯） | `changelog_md` |
+| Google (Gemini) | `Gemini Blog` | `en`（會翻譯） | `rss` |
+| Anthropic (Claude) | `API Release Notes` | `en`（會翻譯） | `changelog_html` |
+| Anthropic (Claude) | `Announcements` | `en`（會翻譯） | `anthropic_news` |
+
+> 註：看板左欄會將同名的 `Release Notes (zh-TW)` 自動區分顯示為 `M365 Release Notes` 與 `OpenAI Release Notes`。
 
 ## 專案檔案
 
 | 檔案 | 說明 |
 | --- | --- |
-| `index.html` | 靜態看板介面，讀取同目錄的 `data.json`。 |
-| `fetch_updates.py` | 抓取設定來源的頁面標題並更新資料。 |
-| `data.json` | 看板使用的資料檔，由更新腳本產生或更新。 |
+| `index.html` | Medium 風格三欄靜態看板（原生 HTML/CSS/JS），讀取同目錄的 `data.json`。 |
+| `fetch_updates.py` | 抓取官方來源、合併歷史資料，並選用 Gemini API 產出繁中摘要。 |
+| `data.json` | 看板資料檔，由更新腳本產生或更新。 |
+| `.github/workflows/update.yml` | GitHub Actions 每日自動更新排程。 |
 
-## 環境需求
-
-- Python 3
-- Python 套件：`requests`、`beautifulsoup4`
-- 瀏覽器與網路連線
-
-## 安裝與執行
-
-在專案根目錄開啟 PowerShell：
+## 本機執行
 
 ```powershell
 python -m pip install requests beautifulsoup4
+```
+
+設定 Gemini API Key（選填，未設定則略過翻譯）並執行抓取：
+
+```powershell
+$env:GEMINI_API_KEY = "你的_GEMINI_API_KEY"
 python fetch_updates.py
 ```
 
-腳本會抓取每個來源頁面符合選擇器的前 8 個標題，並將結果寫入 `data.json`。抓取來源清單、頁面網址及選擇器可在 `fetch_updates.py` 的 `SOURCES` 設定中調整。若某來源抓取失敗，腳本會在終端機輸出警告，並沿用 `data.json` 中該來源的既有項目。
-
-使用本機 HTTP 伺服器開啟看板（不要直接以 `file://` 開啟，因為頁面需要透過 `fetch` 讀取 JSON）：
+啟動本機伺服器預覽看板（請勿直接以 `file://` 開啟）：
 
 ```powershell
 python -m http.server 8000
 ```
 
-接著在瀏覽器開啟 <http://localhost:8000>。看板會在載入時讀取 `data.json`；更新資料後重新整理頁面即可看到新內容。
+接著開啟 <http://localhost:8000>。
 
-## 資料格式
+### 選用環境變數
 
-`data.json` 的頂層包含更新時間與項目陣列：
+| 變數 | 預設值 | 說明 |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | （空） | Gemini API 金鑰；免費層即可使用，未設定則略過翻譯。 |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | 使用的 Gemini 模型名稱。 |
+| `GEMINI_THINKING_LEVEL` | （空） | 選填：`minimal` / `low` / `medium` / `high`。 |
+| `AI_BATCH_SIZE` | `5` | 每批送交模型的條目數。 |
+| `MAX_AI_ITEMS` | `25` | 單次執行最多翻譯的條目數（避免超過配額）。 |
+| `AI_SLEEP_SECONDS` | `2.0` | 批次之間的間隔秒數。 |
+| `AI_FORCE_REFRESH` | `0` | 設為 `1` 時，會用最新版 prompt（`AI_PROMPT_VERSION`）重跑舊的英文條目。 |
 
-```json
-{
-  "updated_at": "2026-12-22 21:27",
-  "items": [
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Release Notes (zh-TW)",
-      "title": "更新標題",
-      "url": "https://example.com/release-notes",
-      "fetched_at": "2026-12-22"
-    }
-  ]
-}
-```
+## GitHub Actions 自動更新
 
-`url` 目前連結至來源頁面，而非頁面中的個別更新項目。由於抓取器是依照頁面標題結構擷取前幾筆標題，結果可能包含導覽標題，且不保證代表最新的產品更新。
+在 GitHub Repository 的 **Settings → Secrets and variables → Actions** 新增 Secret：
 
-## 備註
+- `GEMINI_API_KEY`：填入你的 Gemini API 金鑰。
 
-- 來源網站的頁面結構變更時，可能需要更新 `fetch_updates.py` 的選擇器或抓取邏輯。
-- 看板使用 Tailwind CSS CDN，載入樣式需要網路連線。
-- 腳本目前設定 Microsoft 365 Copilot 的兩個來源、Google AI Studio Changelog、Gemini Blog，以及 Anthropic API Release Notes；各來源是否成功抓取會依執行時網站回應而定。
+設定完成後，`.github/workflows/update.yml` 會每天台灣時間 08:00 自動執行 `fetch_updates.py` 並將更新後的 `data.json` commit 回 repo；也可在 Actions 頁面手動按 `Run workflow` 補跑。

@@ -1,7 +1,901 @@
 {
-  "updated_at": "2026-12-22 23:19",
-  "total_count": 107,
+  "updated_at": "2026-12-23 21:40",
+  "total_count": 209,
   "items": [
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2027-01-15",
+      "category": "產品發布",
+      "title": "將於 2027 年 1 月 15 日終止對搭載 Intel 處理器的 Mac 的支援",
+      "highlights": [
+        "自 2027 年 1 月 15 日起，OpenAI 將不再為搭載 Intel 處理器的 Mac 上的 ChatGPT 桌面版應用程式、Codex CLI（包括 codex exec）和 Codex IDE 擴充功能提供官方支援。已安裝的版本不會停用。",
+        "請確認你的 Mac 使用哪種處理器，以瞭解這項變更對你的影響。如果你的 Mac 已搭載 Apple 晶片，但執行的是 Intel 版 ChatGPT 或 Codex，你可以在同一部 Mac 上安裝原生版本。"
+      ],
+      "url": "https://openai.com/zh-Hant/products/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "f9776b9add36"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3ea668909f30",
+      "zh_title": "終止支援 Intel 架構 Mac 的 ChatGPT 桌面應用程式與 Codex 工具",
+      "zh_highlights": [
+        "OpenAI 將於 2027 年 1 月 15 日終止對 Intel 架構 Mac 上的 ChatGPT 桌面 app、Codex CLI 及 Codex IDE 擴充功能的官方支援。",
+        "現有的安裝不會被停用，使用者可透過檢查 Mac 處理器來了解是否受影響。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Your dot on Apple Watch",
+      "title": "",
+      "highlights": [
+        "You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch. You can also add shortcuts for chat, dictation, and voice calls to your watch face.",
+        "Once you sign in with your iPhone, your watch can connect over Wi-Fi or cellular on its own. You can leave your phone at home and talk to your dot through ChatGPT while you walk.",
+        "You’ll need an active dot, watchOS 26 or later, and the latest ChatGPT app on your paired iPhone. Regular ChatGPT conversations aren’t available on Apple Watch.",
+        "The ChatGPT watch app is available to eligible ChatGPT Plus, Pro, and Business users ages 18 and older globally. It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "46af9fce918f",
+      "zh_title": "推出 Apple Watch 專用 ChatGPT 應用程式與互動功能",
+      "zh_highlights": [
+        "全新 Apple Watch 版 ChatGPT app 支援查看訊息、輸入或語音回覆、發起語音通話，並可加入錶面捷徑。",
+        "登入 iPhone 後手錶可透過 Wi-Fi 或行動網路獨立連線，將手機留在家中也能使用。",
+        "適用於全球 18 歲以上符合資格的 ChatGPT Plus、Pro 與 Business 用戶，watchOS 需為 26 或更新版本。",
+        "不支援 Enterprise、Edu、Healthcare 工作區及啟用 Advanced Account Security 的帳號。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Use Reminders, Contacts, Home and Alarms on iPhone",
+      "title": "",
+      "highlights": [
+        "ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up a contact and create a reminder to call them tomorrow, turn off the living room lights or set an alarm. You can manage alarms you set in ChatGPT from the Alarms plugin settings. They won’t appear in the Clock app.",
+        "To get started, just ask your dot or ChatGPT to connect, or go to the Plugin directory in ChatGPT, choose an app and review the permissions it requests. Learn more in Connecting and managing app accounts in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "e6600b922d25",
+      "zh_title": "iPhone 版 ChatGPT 支援存取提醒事項、聯絡人、智慧家庭與鬧鐘",
+      "zh_highlights": [
+        "iPhone 上的 ChatGPT Plus 與 Pro 用戶可要求尋找聯絡人、建立提醒事項、控制智慧燈泡或設定鬧鐘。",
+        "透過 ChatGPT 設定的鬧鐘可在外掛程式設定中管理，不會顯示於內建的 Clock app 中。",
+        "可透過向 dot 或 ChatGPT 詢問來開始使用，或至外掛程式目錄選擇應用程式並檢視權限。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Email your dot on ChatGPT Plus",
+      "title": "",
+      "highlights": [
+        "We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "03e562b13778",
+      "zh_title": "ChatGPT Plus 用戶專屬：為 dot 啟用電子郵件收發功能",
+      "zh_highlights": [
+        "OpenAI 正在向 ChatGPT Plus 用戶推出 dot 電子郵件功能，用戶可為 dot 申領專屬信箱。",
+        "可從收件匣指派任務、轉寄郵件執行緒或附件，或將 dot 副本（CC）至對話中協助處理，dot 也能回信與發送更新。",
+        "使用此功能無須將個人收件匣連線至 ChatGPT。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Updated voices in Read Aloud",
+      "title": "",
+      "highlights": [
+        "Open ChatGPT on the web (this setting is unavailable on mobile apps.)",
+        "Go to Settings → Voice → Read Aloud → Model.",
+        "Select Legacy.",
+        "This setting is only available on the web, but your choice applies across all your devices. You can switch back to Latest at any time during this period. On January 5, 2027, we’ll retire the Legacy model and remove the model selection setting. If you’re still using Legacy, you’ll automatically switch to the new model."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "371236b26955",
+      "zh_title": "Read Aloud 朗讀功能更新與舊版語音模型退場時程",
+      "zh_highlights": [
+        "網頁版用戶可前往 Settings 至 Voice 中的 Read Aloud 模型設定選擇 Legacy。",
+        "選擇設定會套用至所有裝置，但此設定僅限網頁版操作。",
+        "OpenAI 將於 2027 年 1 月 5 日退役 Legacy 模型並移除模型選單，屆時將自動切換至新模型。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Chat and Work are now in one place",
+      "title": "",
+      "highlights": [
+        "We're simplifying the ChatGPT experience so you no longer have to switch between Chat and Work tabs to get things done. From a quick question to your most ambitious project, you can now do it all in one conversation. As part of this update, we’re removing the separate Chat and Work tabs."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "23362da1429b",
+      "zh_title": "ChatGPT 整合聊天與工作介面，取消分頁切換",
+      "zh_highlights": [
+        "簡化 ChatGPT 操作體驗，不再需要切換 Chat 與 Work 分頁。",
+        "單一對話即可同時處理日常提問與大型專案。",
+        "在此更新中，系統已正式移除獨立的 Chat 與 Work 分頁。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Skydive in ChatGPT for Mac",
+      "title": "",
+      "highlights": [
+        "With Skydive, you can ask ChatGPT to show you how to do something on your Mac or do it for you. For example, while you’re working on a presentation, you can ask “How do I change this chart?” and Skydive can point to the right controls. Then say “Make it a bar chart and move the legend to the right” and watch Skydive make the changes.",
+        "To get started, select Skydive at the bottom of the sidebar in the ChatGPT app for Mac and follow the prompts to give it permission to see your screen and interact with your apps. You can speak or type, change direction as you go, or select Stop at any time.",
+        "Skydive is rolling out to Pro users outside the European Economic Area, the UK, and Switzerland, and to ChatGPT Business users with a Premium seat everywhere ChatGPT is available. Learn more."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3e9f23bec631",
+      "zh_title": "推出 ChatGPT for Mac 的 Skydive 功能，協助操作電腦畫面",
+      "zh_highlights": [
+        "透過 Skydive 功能，可讓 ChatGPT 指導或直接在 Mac 上協助操作應用程式。",
+        "支援語音或文字指令，可隨時更改方向或停止操作。",
+        "目前正向歐洲經濟區、英國與瑞士以外的 Pro 用戶，以及全球 ChatGPT Business 頂級席位用戶推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "GPT-6.3 Astra in ChatGPT",
+      "title": "",
+      "highlights": [
+        "We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "b9f93a628e26",
+      "zh_title": "ChatGPT 正式導入 GPT-6.3 Astra 模型提升多工效能",
+      "zh_highlights": [
+        "推出 GPT-6.3 Astra，全面提升程式碼編寫、視覺設計與分析能力。",
+        "可將草圖轉為適用於手機與桌機的網站，或比較兩份報告的證據差異。",
+        "在 Codex 中，Astra 可遵循專案慣例並測試所做的變更。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Analyze uploaded videos with GPT-6.3 Astra",
+      "title": "",
+      "highlights": [
+        "With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate, and audio support varies by model and client.",
+        "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans. Access to audio and video analysis can differ between Work and Codex, even on the same account. In a managed workspace, access can also depend on your workspace settings.",
+        "For supported file formats and troubleshooting, see Analyze uploaded videos with Video Understanding."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "05eb8c36d9fa",
+      "zh_title": "透過 GPT-6.3 Astra 分析上傳的影片與影音內容",
+      "zh_highlights": [
+        "使用 GPT-6.3 Astra 可針對上傳影片中的畫面與聲音內容進行提問。",
+        "支援附加螢幕錄影並查詢警示音響起前的畫面變化細節。",
+        "適用於 ChatGPT Work 與 Codex 的 Plus、Pro、Business 及 Enterprise 方案符合條件的用戶。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Analyze uploaded audio with GPT-6.3 Astra",
+      "title": "",
+      "highlights": [
+        "Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans. Access to audio can differ between Work and Codex. In ChatGPT Work or Codex on the ChatGPT desktop app, start a new conversation with GPT‑6.3 Astra and attach an audio file."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "c4d099cad2b0",
+      "zh_title": "透過 GPT-6.3 Astra 支援上傳與分析音訊檔案",
+      "zh_highlights": [
+        "具備 Audio Understanding 功能的 GPT-6.3 Astra 正在 ChatGPT Work 與 Codex 方案中推出。",
+        "不同方案或工具間的音訊存取權限可能會有所差異。",
+        "可在桌面版應用程式中透過 GPT-6.3 Astra 開始新對話並附加音訊檔案。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Advanced and Standard Voice retired in ChatGPT",
+      "title": "",
+      "highlights": [
+        "As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default.",
+        "How to use Voice with video",
+        "Eligible subscribers can still share live video or their screen in the ChatGPT app for iOS and Android.",
+        "Tap Voice (the waveform icon) to start a conversation.",
+        "Tap the plus (+) button, then More.",
+        "Choose Live video to share what your camera sees, or Share screen to show what’s on your screen.",
+        "If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation. These features still use Advanced Voice. You don’t need to change your settings. Learn more."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3fdee04394fd",
+      "zh_title": "ChatGPT 正式淘汰傳統語音功能並預設啟用 GPT-Live",
+      "zh_highlights": [
+        "官方已全面停用傳統的 Advanced 和 Standard Voice，現在 ChatGPT Voice 預設改用 GPT-Live。",
+        "符合資格的訂戶仍可在 iOS 與 Android 的 ChatGPT 應用程式中使用即時視訊或畫面分享功能。"
+      ],
+      "tags": [
+        "注意/停用",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Shop your ChatGPT Images Designs and Merchandise",
+      "title": "",
+      "highlights": [
+        "Now you can order custom gifts with designs you create using ChatGPT Images.",
+        "Create a new image on Instant by describing an idea or uploading a photo.",
+        "On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop. Don’t see the option? Ask “How can I order this?” in the same chat.",
+        "Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout.",
+        "Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "fbdcedf12463",
+      "zh_title": "透過 ChatGPT Images 打造個人化設計並直接訂製周邊商品",
+      "zh_highlights": [
+        "使用者現在可以將透過 ChatGPT Images 產生的設計或上傳的照片製作成客製化禮品與周邊商品。",
+        "結帳與出貨由合作夥伴 Fourthwall 負責處理，此功能目前僅在美國推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Connect your lab results and find healthcare appointments in ChatGPT",
+      "title": "",
+      "highlights": [
+        "You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results. Learn more about Health in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "698d7bdf9618",
+      "zh_title": "在 ChatGPT 中連結 Labcorp 與 Quest Diagnostics 檢驗報告",
+      "zh_highlights": [
+        "使用者現在可以將來自 Labcorp 與 Quest Diagnostics 的檢驗報告連結至 ChatGPT 中的 Health 功能。",
+        "可檢視檢驗數據隨時間的變化趨勢，或協助準備下次看診時要詢問醫生的問題。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Email your dot",
+      "title": "",
+      "highlights": [
+        "You can now give your dot its own email address and send it tasks from your inbox. Forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.",
+        "For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone.",
+        "You don’t need to connect your inbox. Your dot can only respond to emails and instructions from you.",
+        "To get started, ask your dot to set up an email address, or you can set it up from your dot’s profile on web and desktop.",
+        "Rolling out globally to ChatGPT Pro and Business plans. On Enterprise, email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings.",
+        "Learn more about setting up and using your dot’s email"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3ba9215c0fbb",
+      "zh_title": "為您的 dot 設定專屬電子郵件地址以接收並處理任務",
+      "zh_highlights": [
+        "使用者可為 dot 指派專屬電子郵件地址，透過轉寄郵件串、附件或將其設為副本（CC）來交辦任務。",
+        "針對 ChatGPT Enterprise 用戶，此電子郵件功能在預覽期間預設為關閉，管理員可於後台手動啟用。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Real Estate Agent in ChatGPT",
+      "title": "",
+      "highlights": [
+        "The Real Estate Agent plugin helps residential real estate agents prepare listing and marketing materials, compare properties, organize deal deadlines, and draft client follow-ups. Find Real Estate Agent in Plugins in ChatGPT, or browse the Real Estate collection for related tools.",
+        "Available on web and desktop for ChatGPT Free, Go, Plus, Pro, and ChatGPT Business Standard and Premium. Some workflows require a separate app connection or depend on the tools available in your account."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "0c2b9aef7f87",
+      "zh_title": "推出 Real Estate Agent 插件協助房仲業者處理行銷與行政作業",
+      "zh_highlights": [
+        "Real Estate Agent 插件可協助住宅不動產經紀人準備物件刊登與行銷素材、比較房產、管理交易期限及草擬客戶追蹤信件。",
+        "支援網頁版與桌面版，適用於多種 ChatGPT 個人與企業方案。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Composer predictions for ChatGPT Pro",
+      "title": "",
+      "highlights": [
+        "Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead.",
+        "Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "09ec30b24f1a",
+      "zh_title": "ChatGPT Pro 的 Composer predictions 功能正式結束預覽",
+      "zh_highlights": [
+        "Composer predictions 功能現已正式推出，會在對話回覆後提供下一步訊息建議。",
+        "桌面或網頁版按下 Tab 鍵、行動版按下空白鍵即可將建議加入訊息框並進行編輯。",
+        "產生建議不需額外費用或消耗額度，僅在發送訊息時計入一般用量限制與計費。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Tax Checkup in ChatGPT",
+      "title": "",
+      "highlights": [
+        "Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.",
+        "Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup.",
+        "Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation.",
+        "For more information, see: Finances in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "757e831f4c6b",
+      "zh_title": "推出 Tax Checkup 工具協助美國用戶整理報稅資訊",
+      "zh_highlights": [
+        "Tax Checkup 協助用戶收集與組織報稅資訊，並預估應繳稅額或退稅金額以及適用之減免。",
+        "目前正逐步向美國地區符合資格的 Free、Go、Plus 與 Pro 用戶推出。",
+        "此工具不代為申報或付款，用戶須自行核對記錄並於需要時諮詢專業稅務人員。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Edit plugins directly in ChatGPT",
+      "title": "",
+      "highlights": [
+        "You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills.",
+        "Learn more about editing plugins."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "5d2745026f09",
+      "zh_title": "支援直接在 ChatGPT 內編輯外掛程式而無需開啟對話",
+      "zh_highlights": [
+        "具備編輯權限的用戶現在可以直接在 ChatGPT 中修改外掛程式。",
+        "視覺化編輯器支援更新單一指令、修正參考檔案、重新命名、更改描述及增刪技能。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland",
+      "title": "",
+      "highlights": [
+        "Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland. Your dot is a proactive assistant in ChatGPT that can keep working between conversations."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "fed0c56dfd18",
+      "zh_title": "Dots 主動式助理擴大開放給支援地區的 Plus 與 Pro 用戶",
+      "zh_highlights": [
+        "滿 18 歲的 ChatGPT Plus 用戶可在支援地區使用 Dots。",
+        "歐洲經濟區 (EEA)、英國和瑞士的滿 18 歲 ChatGPT Pro 用戶現在也可以使用 Dots。",
+        "Dots 是 ChatGPT 中的主動式助理，能在對話之間持續運作。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "An updated ChatGPT mobile experience",
+      "title": "",
+      "highlights": [
+        "We’re also gradually rolling out an updated mobile experience to ChatGPT Plus, Pro, and Business users, including those on iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "cd35d8f7c14f",
+      "zh_title": "推出更新的 ChatGPT 行動版體驗與標籤列自訂功能",
+      "zh_highlights": [
+        "正逐步向 Plus、Pro 與 Business 用戶（包含 iPhone Duo 用戶）推出更新的行動體驗。",
+        "用戶可以將最愛的功能釘選到標籤列，並透過「更多」標籤探索更多功能。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Sign in to websites with 1Password in ChatGPT Work and dots",
+      "title": "",
+      "highlights": [
+        "You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model. When you’re prompted to sign in, select 1Password."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "07a0c9d0c4a9",
+      "zh_title": "ChatGPT 整合 1Password：企業版工作區安全登入網站",
+      "zh_highlights": [
+        "支援 ChatGPT Plus、Pro 與 Business 方案的 ChatGPT Work 使用 1Password。",
+        "使用者可直接從已連結的 1Password 選擇並核准已儲存的登入資訊。",
+        "密碼不會揭露給 AI 模型，保障企業帳號存取安全。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Updated Salesforce workflows in ChatGPT (beta)",
+      "title": "",
+      "highlights": [
+        "The updated Salesforce plugin brings more sales, marketing, and revenue operations work into ChatGPT. If your workspace has access, you can use the Salesforce data and workflows your team already works with.",
+        "Sales Cloud. Review deals at risk, prepare for customer meetings, draft follow-ups, and prepare updates to opportunities.",
+        "Marketing Cloud. Draft targeted campaigns for review, assess performance, and identify what to improve.",
+        "Revenue Cloud. Use Salesforce product and pricing data to build or revise quotes and route them through Salesforce for approval.",
+        "Use the Salesforce plugin across ChatGPT, in voice or with your dot. For example, you can talk through what’s changed on an account using voice in ChatGPT, then ask your dot to keep the meeting brief up to date and flag changes in Slack. Access to individual workflows, voice, and dots depends on your plan and workspace settings."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "a7cbfecb902f",
+      "zh_title": "更新版 Salesforce 工作流程（Beta）：串聯業務、行銷與營收作業",
+      "zh_highlights": [
+        "更新版 Salesforce 插件將更多銷售、行銷與營收營運工作帶入 ChatGPT。",
+        "支援 Sales Cloud 檢視風險交易、Prepare 客戶會議及更新機會。",
+        "支援 Marketing Cloud 草擬與評估行銷活動，以及 Revenue Cloud 建立與修訂報價單。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Find movies and showtimes in ChatGPT",
+      "title": "",
+      "highlights": [
+        "ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider’s website. Ask about a movie, theater, or location to plan your next trip to the movies.",
+        "Movie search is rolling out gradually in the United States on ChatGPT Free, Go, and Plus, and when you’re not signed in. It may not be available to everyone yet. You don’t need to connect to a ticket-provider account to search. Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats.",
+        "For more information, see Searching the web with ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "1173b45d7c6b",
+      "zh_title": "ChatGPT 新增電影與場次搜尋功能",
+      "zh_highlights": [
+        "ChatGPT 現在可協助尋找附近上映的電影、比較戲院與場次，並開啟供應商網站的購票連結。",
+        "美國地區正在逐步向 ChatGPT Free、Go 與 Plus 以及未登入用戶推出。",
+        "購票作業於 Fandango 進行，ChatGPT 本身不直接購買門票或保留座位。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Buy gift cards directly in ChatGPT",
+      "title": "",
+      "highlights": [
+        "We’re introducing a new way to buy digital gift cards directly in ChatGPT, alongside existing retailer options.",
+        "This is rolling out in the United States on ChatGPT web and desktop. When Buy a gift card appears in Settings, choose an amount and design, then send your gift card. Recipients can redeem their gift card at chatgpt.com/redeem and use the balance for eligible subscription and credit purchases on ChatGPT web.",
+        "Learn how to buy and redeem OpenAI gift cards."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "d83a9d2c8460",
+      "zh_title": "直接在 ChatGPT 購買數位禮品卡",
+      "zh_highlights": [
+        "推出直接在 ChatGPT 內購買數位禮品卡的新方式，適用於 ChatGPT 網頁版與桌面版。",
+        "美國地區使用者可在設定中選擇金額與設計並發送禮品卡。",
+        "收件人可在 chatgpt.com/redeem 兌換餘額，用於購買 ChatGPT 網頁版的符合資格訂閱與點數。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2027-01-15",
+      "category": "Find live events in ChatGPT",
+      "title": "",
+      "highlights": [
+        "ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. Search for events in a city or at a venue, review the event details, and follow a ticket-provider link to buy tickets on the provider’s website. Live event results or ticket links do not reserve a ticket; purchases must be completed to secure a ticket.",
+        "Live event search is rolling out gradually in the United States for paid and free ChatGPT users, excluding Teams, Business, and Enterprise.",
+        "For more information, see Searching the web with ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3e129ebb19a6",
+      "zh_title": "ChatGPT 推出即時活動搜尋功能",
+      "zh_highlights": [
+        "ChatGPT 可協助探索演唱會、體育賽事、喜劇與戲劇等即時活動。",
+        "使用者可搜尋特定城市或場地的活動細節，並透過供應商連結前往購買。",
+        "美國地區的付費與免費 ChatGPT 用戶（不含 Teams、Business 與 Enterprise）正逐步推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "How we got Gemini back to the frontier",
+      "highlights": [
+        "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "fetched_at": "2026-12-23",
+      "id": "f1432aa12356",
+      "zh_title": "Gemini 迎頭趕上：重返前沿技術之路",
+      "zh_highlights": [
+        "文章介紹了 Gemini 模型如何重返前沿技術水準的背景與歷程。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-23",
+      "category": "In development",
+      "title": "SharePoint: AI-powered workflows",
+      "highlights": [
+        "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583886",
+      "fetched_at": "2026-12-23",
+      "id": "7d891208b0e4",
+      "zh_title": "SharePoint 推出 AI 驅動工作流程，支援自然語言建立與自動化",
+      "zh_highlights": [
+        "使用者可透過自然語言建立工作流程，將 AI 能力與現有動作結合以自動化業務流程。",
+        "AI 步驟能分析並推理 SharePoint 內容，工作流程可根據觸發條件或排程自動執行。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-23",
+      "category": "In development",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "highlights": [
+        "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types…",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583635",
+      "fetched_at": "2026-12-23",
+      "id": "fd1175305eb6",
+      "zh_title": "Microsoft Purview 擴展資料外洩防護至 Microsoft Cowork",
+      "zh_highlights": [
+        "資料安全管理員可在 Microsoft 365 Copilot 與 Cowork 之間使用單一原則。",
+        "有助於保護敏感的 AI 互動，包含防止使用已標記的知識來源以及阻擋包含支援之敏感資訊類型的提示詞。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-23",
+      "category": "In development",
+      "title": "Outlook: Draft, edit and format emails conversationally with Copilot in Outlook",
+      "highlights": [
+        "In Outlook, Copilot now works side by side with users to draft, refine, and format emails conversationally, powered by the same agentic capabilities available in Word, Excel, and PowerPoint.",
+        "Status: In development ｜ Target: January CY2026"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=573280",
+      "fetched_at": "2026-12-23",
+      "id": "352c862025db",
+      "zh_title": "Outlook 支援透過 Copilot 進行對話式郵件草擬、編輯與格式化",
+      "zh_highlights": [
+        "在 Outlook 中，Copilot 支援使用者以對話方式並肩合作來草擬、潤飾與格式化郵件。",
+        "搭載與 Word、Excel 和 PowerPoint 相同的 agentic 能力。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-23",
+      "category": "Launched",
+      "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
+      "highlights": [
+        "Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review…",
+        "Status: Launched ｜ Target: December CY2026"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=578859",
+      "fetched_at": "2026-12-23",
+      "id": "8b1d67748c68",
+      "zh_title": "Microsoft Teams 行動版 Queues App 推出 Copilot 功能",
+      "zh_highlights": [
+        "客服與主管可在行動版 Queues app 的共用通話記錄中使用 Copilot，快速理解並跟進客戶對話。",
+        "使用者可針對過去的通話提問，讓 Copilot 找出相關資訊與見解，無需重新檢閱即可掌握狀況並採取下一步行動。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+      "highlights": [
+        "Different work calls for different models. That's why we bring models from multiple providers into Microsoft Copilot, so you can match the model to the task. Today, we're adding Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 to that lineup."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239",
+      "fetched_at": "2026-12-23",
+      "id": "53bd2fd27ec2",
+      "zh_title": "Microsoft Copilot 現已推出 Anthropic 的 Claude Opus 5.6 與 Claude Sonnet 5.6",
+      "zh_highlights": [
+        "為滿足不同工作任務的需求，Microsoft Copilot 持續引入來自多個供應商的模型。",
+        "即日起正式加入 Anthropic 的 Claude Opus 5.6 與 Claude Sonnet 5.6 模型陣容。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-22",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API. Update your integration to accept these values. See Working with the API.",
+        "These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.",
+        "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes.",
+        "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
+      "fetched_at": "2026-12-23",
+      "id": "c57539db049a",
+      "zh_title": "Claude API 與企業分析功能更新：支援成本回報欄位、標籤 API 與可恢復訊息",
+      "zh_highlights": [
+        "Claude Enterprise 成本與使用報告的 model、product 與 context_window 欄位現可呈現 null。",
+        "Claude Tag API 現進入測試階段，可管理服務憑證與網域黑白名單。",
+        "推出 Resumable Messages 測試版，支援使用 resumption token 讓 Claude 接著中斷處繼續生成。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-22",
+      "category": "In development",
+      "title": "Microsoft Teams: Facilitator follow-up mode",
+      "highlights": [
+        "Chat naturally with Facilitator without tagging it each time.",
+        "Status: In development ｜ Target: April CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=566523",
+      "fetched_at": "2026-12-23",
+      "id": "9eff4cab910f",
+      "zh_title": "Microsoft Teams 將推出 Facilitator 後續追蹤模式，支援自然對話免標記",
+      "zh_highlights": [
+        "與 Facilitator 進行自然對話時，不需要每次都手動標記它。",
+        "目前處於開發中階段，預計推出時間為 2027 年 4 月。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-22",
+      "category": "In development",
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "highlights": [
+        "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583099",
+      "fetched_at": "2026-12-23",
+      "id": "8e3e3eaedbe2",
+      "zh_title": "Microsoft 365 Copilot 針對 GCC High 環境推出 Cowork 協作功能",
+      "zh_highlights": [
+        "Copilot Cowork 讓工作指派變得容易，描述期望結果即可自動依據郵件、會議、訊息、檔案與資料進行對齊。",
+        "目前處於開發中階段，預計推出時間為 2027 年 1 月。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-22",
+      "category": "文章快訊",
+      "title": "How we're building a better Copilot for legal work",
+      "highlights": [
+        "Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answering questions about a contract, drafting from a template or precedent, making requested edits and reviewing an…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+      "fetched_at": "2026-12-23",
+      "id": "b406bb6ca4d7",
+      "zh_title": "打造更適合法律工作的 Copilot，深度結合 Word 與合約審閱流程",
+      "zh_highlights": [
+        "針對法律工作常需在 Word 內進行合約草擬、協商、審閱與簽署的壓力情境提供專屬評估。",
+        "Copilot for Legal 將 AI 帶入法務工作中，支援回答合約問題、依範本草擬、執行編輯請求與審查。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
@@ -11,7 +905,28 @@
       "highlights": [],
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "fetched_at": "2026-12-22",
-      "id": "7c44de03d4e3"
+      "id": "7c44de03d4e3",
+      "zh_title": "2026 年最具實用的 70 則實用技巧與提示詞彙整",
+      "zh_highlights": [],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-21",
+      "category": "產品發布",
+      "title": "Responses API 中的 GPT-6.2 Cyber",
+      "highlights": [
+        "2026年12月21日",
+        "獲准使用 GPT‑6.2 Cyber 的組織可透過 Responses API 調查程式碼和二進位檔中的漏洞，並驗證修補程式。如果你已在使用 GPT‑6 Cyber，請在切換前確認是否有新模型的存取權限。"
+      ],
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "fetched_at": "2026-12-23",
+      "id": "8af8da4d5438"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -31,7 +946,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
       "fetched_at": "2026-12-22",
-      "id": "58cd40875aff"
+      "id": "58cd40875aff",
+      "zh_title": "推出 Claude Opus 5.6 與 Claude Sonnet 5.6 模型及相關 API 更新",
+      "zh_highlights": [
+        "推出專為長效智慧體編碼與知識工作打造的 claude-opus-5-6，以及適用於企業工作負載的 claude-sonnet-5-6。",
+        "升級至新版本模型時需注意相容性變更，包括 thinking 摘要行為調整與新的 schema_enforcement_failed 停止原因。",
+        "Claude Enterprise 組織現可透過 Admin API 查詢成員的 Claude Academy 課程完成進度。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -42,7 +970,205 @@
       "highlights": [],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "fetched_at": "2026-12-22",
-      "id": "6229ea28661a"
+      "id": "6229ea28661a",
+      "zh_title": "介紹全新 Gemini Helium 模型",
+      "zh_highlights": [],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-18",
+      "category": "In development",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "highlights": [
+        "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583361",
+      "fetched_at": "2026-12-23",
+      "id": "fa00d76150a8",
+      "zh_title": "Microsoft Edge 支援分頁獨立 Copilot 對話，方便同時處理多項任務",
+      "zh_highlights": [
+        "Edge 中的 Copilot 將支援跨分頁的獨立對話，讓使用者能同時保持多個對話開啟。",
+        "切換分頁時，Edge 會顯示與該分頁相關聯的對話，從現有分頁或 Copilot 對話開啟的分頁會保留對話以利繼續任務。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-18",
+      "category": "In development",
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "highlights": [
+        "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center.",
+        "Status: In development ｜ Target: February CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583236",
+      "fetched_at": "2026-12-23",
+      "id": "5cf6096afbff",
+      "zh_title": "Power Platform 管理功能：啟動 Copilot Managed Runtime 應用程式時自動申領 Power Apps Premium 授權",
+      "zh_highlights": [
+        "當使用者在 Copilot Managed Runtime 上啟動應用程式時，Power Apps Premium 的自動申領政策也將指派授權。",
+        "此變更僅適用於在 Microsoft 365 系統管理中心中已開啟 Power Apps Premium 自動申領政策的組織。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-18",
+      "category": "Launched",
+      "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
+      "highlights": [
+        "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot.",
+        "Status: Launched ｜ Target: November CY2026"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=519571",
+      "fetched_at": "2026-12-23",
+      "id": "f4c768871b7d",
+      "zh_title": "Microsoft 365 系統管理中心推出 Copilot Connectors 使用狀況報表",
+      "zh_highlights": [
+        "企業可在 Microsoft 365 系統管理中心查看全新 Copilot Connectors 使用狀況報表。",
+        "提供組織內部使用 Microsoft 365 Copilot 連接器的詳細檢視與分析數據。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-18",
+      "category": "Launched",
+      "title": "SharePoint: HTML pages",
+      "highlights": [
+        "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.",
+        "Status: Launched ｜ Target: October CY2026"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=569208",
+      "fetched_at": "2026-12-23",
+      "id": "b51958ac0984",
+      "zh_title": "SharePoint 支援透過 Copilot 建立與管理 HTML 頁面",
+      "zh_highlights": [
+        "使用者可透過 SharePoint 中的 Copilot 建立 HTML，或上傳其他來源的 HTML 檔案。",
+        "儲存至頁面庫後可將 HTML 轉為 SharePoint 頁面進行編輯並與團隊分享。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-18",
+      "category": "Launched",
+      "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
+      "highlights": [
+        "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.",
+        "Status: Launched ｜ Target: December CY2026"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=571400",
+      "fetched_at": "2026-12-23",
+      "id": "465a38f305fc",
+      "zh_title": "Microsoft Copilot 聊天介面支援透過模型選擇器存取 UBB 模型",
+      "zh_highlights": [
+        "使用者可直接從 Chat 的模型選擇器存取需要 usage-based billing (UBB) 的模型。",
+        "租戶管理員需為使用者分配額度，額度用盡時使用者可向管理員提出申請。"
+      ],
+      "tags": [
+        "功能更新",
+        "價格變動",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-18",
+      "category": "文章快訊",
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+      "highlights": [
+        "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.3 Astra to that lineup."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+      "fetched_at": "2026-12-23",
+      "id": "d0c59ae890ad",
+      "zh_title": "Microsoft Copilot 現已加入 OpenAI 的 GPT-6.3 Astra 模型",
+      "zh_highlights": [
+        "Microsoft Copilot 支援多家供應商的前沿模型，讓使用者依工作需求切換。",
+        "今日起正式將 OpenAI 的 GPT-6.3 Astra 加入模型陣容中。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-18",
+      "category": "文章快訊",
+      "title": "Now available: Work IQ context enhancements for agents",
+      "highlights": [
+        "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+      "fetched_at": "2026-12-23",
+      "id": "8b6f711469ff",
+      "zh_title": "代理程式的 Work IQ 內容關聯增強功能現已推出",
+      "zh_highlights": [
+        "Work IQ 透過上下文、記憶與技能等三大基礎能力，協助 Copilot 與代理程式理解工作內容。",
+        "解決檔案並非專為 AI 編寫的問題，能更精準為使用者的提問找出正確內容。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-18",
+      "category": "產品發布",
+      "title": "Live 1.2, video, and screen sharing in ChatGPT Voice",
+      "highlights": [
+        "2026年12月18日",
+        "We’re rolling out Live 1.2 in ChatGPT Voice. On Free and Go, you can use it for audio-only conversations in ChatGPT on the web, on desktop, and in the iOS and Android apps. On Plus and all Pro plans, Live 1.2 also powers audio in Work.",
+        "On Plus and Pro, you can share your camera or screen while you talk in Chat or Work. Sharing is available only in the ChatGPT apps for iOS and Android. For example, show ChatGPT a menu as you flip through it and ask it to find vegetarian options. Update to the latest ChatGPT app to get started.",
+        "We’re also adding 15 new voices across eligible plans, including Free and Go.",
+        "Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users.",
+        "GPT‑Live‑1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.",
+        "To use one of ten new built-in voices, set session.audio.output.voice when you create the session:",
+        "tanyang and bailin for Mandarin Chinese"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "cfd77d3b0470"
     },
     {
       "vendor": "Google (Gemini)",
@@ -62,7 +1188,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
       "fetched_at": "2026-12-22",
-      "id": "31a15c69712d"
+      "id": "31a15c69712d",
+      "zh_title": "Gemini Helium (gemini-helium) 正式全面推出",
+      "zh_highlights": [
+        "Gemini Helium (gemini-helium) 在 Google AI Studio 與 Gemini API 的免費和付費層級皆已正式推出 (GA)。",
+        "提供 1M-token 的統一上下文視窗與 64K-token 的每請求預設值。",
+        "適用於高量工作負載、平行子代理程式、電腦使用、程式碼編寫與複雜日常任務。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -80,7 +1218,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
       "fetched_at": "2026-12-22",
-      "id": "c91fe51fd0ef"
+      "id": "c91fe51fd0ef",
+      "zh_title": "Claude API 推出 MCP 工具圖片功能及 TLS 金鑰更新",
+      "zh_highlights": [
+        "推出 MCP 連接器的 MCP 工具圖片測試版功能，透過 mcp-client-2026-11-21 標頭接收工具返回的圖片。",
+        "Claude API、Claude Console 及 claude.ai 的 TLS 憑證正變更為 P-384 金鑰。",
+        "組織擁有的外掛程式 Git 同步更新現在可等待內容掃描，成員可同時保留現有版本。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -93,7 +1243,147 @@
       ],
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "fetched_at": "2026-12-22",
-      "id": "fdb818329143"
+      "id": "fdb818329143",
+      "zh_title": "成立新基金協助科學家驗證 AI 生成的點子",
+      "zh_highlights": [
+        "Google 發布旨在協助科學家驗證 AI 生成點子的全新基金計畫。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-17",
+      "category": "In development",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "highlights": [
+        "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature is off by default.",
+        "Status: In development ｜ Target: February CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583238",
+      "fetched_at": "2026-12-23",
+      "id": "9a5a31f7d6e0",
+      "zh_title": "Microsoft Edge 瀏覽資料支援：打造更具個人化的 M365 Copilot 回應",
+      "zh_highlights": [
+        "Microsoft 365 Copilot 可運用 Microsoft Edge 的網頁瀏覽內容，提供更具關聯性與個人化的回應。",
+        "使用者可透過 Copilot 尋找先前瀏覽過的網頁或文章，該功能預設為關閉。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-17",
+      "category": "In development",
+      "title": "Work IQ: Enterprise profiles in Work IQ",
+      "highlights": [
+        "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=579901",
+      "fetched_at": "2026-12-23",
+      "id": "c6bb15807e1c",
+      "zh_title": "Work IQ 導入企業個人檔案：提供更豐富的 M365 使用者資訊",
+      "zh_highlights": [
+        "Work IQ 新增讀取所有企業使用者 M365 個人檔案的路徑。",
+        "透過 /people/me、/people/byEmail 與 /people/byObjectId 讓 Work IQ MCP 讀取完整企業個人檔案以強化回應與體驗。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-17",
+      "category": "In development",
+      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+      "highlights": [
+        "Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=580466",
+      "fetched_at": "2026-12-23",
+      "id": "dde835da8620",
+      "zh_title": "Dynamics 365 ERP 資料整合：透過 Work IQ 以自然語言存取財務與營運數據",
+      "zh_highlights": [
+        "使用者可透過 Copilot Chat、Cowork 與 Agents 檢索最常用的 Dynamics 365 財務與營運實體資料。",
+        "透過自然語言提供受治理的關鍵 ERP 資料與營運存取權限。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-17",
+      "category": "文章快訊",
+      "title": "Find the Right People, Expertise, Context, and Decisions with Copilot",
+      "highlights": [
+        "How conversations, meetings, and people information come together in Microsoft Copilot, across the apps your teams already use. Imagine you're back from a week away. Your project is due at the end of the week, and the first question waiting for you is simple: Are we still on track? Answering it isn't."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with/ba-p/4582460",
+      "fetched_at": "2026-12-23",
+      "id": "b331d1bfcf81",
+      "zh_title": "運用 Copilot 尋找對的人選、專業知識、情境與決策關鍵",
+      "zh_highlights": [
+        "探討對話、會議與人員資訊如何在日常使用的 Microsoft Copilot 應用程式中相互結合。",
+        "協助使用者在請假或出差回來後，透過 Copilot 快速釐清專案進度與相關決策。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-17",
+      "category": "產品發布",
+      "title": "Apple Watch 上的專屬 dot",
+      "highlights": [
+        "2026年12月17日",
+        "現在，你可以在 Apple Watch 上的全新 ChatGPT App 中查看 dot 傳來的訊息，透過打字或聽寫回覆，也可以直接在 App 內與 dot 進行語音通話。你也可以在錶面上加入聊天、聽寫和語音通話的捷徑。",
+        "使用 iPhone 登入後，手錶就能自行透過 Wi-Fi 或行動網路連線。你可以把手機留在家裡，邊散步邊透過 ChatGPT 和你的 dot 聊天。",
+        "你需要有已啟用的 dot，手錶須執行 watchOS 26 或以上版本，且配對的 iPhone 上須安裝最新版 ChatGPT App。Apple Watch 不支援一般的 ChatGPT 對話。",
+        "全球年滿 18 歲且符合資格的 ChatGPT Plus、Pro 和 Business 使用者皆可使用 Apple Watch 版 ChatGPT App。Enterprise、Edu 和 Healthcare 工作區，以及任何要求使用單一登入的工作區，皆無法使用此 App。你可以使用標準的多重要素驗證，但如果已開啟「進階帳戶安全性」，目前就無法登入。我們正努力讓更多使用者未來也能使用這款 App。"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "503490131318"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-17",
+      "category": "產品發布",
+      "title": "Managed Authorization for plugins in beta",
+      "highlights": [
+        "2026年12月17日",
+        "Managed Authorization for Plugins lets workspace owners and admins set up automatic sign-in once per plugin. They can also install the plugin by default. With both settings on, members can use their work tools from their first chat. For example, they can ask ChatGPT to summarize a Slack thread or find a project brief in Notion without a separate sign-in.",
+        "Members need an active work account with the service and access to the plugin and its app in ChatGPT. They keep their existing permissions in the service.",
+        "Managed Authorization is now available in beta for ChatGPT Business and Enterprise workspaces worldwide. Automatic sign-in is off by default. For Business, when you turn it on for a plugin, it applies to everyone with access to that plugin. For Enterprise, you can start with specific roles, such as Engineering, or turn it on for everyone with plugin access.",
+        "To get started, go to Workspace settings > Plugins, choose one of the 21 supported plugins, and select Set up under Managed Authorization.",
+        "Identity options vary by plugin. You can use OpenAI-issued identity without single sign-on (SSO) or Okta Cross App Access with eligible Okta SAML SSO. Configure the service and test the connection before turning on automatic sign-in.",
+        "Microsoft Entra Agent ID support is coming soon."
+      ],
+      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "673d2edbaecf"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -106,7 +1396,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
       "fetched_at": "2026-12-22",
-      "id": "efa7a72cf9e5"
+      "id": "efa7a72cf9e5",
+      "zh_title": "獲批公司現在可向合格客戶提供企業前沿防護措施 (EFS)",
+      "zh_highlights": [
+        "獲批准的公司現在可以向其自身的合格客戶提供企業前沿防護措施 (EFS)。",
+        "此功能目前處於測試階段。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -119,7 +1420,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "fetched_at": "2026-12-22",
-      "id": "c2aac552799c"
+      "id": "c2aac552799c",
+      "zh_title": "藝術家在 2026 年對創意工具的啟發與教訓",
+      "zh_highlights": [
+        "回顧藝術家在 2026 年針對創意工具所帶來的教訓與回饋。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -132,7 +1442,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "fetched_at": "2026-12-22",
-      "id": "1a90da67fa5a"
+      "id": "1a90da67fa5a",
+      "zh_title": "推動自然對話極限：推出 Gemini Live 1 與 Gemini Live Duplex 1",
+      "zh_highlights": [
+        "展示 Gemini Live 1 與 Gemini Live Duplex 1 的文字卡片內容。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -145,7 +1464,110 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "fetched_at": "2026-12-22",
-      "id": "48467d02e375"
+      "id": "48467d02e375",
+      "zh_title": "以 Gemini Titanium 推進前沿網路防禦技術",
+      "zh_highlights": [
+        "展示金屬藍背景上的 Gemini Titanium 標誌。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-16",
+      "category": "Launched",
+      "title": "SharePoint: Text Editor Copilot 'Refine' update",
+      "highlights": [
+        "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.",
+        "Status: Launched ｜ Target: July CY2025"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=497132",
+      "fetched_at": "2026-12-23",
+      "id": "0d833b13cfaa",
+      "zh_title": "SharePoint 文字編輯器 Copilot「Refine」功能更新與優化",
+      "zh_highlights": [
+        "SharePoint 文字編輯器的 Copilot 除了改寫現有文字外，現在還能用來繼續書寫或新增佐證文件。",
+        "透過回答「what do you want copilot to change」對現有內容進行各種精修調整。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-16",
+      "category": "文章快訊",
+      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+      "highlights": [
+        "No single model is best at everything. That's why Copilot brings models from multiple providers into one governed experience, so you can pick the model that fits the task and switch when another fits better. Today we're adding more choices."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
+      "fetched_at": "2026-12-23",
+      "id": "1fea6602054c",
+      "zh_title": "Microsoft Copilot 新增 Mistral Large 4 與更多 Grok 模型支援",
+      "zh_highlights": [
+        "Copilot 整合多家供應商模型至單一治理體驗中，供用戶依任務需求彈性切換。",
+        "今日起正式於 Microsoft Copilot 中推出 Mistral Large 4 以及更多 Grok 模型選項。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-16",
+      "category": "文章快訊",
+      "title": "Your plugins, available across all apps",
+      "highlights": [
+        "A customer renewal touches finance, sales, legal, and a business lead. Plugins keep the work connected at each handoff, so nothing is lost or rebuilt along the way. Today, the Microsoft plugin registry is generally available in Word and Excel, with PowerPoint rolling out through December."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+      "fetched_at": "2026-12-23",
+      "id": "d5d81c4fc615",
+      "zh_title": "Microsoft 外掛程式註冊表於 Word 與 Excel 全面上市",
+      "zh_highlights": [
+        "外掛程式能確保跨部門協作時的工作連接性，避免交接過程資訊遺漏或重複建置。",
+        "Microsoft 外掛程式註冊表已在 Word 與 Excel 中全面推出，PowerPoint 則將於 12 月起陸續推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-12-16",
+      "category": "官方公告",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "highlights": [
+        "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+      ],
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "fetched_at": "2026-12-23",
+      "id": "8e05b6c7aeea",
+      "zh_title": "Anthropic 與 Arm 合作推進模型硬體標準",
+      "zh_highlights": [
+        "正與 Arm 及 HHMI Janelia 合作，透過模型硬體標準擴大 AI 代理程式可操作的實體裝置範圍。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -165,7 +1587,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
       "fetched_at": "2026-12-22",
-      "id": "b158213f695a"
+      "id": "b158213f695a",
+      "zh_title": "Gemini Live 1 (gemini-live-1) 正式全面上市 (GA)",
+      "zh_highlights": [
+        "Gemini Live 1 即日起在免費與付費方案中全面上市 (GA)，支援即時語音與視訊對話。",
+        "支援 Live Interactions API (WebRTC 和 WebSocket) 及 BidiGenerateContent (WebSocket)。",
+        "提供更強大多步驟工具完成能力、背景推理時更流暢的語音旁白，以及超過 70 種語言與 2,000 多種預設語音。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -185,7 +1619,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
       "fetched_at": "2026-12-22",
-      "id": "cec8a78a79bb"
+      "id": "cec8a78a79bb",
+      "zh_title": "Claude API 更新：OpenTelemetry 結束 Beta、推出 Sign in with Claude 與 Rust SDK",
+      "zh_highlights": [
+        "OpenTelemetry 匯出功能已結束 beta 測試，Telemetry Destinations API 不再需要對應的 beta 標頭。",
+        "推出 Sign in with Claude (beta)，允許使用者透過 Claude 帳號登入應用程式或網站。",
+        "推出 Rust SDK 公開 beta，支援型別化請求、串流、結構化輸出、重試與 OpenTelemetry 追蹤。",
+        "Usage and Cost Analytics API 現在支援依標籤拆分使用量與成本，並推出 Managed Agents 與 API 追蹤更新。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -198,7 +1645,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "fetched_at": "2026-12-22",
-      "id": "62262c4bf826"
+      "id": "62262c4bf826",
+      "zh_title": "Gemini Decision 2：前沿決策模型亮相",
+      "zh_highlights": [
+        "藍色背景上顯示「Gemini Decision 2」文字的視覺預告。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -211,7 +1667,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "fetched_at": "2026-12-22",
-      "id": "545757ab7ebc"
+      "id": "545757ab7ebc",
+      "zh_title": "Google Flow 中更具協助性的創意代理程式",
+      "zh_highlights": [
+        "展示 flow 發布影片的影片內容。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -224,7 +1689,71 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "fetched_at": "2026-12-22",
-      "id": "46c1b32a0206"
+      "id": "46c1b32a0206",
+      "zh_title": "Gemini 4 如何協助科學家加速研究進展",
+      "zh_highlights": [
+        "抽象 3D 數位藝術，呈現半透明磨砂玻璃緞帶、藍色分子幾何晶格結構、細金棒以及光滑球體的複雜組合。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "免付費試用 Mac 版 Gemini 應用程式的電腦操作功能",
+      "title": "",
+      "highlights": [
+        "功能： 將繁瑣的多步驟電腦工作交給 AI 處理，同時繼續使用螢幕。Mac 版 Gemini 應用程式的「操作電腦」功能不再僅限付費方案，使用者可以免費讓 Gemini 處理本機檔案、電腦版應用程式和網頁上的重複工作，例如從 PDF 擷取規格來填寫網頁表單和比較運費報價、在相片編輯器中批次編輯肖像，或從相片資料夾中查看價格並草擬轉售商品資訊。所有作業都在獨立的虛擬螢幕上執行，不會占用你的螢幕和游標。你可以選擇 Gemini 可存取的應用程式、在對話中即時觀看、一鍵隨時停止，以及確認機密操作。 這項功能目前在美國推出，且只有英文版，無須支付費用。使用者須年滿 18 歲、有個人 Google 帳戶，印度、日本和韓國。前往 gemini.google/desktop 下載應用程式。",
+        "設計目的： 重複性的電腦工作往往涉及本機檔案、應用程式和入口網站，需要點擊數十次。我們將免付費開放更多人使用電腦操作功能，讓 Mac 使用者能將日常數位瑣事交給 AI 處理，專心工作並掌控一切。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "570fecaf9f26"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "在 Mac 版 Gemini 應用程式中連結 Apple 郵件、備忘錄、提醒事項、行事曆和訊息",
+      "title": "",
+      "highlights": [
+        "更新內容： Gemini 現在可直接連結 Apple 郵件、備忘錄、提醒事項、日曆和訊息，協助你掌握隱藏的討論串、將粗略筆記轉化為計畫，並在遺漏任何內容前草擬回覆。從近期簡訊和電子郵件中，直接將承諾的後續行動加入提醒事項；將記事中的旅遊詳情轉換為日曆活動；或對照記事與明天的會議，快速草擬準備電子郵件。 這項功能將在 Mac 版 Gemini 應用程式推出，適用於美國地區的個人 Google 帳戶，使用者須年滿 18 歲，目前僅支援英文，日後將在更多國家/地區推出。前往 gemini.google/desktop 下載應用程式。",
+        "原因： 重要期限、會議背景資訊和後續追蹤事項通常分散在五個不同的 Mac 應用程式中，很容易遺漏。直接連結這些工具，就能在同一處將零散的討論串和草稿，整理成有條理的計畫和可直接寄出的草稿。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "6d77991d1875"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "在 Mac 版 Gemini 應用程式中，建立各種格式的檔案，並與 Gemini 協作",
+      "title": "",
+      "highlights": [
+        "功能： 無論是使用 Google Workspace 或可下載格式 (.docx、.pptx、.xlsx、.csv、.md、.pdf)，都能直接從連結資料夾、CSV、記事和 PDF，生成完整的文件、簡報、試算表、PDF 和互動式網頁應用程式。將原始銷售匯出資料轉換為格式化的 PowerPoint 簡報、將承包商報價匯總成比較試算表，或在即時通訊中快速建立互動式計算機。Gemini 生成的檔案會在對話旁的頁籤式工作區開啟，並提供原生 macOS 預覽功能，可預覽生成的 PDF、CSV 和 Office 檔案。此外，使用者不需登入，即可即時編輯 Google 文件和試算表 (直接儲存至雲端硬碟)，還能直接編輯文件和網頁應用程式，並在全視窗頁籤式檢視畫面中，將對話固定在左側。",
+        "原因： 實際工作不應侷限於聊天室訊息串，或單一檔案格式。在對話旁的固定分頁工作區中開啟 Gemini 生成的檔案，即可檢查草稿、即時編輯、使用 Gemini 修正，並更快將完成的工作儲存到雲端硬碟或 Mac。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "7b2795a90484"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Windows 版 Gemini 應用程式推出迷你對話、連結本機資料夾和分享螢幕畫面功能",
+      "title": "",
+      "highlights": [
+        "設計目的： 在 Windows 上處理日常工作時，常需快速切換應用程式、資料夾和開啟的視窗。你可以使用快速存取的迷你對話、本機資料夾工作流程，以及流暢的視窗共用功能，在電腦上完成更多工作，不中斷流程。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "47df7ff1e796"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -411,7 +1940,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
       "fetched_at": "2026-12-22",
-      "id": "cec0238f4dd3"
+      "id": "cec0238f4dd3",
+      "zh_title": "Google AI Studio 宣布 gemini-4-argon 模型正式停用",
+      "zh_highlights": [
+        "gemini-4-argon 已遭停用且無法在 Google AI Studio 中選取。",
+        "自 2026 年 12 月 15 日起，現有專案對 gemini-4-argon 的 API 請求將自動導向 gemini-4-carbon 並以其費率計費。",
+        "新專案無法呼叫 gemini-4-argon，建議更新模型字串為 gemini-4-carbon 或改用 gemini-4-neon。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -431,7 +1971,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
       "fetched_at": "2026-12-22",
-      "id": "ccb71a551913"
+      "id": "ccb71a551913",
+      "zh_title": "Claude API 政策調整、API 追蹤功能擴充與 Terraform 變更",
+      "zh_highlights": [
+        "Claude API 開始拒絕來自受限網路存取之 Claude Managed Agents 雲端沙盒中更多外部 API 金鑰或權杖的呼叫。",
+        "Google Cloud 上的 Claude Models（Anthropic 管理）現已支援 API 追蹤功能。",
+        "API 追蹤範圍現已擴大至 OpenAI 相容端點與傳送至 MCP 伺服器的請求及通知。",
+        "最新的 Terraform provider 發布包含不相容變更，部分引數與屬性已轉為物件型態。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -444,7 +1996,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "fetched_at": "2026-12-22",
-      "id": "fd4dfe885285"
+      "id": "fd4dfe885285",
+      "zh_title": "根據最新數據探討科學家實際使用 AI 的方式",
+      "zh_highlights": [
+        "深藍色圖形搭配發光的相連點狀網格，並標示「Google AI & Economy. AI in Science: Early insights.」文字。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -457,7 +2018,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "fetched_at": "2026-12-22",
-      "id": "fcff471e319a"
+      "id": "fcff471e319a",
+      "zh_title": "推出全新 Gemini agent，助您保持領先優勢",
+      "zh_highlights": [
+        "提供 Gemini capabilities rendering 功能"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -470,7 +2040,44 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
       "fetched_at": "2026-12-22",
-      "id": "433127999ef8"
+      "id": "433127999ef8",
+      "zh_title": "迎來至今規模最大的 Gemini Live 升級",
+      "zh_highlights": [
+        "加入 Ask Gemini animation 動態效果"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-14",
+      "category": "全新 Gemini 代理登場：強大又周到的個人助理，現在可在單一連續交談中使用",
+      "title": "",
+      "highlights": [
+        "更新內容： 全新 Gemini 代理登場！無論是輸入文字或說話，都能在同一個連續交談中，享有個人化、主動且強大的協助。你可以一次交辦多項任務，例如尋找省錢方法或規劃週末出遊，並在 Gemini 處理時繼續對話。每天早晨，你都能收到專屬的晨間簡報，以及緊急更新和待辦事項的即時提醒，確保一切井然有序。只要連結 Gmail 和 Google 日曆，Gemini 就能搭配使用，並即時顯示進度，在採取行動前也會先向你確認。 這項功能目前在美國推出，且只有英文版，無須支付費用，加拿大和澳洲推出，加拿大另支援法文，韓國另支援韓文。使用者須年滿 18 歲、有個人 Google 帳戶，並使用網頁、Android、iOS 或電腦版。",
+        "設計目的： 待辦事項、提醒和簡短問題，最後往往散落在各個應用程式和即時通訊中。現在 Gemini 會將所有資訊集中在一處，幫助你掌握先機。如果想深入探討某個主題，也可以隨時開啟獨立對話。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "eb2d0dd7c3dc"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-14",
+      "category": "輕鬆開口，看 Gemini 大顯身手",
+      "title": "",
+      "highlights": [
+        "更新內容： 新一代 Gemini Live 正式登場！只要開啟 Live，就能一次完成多項待辦事項，例如將晚餐改到週五、追蹤多筆貨件的送達日期，以及回覆淹沒在信箱中的電子郵件。在 Gemini 處理工作時繼續說話，或中途改變話題。只要將相機對準眼前事物或分享螢幕畫面，就能將所見內容轉化為有條理的行動。您可以在活動監控中即時觀看進度，或查看狀態和進度。掛斷後，工作會繼續執行，Gemini 會在完成或需要你採取行動時通知你。 這項功能即將在 Android 和 iOS 裝置上推出，無須支付費用。適用於 Gemini Live 支援的所有地區，但歐洲經濟區、英國、瑞士和奈及利亞。相容性可能有所不同。部分功能需要設定或訂閱。請密切監督，必要時中斷操作。18+",
+        "原因： 有些事情用說的比打字更方便，尤其是在雙手忙碌時。現在你可以一次說出所有需求，然後繼續忙自己的事，Gemini 會幫你搞定一切。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "0b0a6ea8c57e"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -484,7 +2091,87 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
       "fetched_at": "2026-12-22",
-      "id": "a2abdc6bb9e1"
+      "id": "a2abdc6bb9e1",
+      "zh_title": "Anthropic Plugins API 結束測試並更新標頭要求",
+      "zh_highlights": [
+        "Plugins API 現已結束 beta 階段，不再需要 ce-plugins-2026-09-01 beta header，但未帶此標頭的請求必須包含有效的 anthropic-version header。",
+        "回應中的 content_scan.reason 值已將連字號改為底線，例如將 credential-exposure 改為 credential_exposure。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-12",
+      "category": "文章快訊",
+      "title": "What it takes to get maximum ROI from AI Agents",
+      "highlights": [
+        "Enterprise AI discussions used to be about possibilities. Today, they’re about cost, return, governance, and scale. Having recently returned from this year’s PPCC and Ignite I can say the energy among customers was extraordinary."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
+      "fetched_at": "2026-12-23",
+      "id": "4f4dc714b8db",
+      "zh_title": "探討如何從企業 AI 代理程式中獲得最大投資報酬率 (ROI)",
+      "zh_highlights": [
+        "當前企業 AI 的討論核心已從無限可能轉向成本、投資報酬率、治理與規模化。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-12",
+      "category": "文章快訊",
+      "title": "No system left behind: bring your on-premises knowledge into Microsoft Copilot",
+      "highlights": [
+        "AI is only as useful as the knowledge it can reach. In many large organizations, a good share of that knowledge never moved to the cloud. Engineering teams keep product documentation in a self-hosted Confluence wiki. Finance, quality and legal teams each run their own network file shares, filled with years of procedures, contracts and audit records."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into/ba-p/4579444",
+      "fetched_at": "2026-12-23",
+      "id": "f6a4a2bdae7e",
+      "zh_title": "將地端知識庫帶入 Microsoft Copilot 以提升 AI 實用性",
+      "zh_highlights": [
+        "大型組織中仍有大量重要知識保留在地端，例如自架 Confluence 或是內部網路檔案共用區。",
+        "透過將地端知識庫引入 Copilot，解決 AI 僅能存取雲端資料的限制。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-12",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Connectors Update: November 2026",
+      "highlights": [
+        "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the content that matters and governed by the permissions people already have."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+      "fetched_at": "2026-12-23",
+      "id": "b5a237b7aaef",
+      "zh_title": "微軟 Copilot Connectors 11月更新：整合企業內部系統知識",
+      "zh_highlights": [
+        "透過 Microsoft Copilot Connectors 將 CRM、IT 服務管理、專案工具等系統知識帶入 Copilot。",
+        "基於組織內部的重要內容進行錨定（grounded），並受現有權限控管所治理。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -497,7 +2184,16 @@
       ],
       "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
       "fetched_at": "2026-12-22",
-      "id": "413884055ad6"
+      "id": "413884055ad6",
+      "zh_title": "2026 年 Nano Banana 的 14 項頂尖趨勢",
+      "zh_highlights": [
+        "展示以多種風格呈現的三根香蕉渲染圖，包含彩繪玻璃、刺繡與巧克力風格"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -516,7 +2212,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
       "fetched_at": "2026-12-22",
-      "id": "c1abb8d22b92"
+      "id": "c1abb8d22b92",
+      "zh_title": "Gemini 4 prompt 缓存更新與定價調整預告",
+      "zh_highlights": [
+        "自 2027 年 1 月 12 日起，所有 Gemini 4 模型的 cache writes 費用將調整為服務層級基礎輸入費用的 1.25x。",
+        "提示詞快取將更具預測性，提供預設最少 5 分鐘的 TTL 以及 95% 的讀取折扣（0.05x）。"
+      ],
+      "tags": [
+        "價格變動",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -530,7 +2237,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-11-2026",
       "fetched_at": "2026-12-22",
-      "id": "22e1ea39f5da"
+      "id": "22e1ea39f5da",
+      "zh_title": "Compliance API 支援刪除全新 projects 體驗中的專案與檔案",
+      "zh_highlights": [
+        "Compliance API 現在可以刪除全新 projects 體驗中的專案及其檔案。",
+        "刪除專案也會一併刪除遠端工作階段，請先匯出重要資料。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -544,7 +2262,17 @@
       ],
       "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "fetched_at": "2026-12-22",
-      "id": "fa67db5a093f"
+      "id": "fa67db5a093f",
+      "zh_title": "Chrome 中的 Gemini 推出 3 項技能更新以提升工作效率",
+      "zh_highlights": [
+        "使用者可在 Chrome 中開啟品牌指南，並要求 Gemini 建立檢查草稿的技能。",
+        "Gemini 可套用自訂技能並檢查 Gmail 中的同事草稿以提供修改建議。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -557,7 +2285,17 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
       "fetched_at": "2026-12-22",
-      "id": "6b3220128a4e"
+      "id": "6b3220128a4e",
+      "zh_title": "Gemini 推出超過 70 種全新的連接應用程式",
+      "zh_highlights": [
+        "Gemini 目前已推出超過 70 種連接應用程式，協助使用者更輕鬆處理繁瑣工作。",
+        "透過串接應用程式，使用者不需在多個不同應用程式之間切換。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -577,7 +2315,20 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
       "fetched_at": "2026-12-22",
-      "id": "cb8ef03c51ce"
+      "id": "cb8ef03c51ce",
+      "zh_title": "Gemini Transcribe 1 正式發布並作為升級選項",
+      "zh_highlights": [
+        "Gemini Transcribe 1 (gemini-transcribe-1) 已在 Interactions API 與 generateContent API 發布。",
+        "支援最高 8 小時音訊、單字級時間戳記、8人語者分離、1,000 個自訂詞彙及最高 93 種語言。",
+        "付費方案的價格比 gemini-3.5-transcribe 低 37%。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -595,7 +2346,65 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-10-2026",
       "fetched_at": "2026-12-22",
-      "id": "e9ce83eac09f"
+      "id": "e9ce83eac09f",
+      "zh_title": "Admin API 與 Analytics API 支援 Claude Enterprise 專案標籤管理與成本分析",
+      "zh_highlights": [
+        "現在可以使用 Admin API 管理用於分類 Claude Enterprise 組織使用量與成本的專案標籤。",
+        "Usage and Cost Analytics API 支援依 claude.ai 專案與專案標籤進行用量和成本分析。",
+        "Message Batch 處理時會發出 anthropic.messages.create 追蹤範圍，可透過 header 關閉。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-09",
+      "category": "文章快訊",
+      "title": "Extend Copilot with the expertise and systems your business already runs on",
+      "highlights": [
+        "At Microsoft Ignite last month, we shared how Copilot is expanding with Home, Cowork, Code, Autopilot, and new plugins for functional teams. The most valuable AI at work is grounded in the context of your work, and as organizations become Frontier Firms, where people and AI agents work side by side, connecting Copilot to the knowledge, processes, and…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
+      "fetched_at": "2026-12-23",
+      "id": "3eedffe83ab8",
+      "zh_title": "擴展 Microsoft Copilot 功能，連結企業現有專業知識與系統",
+      "zh_highlights": [
+        "介紹 Copilot 的 Home、Cowork、Code、Autopilot 以及功能團隊新外掛程式的擴展應用。",
+        "讓員工與 AI 代理協同作業，將 Copilot 與企業內部知識和流程緊密結合。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-09",
+      "category": "文章快訊",
+      "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates",
+      "highlights": [
+        "Every conversation about AI adoption eventually becomes a conversation about trust. Leaders already know Copilot is useful. They want to know whether they can turn it on broadly without losing control of their data. Microsoft Copilot is built on trust, through our commitments and protections and the tools and controls you configure."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
+      "fetched_at": "2026-12-23",
+      "id": "f3d40d5761f6",
+      "zh_title": "確保 Microsoft Copilot 與 Cowork 的安全性與治理：Ignite 2026 更新",
+      "zh_highlights": [
+        "企業領導者關心如何在不失去資料控制權的情況下廣泛啟用 Copilot。",
+        "微軟 Copilot 建立在信任之上，透過承諾、保護機制以及管理員可配置的工具與控制項來實現。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -615,7 +2424,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
       "fetched_at": "2026-12-22",
-      "id": "1b9d677d664b"
+      "id": "1b9d677d664b",
+      "zh_title": "Claude 推出自定義工具權限、IP 白名單管理與非同步工具等 API 更新",
+      "zh_highlights": [
+        "為 Claude Managed Agents 的自定義工具新增 auto 與 always_ask 權限策略。",
+        "開放透過 Admin API 讀取與替換 IP allowlist，目前處於 beta 階段。",
+        "Messages API 推出非同步工具功能，允許應用程式先以 running 狀態回應緩慢的工具呼叫。",
+        "Claude Enterprise 組織的 Security center 現已正式結束 beta 階段。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -635,7 +2457,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
       "fetched_at": "2026-12-22",
-      "id": "a931ed44b548"
+      "id": "a931ed44b548",
+      "zh_title": "Google AI Studio 推出 Managed Agents 儀表板",
+      "zh_highlights": [
+        "推出 Managed Agents 儀表板（Observe > Agents），可觀察、設定、觸發與除錯 Gemini Managed Agents。",
+        "支援檢查多輪互動紀錄、內聯編輯設定、管理排程與 Webhook 觸發器。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -653,7 +2486,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
       "fetched_at": "2026-12-22",
-      "id": "d0b76e7dd1e2"
+      "id": "d0b76e7dd1e2",
+      "zh_title": "Claude 集中化管理功能結束 Beta、推出工作負載授權與合規 API 更新",
+      "zh_highlights": [
+        "Centralized Management 現已結束 beta，可在 admin.claude.com 建立跨組織的 Admin API keys。",
+        "推出 Claude Managed Agents 的 workload authorization grants（beta 階段），讓代理程式能以自身身份呼叫 OAuth 保護的 MCP 伺服器。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -672,7 +2516,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
       "fetched_at": "2026-12-22",
-      "id": "57d5aa2dd90d"
+      "id": "57d5aa2dd90d",
+      "zh_title": "Gemini 4 模型推出 SSD 耐久隱式快取功能",
+      "zh_highlights": [
+        "Gemini 4 模型可將驅逐的隱式快取前綴儲存在加密的 SSD 耐久儲存中長達 12 小時，無額外儲存費用。",
+        "具備零資料保留（ZDR）例外核准的專案將維持使用記憶體快取。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -685,7 +2540,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-4-2026",
       "fetched_at": "2026-12-22",
-      "id": "669d92b8e43d"
+      "id": "669d92b8e43d",
+      "zh_title": "Claude Enterprise 推出推論掛鉤檔案檢查功能",
+      "zh_highlights": [
+        "Claude Enterprise 組織推出 Inference hooks 的檔案檢查（beta 階段）。",
+        "AI 安全伺服器可在 claude.ai 上傳檔案儲存前，允許或拒絕特定成員上傳的檔案。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -705,7 +2571,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
       "fetched_at": "2026-12-22",
-      "id": "45b82103f8df"
+      "id": "45b82103f8df",
+      "zh_title": "Gemini API 支援對話中系統指令與工具更新",
+      "zh_highlights": [
+        "Interactions API (v1beta) 現已推出對話中系統指令的 Public Preview 功能。",
+        "可在不使 prompt cache 失效的情況下，於對話中發送新的系統指令或更新 function tools。",
+        "此功能適用於 Gemini 4 系列模型 (gemini-4-carbon、gemini-4-neon 與 gemini-4-hydrogen)。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -722,7 +2600,42 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
       "fetched_at": "2026-12-22",
-      "id": "61d322b6e2df"
+      "id": "61d322b6e2df",
+      "zh_title": "Claude 企業版 API、合規查詢與 Terraform 資源管理更新",
+      "zh_highlights": [
+        "Claude Tag API 進入 beta 階段，支援讀取與替換 Access bundle 中的 GitHub 儲存庫與外掛程式。",
+        "Compliance API 支援透過時間參數篩選並回傳特定時間後有活動的遠端工作階段。",
+        "推出 Terraform provider (beta)，可用於以程式碼管理 Claude 平台資源與 Claude Managed Agents 資源。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-02",
+      "category": "文章快訊",
+      "title": "Expanding the availability of Copilot",
+      "highlights": [
+        "We've seen the transformative power Microsoft Copilot can have when it's embedded in an organization. More than 90% of the Fortune 500 companies use Copilot, and we want every employee to achieve more with Copilot, regardless of how or where they work. That's why today we're expanding the ways customers can purchase Copilot."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
+      "fetched_at": "2026-12-23",
+      "id": "a36bb47c96a9",
+      "zh_title": "擴大 Microsoft Copilot 的可用性與購買管道",
+      "zh_highlights": [
+        "超過 90% 的 Fortune 500 公司正在使用 Microsoft Copilot。",
+        "為了讓每位員工都能透過 Copilot 實現更多成就，微軟正擴大客戶購買 Copilot 的多種方式。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -742,7 +2655,42 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
       "fetched_at": "2026-12-22",
-      "id": "c530a6f6f3d8"
+      "id": "c530a6f6f3d8",
+      "zh_title": "Gemini 4 Live 語音 API 發布與效能升級",
+      "zh_highlights": [
+        "推出 gemini-4-live 模型，將快速預設對話與背景深度推理整合至單一端點。",
+        "相較於 Gemini 3.8 Live，省略 thinkinglevel 或設為 MINIMAL 可達到超過 3 倍快的 Time to First Audio。",
+        "支援透過 LOW、MEDIUM 或 HIGH 的 thinkinglevel 進行多步驟推理與非同步工具使用，並提供超過 2,000 種預設聲音的擴充語音庫。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-01",
+      "category": "文章快訊",
+      "title": "What’s New in Microsoft Copilot | November 2026",
+      "highlights": [
+        "Welcome to the November 2026 edition of What's New in Microsoft Copilot! Every month, we highlight new features and enhancements to keep Microsoft 365 customers up to date with Copilot features that help your users be more productive and efficient in the apps they use every day. It’s been an exciting month with a wave of announcements at Microsoft Ignite."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395",
+      "fetched_at": "2026-12-23",
+      "id": "51529a66b4d7",
+      "zh_title": "Microsoft Copilot 11月最新功能與增強項目總覽",
+      "zh_highlights": [
+        "每月發布 Microsoft Copilot 的最新功能與改進，協助使用者在日常應用程式中提高生產力與效率。",
+        "本月結合了 Microsoft Ignite 大會所發布的一系列精彩新公告。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -823,7 +2771,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
       "fetched_at": "2026-12-22",
-      "id": "d09fe649833b"
+      "id": "d09fe649833b",
+      "zh_title": "Gemini 4 Argon 模型即將淘汰並自動轉導",
+      "zh_highlights": [
+        "gemini-4-argon 模型已宣布淘汰，並將於 2026 年 12 月 15 日正式停止在 Google AI Studio 中提供選擇。",
+        "所有針對 gemini-4-argon 的 API 請求將自動導向 gemini-4-carbon，並按 gemini-4-carbon 的費率計費。",
+        "兩者共用相同的 API schema 與速率限制，現有的整合將可繼續運作。"
+      ],
+      "tags": [
+        "注意/停用",
+        "模型發布"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -836,7 +2796,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
       "fetched_at": "2026-12-22",
-      "id": "75b7ac869236"
+      "id": "75b7ac869236",
+      "zh_title": "Claude Managed Agents 於 Amazon Bedrock 推出 Beta 版",
+      "zh_highlights": [
+        "Claude Managed Agents 現已於 Amazon Bedrock 以 beta 版推出。",
+        "此服務由 AWS 營運並向您的用量計費，存取權限則由 AWS IAM 進行控制。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -888,7 +2859,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
       "fetched_at": "2026-12-22",
-      "id": "5820e5412027"
+      "id": "5820e5412027",
+      "zh_title": "Claude API 更新：企業分析 API 擴充、Sonnet 4.5 退休與 Opus 4.8 fast mode 移除",
+      "zh_highlights": [
+        "Claude Enterprise Analytics API 新增專案體驗的每日使用量回報。",
+        "Claude Sonnet 4.5 模型已自 Claude API 正式退休，建議升級至 Claude Sonnet 5.5。",
+        "Claude Opus 4.8 的 fast mode 已被移除，相關請求會返回錯誤。"
+      ],
+      "tags": [
+        "開發者/API",
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -902,7 +2885,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-24-2026",
       "fetched_at": "2026-12-22",
-      "id": "535ed923b7b0"
+      "id": "535ed923b7b0",
+      "zh_title": "新增資料控制 API（Beta）以設定 Google Cloud 代理平台儲存與金鑰",
+      "zh_highlights": [
+        "新增資料控制 API（Beta 版本），用於設定 Google Cloud Agent Platform 上專案所需的 Cloud Storage 儲存桶與 Cloud KMS 金鑰。",
+        "設定金鑰或儲存桶需經過 Anthropic 審核批准。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -922,7 +2916,42 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026",
       "fetched_at": "2026-12-22",
-      "id": "92686726d3d8"
+      "id": "92686726d3d8",
+      "zh_title": "Claude 企業分析 API 資料修正與 Claude Opus 4.5 預告退休",
+      "zh_highlights": [
+        "修復 Claude Enterprise Analytics API 中網頁搜尋與連線器使用數據計數不足的問題。",
+        "預告 Claude Opus 4.5 模型的退休時程，建議遷移至 Claude Opus 5.5。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-11-21",
+      "category": "文章快訊",
+      "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+      "highlights": [
+        "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra are now joining the frontier models available in Microsoft Copilot, giving customers more choice as they delegate more complex tasks to AI. With both models in Copilot, you can match the model to the work in front of you, from a draft in Word to a multi-step task you hand off in Copilot Cowork, and spend your time…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-2-sol-and-gpt-6-2-astra-in/ba-p/4574229",
+      "fetched_at": "2026-12-23",
+      "id": "d2fcc0c58b35",
+      "zh_title": "Microsoft Copilot 新增 OpenAI GPT-6.2 Sol 與 GPT-6.2 Astra 模型",
+      "zh_highlights": [
+        "OpenAI 的 GPT-6.2 Sol 與 GPT-6.2 Astra 現已加入 Microsoft Copilot 的前沿模型陣容。",
+        "使用者可依工作需求搭配適合的模型，從 Word 文件草稿到在 Copilot Cowork 委派多步驟任務皆可適用。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -942,7 +2971,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-20-2026",
       "fetched_at": "2026-12-22",
-      "id": "26231f7f81c3"
+      "id": "26231f7f81c3",
+      "zh_title": "Claude 企業分析 API 更新 Chat 與 Cowork 統一工作階段計算規則",
+      "zh_highlights": [
+        "更新 Chat 與 Cowork 統一對話中工作階段（session）的計算規則，以 UTC 天內成功執行指令或檔案操作為準。",
+        "分析 API 中的部分使用量統計與自訂技能名稱回報會隨規則調整而有所變動。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -962,7 +3002,42 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-19-2026",
       "fetched_at": "2026-12-22",
-      "id": "d6f07a10ed34"
+      "id": "d6f07a10ed34",
+      "zh_title": "Genie 4 (genie-4) 正式推出與 Interactions API 即時世界生成",
+      "zh_highlights": [
+        "Genie 4 (genie-4) 模型現已正式推出（GA）。",
+        "推出用於即時互動世界生成的 Interactions API (v1beta)，支援 WebRTC 與 WebSockets 串流。",
+        "付費方案定價為每 1M 輸入代幣 $1.50 USD。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-11-18",
+      "category": "官方公告",
+      "title": "Anthropic prices initial public offering",
+      "highlights": [
+        "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
+      ],
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "fetched_at": "2026-12-23",
+      "id": "e5a4f6560009",
+      "zh_title": "Anthropic 宣布 A 類普通股首次公開發行（IPO）價格",
+      "zh_highlights": [
+        "Anthropic, PBC 今日宣佈其 A 類普通股首次公開發行（IPO）的定價。"
+      ],
+      "tags": [
+        "價格變動",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -982,7 +3057,88 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-18-2026",
       "fetched_at": "2026-12-22",
-      "id": "0826703fb6a5"
+      "id": "0826703fb6a5",
+      "zh_title": "Gemini Neon 正式推出並提供付費層存取",
+      "zh_highlights": [
+        "gemini-4-neon 已正式推出（GA），具備前沿級智慧與快速端到端任務完成能力。",
+        "付費層定價為每 100 萬個輸入 token $3.00 USD、每 100 萬個輸出 token $15.00 USD。",
+        "支援四種思考層級、統一的 1M-token 內容視窗。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "運用 Gemini 任務省時又省錢，現已開放免付費使用",
+      "title": "",
+      "highlights": [
+        "更新內容： 即日起，Gemini 任務於美國、印度、加拿大、澳洲、日本和韓國陸續推出，數億名使用者可免付費使用。這項功能採用全新的 Hydrogen 4 模型，Gemini 任務會在背景代你處理多步驟專案和週期性例行公事，省時省力。無論是整合電子郵件和日曆排定每日晨間簡報、規劃近期出遊行程，或是自動執行重複性的研究，都能從頭到尾一手包辦，並在結果出爐時第一時間通知你。",
+        "設計目的： 我們希望 Gemini 成為所有人最實用的 AI 助理。免付費推出 Gemini 任務後，Gemini 從單純回答問題的助理，進一步成為能主動採取行動的得力幫手，助你專注在真正重要的工作。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "8b205e31318e"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "在 Gemini 任務使用 Google Pay 結帳",
+      "title": "",
+      "highlights": [
+        "設計目的： Gemini 任務現支援 Google Pay 單次虛擬卡結帳，不只幫你「找到」商品，還能「完成結帳」，省時又省錢。此外，進行任何資金交易前，都會先徵求明確同意。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "dbdfd4a82636"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "傳訊給 Gemini，隨時隨地交辦工作並掌控進度",
+      "title": "",
+      "highlights": [
+        "What: You can now text Gemini and manage Tasks in Gemini right from Google Messages or iMessage. After a one-time phone verification at gemini.google.com/channels, you can text a request, snap a photo of a school flyer to add dates to your Google Calendar, or get scheduled check-ins in a private 1:1 thread.",
+        "設計目的： 出門在外，常會湧進日常待辦事項，這時候還要切換應用程式，效率大降低。現在直接傳訊息給 Gemini，幾秒內就能交辦工作，透過回覆訊息引導多步驟作業，還能取得即時更新，不必另外開啟應用程式。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "94cfc8ae838a"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "轉寄電子郵件，輕鬆完成工作",
+      "title": "",
+      "highlights": [
+        "更新內容： 傳送電子郵件給 gemini@google.com，就能直接在收件匣啟動 Gemini 任務。你可以批次轉寄學校的電子郵件，以便新增重要日期至 Google 日曆、找出時間相衝的行程，或是傳送對話串和 PDF 檔來整理醫療費收據、追蹤保險續約。這項功能適用 Gmail、Apple 郵件或 Outlook，而且都會一對一私下回覆你 (絕不會「全部回覆」)，也會提供連結讓你查看及確認結果。 這項功能目前僅在美國推出，且只有英文版，使用者須年滿 18 歲、有個人 Google 帳戶。",
+        "設計目的： 每週有許多重要工作，都藏在電子郵件討論串或 PDF 附件裡。現在從常用的電子郵件應用程式轉寄郵件，就能將這些繁瑣工作交給 Gemini，不必再下載檔案、切換分頁，或手動將詳細資料複製到試算表和日曆。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "7aaf0eefebe8"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "在美國使用 Gemini 任務，和商家通話",
+      "title": "",
+      "highlights": [
+        "更新內容： 有時候你急著想知道輪胎的庫存，或是維修站有沒有空位，卻沒時間打電話過去問或等人來接聽，現在可以叫 Gemini 幫忙打電話，甚至能同時打給多間商店、在營業時間安排通話，或定期撥打電話，幫你比較報價、確認庫存或議價。Gemini 打電話前，你可以先查看並核准，並直接在對話中取得簡潔的摘要及完整轉錄稿。Gemini 會說明自己是 AI 助理，不會在通話時給出付款或私密的帳戶資訊，商家也可隨時選擇拒接這類來電。",
+        "設計目的： 你不過是想得到簡單明確的答案，卻常常被迫打好幾通電話、上班時間講電話，或要在線上慢慢等。這種麻煩事就交給 Gemini 吧！你能輕鬆獲得資訊、確認事項，日常步調不被打亂。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "10af728431ef"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1091,7 +3247,17 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-17-2026",
       "fetched_at": "2026-12-22",
-      "id": "b63874e910fb"
+      "id": "b63874e910fb",
+      "zh_title": "Gemini 3.5 Transcribe 推出語音編輯功能",
+      "zh_highlights": [
+        "gemini-3.5-transcribe 與 gemini-3.5-transcribe-live 現已支援語音驅動的編輯、改寫與格式化功能。",
+        "適用於口述語音或既有文字。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1105,7 +3271,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-17-2026",
       "fetched_at": "2026-12-22",
-      "id": "c94091183b02"
+      "id": "c94091183b02",
+      "zh_title": "Anthropic 推出連結計費（Linked billing）Beta 版",
+      "zh_highlights": [
+        "透過 user-profiles-billing-2026-10-01 beta 標頭推出連結計費功能。",
+        "客戶現在透過其自身的 Claude 組織支付應用程式中的 Claude 使用費用。",
+        "可在每個 /v1/messages 或 /v1/chat/completions 請求上設定 billing_policy。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1120,7 +3298,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-16-2026",
       "fetched_at": "2026-12-22",
-      "id": "ed93dcebf0cb"
+      "id": "ed93dcebf0cb",
+      "zh_title": "Claude 模型文字浮水印與組織 Webhook 事件更新",
+      "zh_highlights": [
+        "Claude Opus 4.6、Claude Opus 4.5、Claude Sonnet 4.5 與 Claude Haiku 4.5 生成的文字在支援的平台上帶有 Anthropic 文字浮水印。",
+        "組織 Webhook 新增兩個 Beta 版事件類型：external_key.failed 與 external_key.recovered。",
+        "若請求將 temperature、top_p 或 top_k 設定為非預設值，文字可能不會帶有浮水印。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1134,7 +3324,17 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-13-2026",
       "fetched_at": "2026-12-22",
-      "id": "f1097e87a6dc"
+      "id": "f1097e87a6dc",
+      "zh_title": "合規 API 活動動態僅記錄已驗證網域成員的操作",
+      "zh_highlights": [
+        "合規 API 活動動態（Activity Feed）不再記錄所有成員的帳戶活動。",
+        "僅在成員的電子郵件地址屬於母組織已驗證的網域時才會記錄。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1154,7 +3354,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-12-2026",
       "fetched_at": "2026-12-22",
-      "id": "be5ddca66a4a"
+      "id": "be5ddca66a4a",
+      "zh_title": "Gemini Hydrogen 模型全面上市並支援全新 xhigh 思考層級",
+      "zh_highlights": [
+        "gemini-4-hydrogen 模型已正式全面上市（GA），適用於日常編碼與代理工作流程。",
+        "提供免費層級以及付費價格：輸入每 1M tokens $1.50 USD、輸出每 1M tokens $7.50 USD。",
+        "引入第四個 xhigh 思考層級，與原本的 low 等層級並存。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1168,7 +3380,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-12-2026",
       "fetched_at": "2026-12-22",
-      "id": "1695ffe0d6c6"
+      "id": "1695ffe0d6c6",
+      "zh_title": "推出自架版 Claude Managed Agents 服務以強化資料自主性",
+      "zh_highlights": [
+        "推出自架版 Claude Managed Agents，讓企業能在自己的基礎設施上執行整個 Managed Agents 服務。",
+        "可在自有環境中儲存代理、工作階段與工作階段歷史記錄。",
+        "伺服器會將模型請求發送至您選擇的提供者（預設為 Anthropic）。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1187,7 +3411,40 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-11-2026",
       "fetched_at": "2026-12-22",
-      "id": "941ad377640c"
+      "id": "941ad377640c",
+      "zh_title": "推出 Gemini Decision 1 與 Decisions API 以執行多模態決策",
+      "zh_highlights": [
+        "發布 gemini-decision-1 與 Decisions API，支援文字、圖片、音訊、影片與 PDF 的快速二元、分類與評分決策。",
+        "具備零輸出 tokens（zero output tokens）的特色。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-11-10",
+      "category": "官方公告",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "highlights": [
+        "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock."
+      ],
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "fetched_at": "2026-12-23",
+      "id": "4ea6b1d5ab64",
+      "zh_title": "Anthropic 啟動首次公開發行（IPO）相關路演活動",
+      "zh_highlights": [
+        "Anthropic, PBC 今日正式啟動其提案中 A 類普通股首次公開發行的路演活動。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1206,7 +3463,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-10-2026",
       "fetched_at": "2026-12-22",
-      "id": "04214172f718"
+      "id": "04214172f718",
+      "zh_title": "Gemini Carbon 推理模型全面上市並提供限時優惠價格",
+      "zh_highlights": [
+        "gemini-4-carbon 為專為持續性代理編碼、多模態知識工作、科學推理與網路安全防禦打造的最強推理模型。",
+        "在 2026 年 11 月 30 日前提供推廣定價：輸入每 1M tokens $2.00 USD、輸出每 1M tokens $10.00 USD。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1226,7 +3494,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-9-2026",
       "fetched_at": "2026-12-22",
-      "id": "c656db7d69a9"
+      "id": "c656db7d69a9",
+      "zh_title": "推出 Claude Fable 5.2 與 Claude Mythos 5.2 模型及相關 API 變更",
+      "zh_highlights": [
+        "推出 claude-fable-5-2 與 claude-mythos-5-2，專為高要求的推理與長期代理工作設計，其中 Mythos 需經 Anthropic 驗證組織才能使用。",
+        "claude-fable-5-2 推出 fast mode，透過設定 speed: \"fast\" 可提供高達 2.5 倍的每秒輸出 tokens，價格為輸入每 MTok $16 USD、輸出每 MTok $80 USD。",
+        "部分來自 claude-fable-5-1 的變更可能會破壞程式碼，且兩款模型皆要求 30 天資料保留政策。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1246,7 +3527,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-06-2026",
       "fetched_at": "2026-12-22",
-      "id": "da60cad9e7ed"
+      "id": "da60cad9e7ed",
+      "zh_title": "Gemini Embedding 2 Preview 預覽版即將停用並自動路由",
+      "zh_highlights": [
+        "gemini-embedding-2-preview 預覽版將於 2026 年 11 月 6 日正式停用。",
+        "屆時 API 請求將自動導向 gemini-embedding-2 並採用其費率。",
+        "兩者使用相同的 API 結構、定價與嵌入空間，不需額外修改程式碼。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1266,7 +3558,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-05-2026",
       "fetched_at": "2026-12-22",
-      "id": "b206a46d3376"
+      "id": "b206a46d3376",
+      "zh_title": "Gemini Omni 1.2 Flash 正式全面推出",
+      "zh_highlights": [
+        "正式推出 gemini-omni-1.2-flash，支援最高 15 秒影片生成與對話式編輯。",
+        "提供更佳的角色與主體一致性，最多可支援 6 張參考圖片。",
+        "影片輸出定價降低 30% 至每 1M tokens $12.00 USD。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1284,7 +3588,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-5-2026",
       "fetched_at": "2026-12-22",
-      "id": "8c315f05bb80"
+      "id": "8c315f05bb80",
+      "zh_title": "Claude 企業版新增合規 API、IP 白名單與遠端登出管理功能",
+      "zh_highlights": [
+        "合規 API 現已包含 Security posture 資料，並於 Claude Enterprise 組織中提供 Beta 測試。",
+        "可在 Claude Console 中設定組織的 IP 白名單以限制 API 金鑰使用範圍（Beta）。",
+        "透過 Admin API 可將 Claude Enterprise 組織成員從所有裝置登出（Beta）。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1377,7 +3693,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-04-2026",
       "fetched_at": "2026-12-22",
-      "id": "11c503599f4c"
+      "id": "11c503599f4c",
+      "zh_title": "Gemini 3.8 TTS 推出語音混音功能",
+      "zh_highlights": [
+        "推出 Voice remixing 語音混音功能，可透過自然語言指令修改現有語音。",
+        "使用 POST /v1beta/voices 與 gemini-3.8-flash-tts 即可建立並儲存全新獨立語音。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1391,7 +3718,17 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-4-2026",
       "fetched_at": "2026-12-22",
-      "id": "cb96753d3cb2"
+      "id": "cb96753d3cb2",
+      "zh_title": "SDK 新增錯誤代碼支援以簡化例外處理",
+      "zh_highlights": [
+        "SDK 現已加入錯誤代碼，讓開發者無需解析回應本文即可處理錯誤。",
+        "每個 API 錯誤皆包含錯誤代碼、訊息與詳細資料，並對應獨立的例外類別。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -1405,7 +3742,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#november-3-2026",
       "fetched_at": "2026-12-22",
-      "id": "2c55884a247c"
+      "id": "2c55884a247c",
+      "zh_title": "Anthropic 針對特定模型與條件導入文字浮水印機制",
+      "zh_highlights": [
+        "Claude Mythos 5、Claude Opus 4.7 與 Claude Sonnet 4.6 生成的文字將帶有 Anthropic 的文字浮水印。",
+        "若在 Claude Sonnet 4.6 請求中將 temperature、top_p 或 top_k 設為非預設值，可能不會帶有浮水印。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1425,7 +3773,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#11-02-2026",
       "fetched_at": "2026-12-22",
-      "id": "49dfda976864"
+      "id": "49dfda976864",
+      "zh_title": "Gemini 2.5 Pro 正式停用並將自動導向至新模型",
+      "zh_highlights": [
+        "gemini-2.5-pro 已遭停用且無法在 Google AI Studio 中選取。",
+        "2026 年 12 月 1 日起，所有對 gemini-2.5-pro 的 API 請求將自動導向至 gemini-3.8-flash 並以其費率計費。",
+        "建議開發者在此期限前將模型字串手動更新為 gemini-3.8-flash。"
+      ],
+      "tags": [
+        "注意/停用",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1475,7 +3835,17 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-30-2026",
       "fetched_at": "2026-12-22",
-      "id": "d4eb4e01d59a"
+      "id": "d4eb4e01d59a",
+      "zh_title": "Computer Use 工具於 API 介面正式全面上市 (GA)",
+      "zh_highlights": [
+        "Computer Use 工具已在 Interactions 與 GenerateContent API 中全面上市 (GA)。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1489,11 +3859,24 @@
         "client for AI coding agents, scripts, and CI pipelines. Use gemini-api on",
         "the Interactions API to generate text and",
         "media, analyze files, and run Gemini managed agents. See the",
-        "Gemini API CLI guide to get started."
+        "Gemini API CLI guide to get started.",
+        "Gemini API CLI guide to get started, and [GitHub",
+        "Releases](https://github.com/google-gemini/gemini-api-cli/releases) for"
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-27-2026",
-      "fetched_at": "2026-12-22",
-      "id": "225344ba527a"
+      "fetched_at": "2026-12-23",
+      "id": "225344ba527a",
+      "zh_title": "Gemini API CLI 工具進入公開測試階段",
+      "zh_highlights": [
+        "推出無狀態且零相依性的命令列客戶端 gemini-api (beta)，適用於 AI 程式碼代理、腳本與 CI 管線。",
+        "可透過 Interactions API 執行文字與媒體生成、檔案分析及運行 Gemini 受管代理程式。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1513,7 +3896,127 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-26-2026",
       "fetched_at": "2026-12-22",
-      "id": "47dbac965626"
+      "id": "47dbac965626",
+      "zh_title": "付費層 Generate Content API 預設啟用資料儲存功能",
+      "zh_highlights": [
+        "使用付費層 Generate Content API 的新專案預設會儲存請求 (store=true)。",
+        "現有專案將維持原有設定，使用者可透過個別請求或設定面板選擇關閉此功能。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-10-22",
+      "category": "官方公告",
+      "title": "Open call for guest investigators in the life sciences",
+      "highlights": [
+        "Today, we’re inviting members of the life sciences community to apply to work with us on special projects."
+      ],
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "fetched_at": "2026-12-23",
+      "id": "fc4f632034d4",
+      "zh_title": "生命科學領域客座研究員公開招募計畫",
+      "zh_highlights": [
+        "Anthropic 現正邀請生命科學社群成員申請合作，參與特別專案計畫。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-10-18",
+      "category": "官方公告",
+      "title": "Investing in the public benefit",
+      "highlights": [
+        "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows."
+      ],
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "fetched_at": "2026-12-23",
+      "id": "b016c3d4b0db",
+      "zh_title": "成立 Anthropic 公益基金會並投入股份投資公眾利益",
+      "zh_highlights": [
+        "Anthropic 承諾將一部分股份投入新成立的 Anthropic Public Benefit Fund 公益基金會。",
+        "此基金會採用隨著公司成長而增加持股比例的架構來回饋公眾利益。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-10-14",
+      "category": "官方公告",
+      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+      "highlights": [
+        "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption."
+      ],
+      "url": "https://www.anthropic.com/news/singapore-office-opening",
+      "fetched_at": "2026-12-23",
+      "id": "50dae192ca1e",
+      "zh_title": "Anthropic 於新加坡設立辦公室並與新加坡政府簽署 MOU",
+      "zh_highlights": [
+        "Anthropic 已在新加坡開設辦公室，並與新加坡政府簽署備忘錄以推動安全且負責任的 AI 應用。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
+      "category": "隆重推出 Gemini 4 Argon：專門處理複雜任務的前沿模型",
+      "title": "",
+      "highlights": [
+        "內容： 即日起，Gemini 4 Argon 將在全球推出，Google AI Pro 和 Ultra 訂閱者可在 Gemini 應用程式中使用。我們最新的前沿模型 Argon，準備全程幫你處理複雜工作。無論是分析複雜的財務報表、從分散的來源建立簡報，還是建構互動式 3D 模型，Argon 都能將先進的智慧功能融入日常工作流程，將構想化為可用的結果。",
+        "目的： 我們希望 Gemini 成為所有人最實用的 AI 助理。Gemini 4 Argon 具備頂尖效能，再宏大的構想也能化為實際專案。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "6600c657deec"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
+      "category": "在 Gemini macOS 應用程式，使用 Google Antigravity 寫程式、設計原型及建構內容",
+      "title": "",
+      "highlights": [
+        "內容： Google Antigravity 現已內建於 Gemini macOS 應用程式，你可以直接在對話中激盪靈感、編寫應用程式程式碼、建構網頁體驗，以及製作原型。在 Antigravity 啟動程式設計代理、核准內容，然後直接返回 Gemini 對話。代理會在背景建構及測試程式碼，準備好後會立即通知你確認。 如要開始使用，請在 Mac 上點選 Gemini 應用程式頂端的「Antigravity」。這項功能支援英文，並在所有支援 Antigravity 的地區推出，適用於個人 Google 帳戶和符合資格的公司帳戶，使用者須年滿 18 歲。 前往 gemini.google/desktop 下載 Gemini macOS 應用程式。",
+        "目的： 讓你直接在 Mac 上更快將遠大的構想化為可執行的程式碼和原型。Gemini 應用程式內建 Antigravity，是你的程式設計好夥伴，幫助規劃、建構及驗證複雜程式碼，更輕鬆完成專案。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "c9b1f073fcb4"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
+      "category": "輕鬆自訂 Gemini，連結更多應用程式",
+      "title": "",
+      "highlights": [
+        "功能： 開啟左選單並點按「自訂」，即可在同一個頁面調整 Gemini 的回覆方式，並連結日常工具。你可以探索應用程式並新增技能，讓 Gemini 處理重複性高的工作，例如用你的風格撰寫內容，或遵循你的格式規則。 你可以連結超過 40 個應用程式或服務，在同一段對話中完成各種工作，像是透過 Instacart 買日用品、在 OpenTable 訂位，或用 Adobe 編輯相片，而且隨時都可更新設定。",
+        "原因： 我們希望 Gemini 能配合你的日常生活。只要在單一對話中整合常用應用程式和自訂技能，Gemini 就能省去你切換的麻煩，更快、更輕鬆地完成更多事物。 自訂功能在全球推出，包含網頁版、行動版，以及 Windows 和 macOS 上的 Gemini 電腦版應用程式，適用所有方案。大多數連結的應用程式在美國皆提供英文版，部分應用程式支援其他英語系地區、巴西及印度。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "2fbee6870067"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1530,7 +4033,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-13-2026",
       "fetched_at": "2026-12-22",
-      "id": "e1eec597976c"
+      "id": "e1eec597976c",
+      "zh_title": "Gemini 4 Argon 模型正式推出，支援複雜編程與代理任務",
+      "zh_highlights": [
+        "Gemini 4 Argon (gemini-4-argon) 現已全面上市（GA）。",
+        "此模型專為處理複雜的程式碼編寫、代理（agentic）、數學與科學任務而打造。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -1550,7 +4064,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-08-2026",
       "fetched_at": "2026-12-22",
-      "id": "d91651ac0be1"
+      "id": "d91651ac0be1",
+      "zh_title": "Gemini 3.7 Flash 模型正式停用並由新版本取代",
+      "zh_highlights": [
+        "gemini-3.7-flash 已遭淘汰並由 gemini-3.8-flash 取代。",
+        "目前已無法在 Google AI Studio 中選取，相關 API 請求將自動導向 gemini-3.8-flash。"
+      ],
+      "tags": [
+        "注意/停用",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1586,6 +4111,35 @@
       "id": "4985ebf6bd8a"
     },
     {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-09-30",
+      "category": "Let skills in Gemini tackle your most repetitive tasks",
+      "title": "",
+      "highlights": [
+        "What: Today we’re rolling out skills directly into the Gemini chat globally 1. Skills are a reusable set of instructions that tell Gemini how to handle specific tasks. Think of them as saved shortcuts to faster prompting. Gemini can now help you build custom skills from your chats and automatically run them whenever you enter a matching prompt.",
+        "Why: We want to help you spend less time prompting and more time doing. With skills, you can save your most-used instructions once and run them endlessly – so you can skip the repetitive prompting and jump straight to the results.",
+        "1 currently available to 18+ and coming to more users soon."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "9cde0f0d13b3"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-09-10",
+      "category": "全新 Windows 應用程式登場，體驗電腦版 Google Gemini",
+      "title": "",
+      "highlights": [
+        "內容： Gemini 應用程式現已推出 Windows 版。按下 Alt + 空格鍵，就能從電腦的任何畫面立即叫出 Gemini。無論是快速取得解答、撰寫訊息或激發靈感，都不必切換應用程式。所有喜愛的 Gemini 功能，全在專屬的電腦版工作區。你也可以連結 Gmail 和雲端硬碟等 Google 應用程式，快速摘要文件內容及尋找資訊、使用 Nano Banana 生成自訂圖片，以及深入研究任何主題。 這款應用程式適用於 Windows 10 以上版本。立即前往 gemini.google/desktop 下載。",
+        "優點： 用電腦完成大小事時，可以直接按下快速鍵開啟 Gemini，輕鬆取得解答和製作圖片，不必切換工具，日常工作更順暢。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "bfb89bb72559"
+    },
+    {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
       "release_date": "2026-09",
@@ -1615,6 +4169,43 @@
       "id": "60ddbb40b2fb"
     },
     {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-08-19",
+      "category": "A new dedicated student hub, study notebooks on mobile, one year of Google AI Pro in the US, or Google AI Plus in 140+ countries at no cost.",
+      "title": "",
+      "highlights": [
+        "What: We’re introducing a dedicated student hub in the Gemini app to help students easily manage classes and create personalized study notebooks from their own course materials like syllabi. Study notebooks—first launched on desktop in June—are now available on mobile to help students get organized, prepare for class and stay on top of their material.",
+        "Why: By bringing study notebooks to mobile, creating a centralized student hub, and providing a student plan, we are helping students learn with a personalized study partner.",
+        "Eligible students only. Offer Terms apply. Redeem until December 31, 2026. Automatically renews at the standard monthly price for the applicable Google AI Plan included in your Offer. Cancel anytime."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "2d98457535ef"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "2026-08",
+      "category": "官方公告",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "highlights": [
+        "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+      ],
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "fetched_at": "2026-12-23",
+      "id": "26901409bd70",
+      "zh_title": "更新八月風險報告中的對齊與 AI 研發風險評估內容",
+      "zh_highlights": [
+        "針對 2026 年 8 月的風險報告發布兩項更新，內容涵蓋模型未對齊以及自動化 AI 研發所帶來的災難性風險。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
       "vendor": "Microsoft 365 Copilot",
       "source": "Cowork What's New (zh-TW)",
       "release_date": "2026-08",
@@ -1640,6 +4231,48 @@
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features-4",
       "fetched_at": "2026-12-22",
       "id": "eecc3d6b6f39"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-07-29",
+      "category": "使用 macOS 版 Gemini，隨時隨地透過語音創作和編輯",
+      "title": "",
+      "highlights": [
+        "內容： 我們推出一種全新工作方式，不用離開當前畫面，就可以用語音直接與 Gemini 對話。按住 Fn 鍵，即可在目前視窗聽寫文字，Gemini 會將你的話轉錄成簡潔通順的內容，直接顯示在游標位置。你也可以在應用程式設定啟用 Gemini 推論功能，根據螢幕內容執行更多操作，例如將醒目顯示的文字改寫或改變格式、選取本機檔案來擷取資訊，或在任何地方生成圖像。 今日起，Gemini macOS 應用程式將推出這項新功能的英文版，並開放給所有使用者。歡迎前往 gemini.google/desktop 下載應用程式。",
+        "優點： 即使只是隨意說出想法，甚至停頓或修正說詞，Gemini 也能輕鬆理解，緊跟你的思緒飛快完成工作。Gemini 會擷取螢幕內容，在任何應用程式直接於游標位置輸出結果，與你並肩工作，作業步調流暢不中斷。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "5a36640b949f"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-07-21",
+      "category": "3.6 Flash：升級版模型登場，生活大小事輕鬆搞定",
+      "title": "",
+      "highlights": [
+        "內容： 升級版 Gemini 3.6 Flash 模型正式推出，助你高效處理各種日常事務。從快速分析數份文件等簡單任務，到搭配 Canvas 工具建構可運作的原型等多步驟專案，都能交給這款新模型來處理。 很高興能將這款模型帶給全球所有 Gemini 應用程式使用者。只要從模型下拉式選單選取「3.6 Flash」，即可開始體驗。",
+        "目的： 我們希望 Gemini 成為所有人最實用的 AI 助理。有 Gemini 3.6 Flash 幫忙，處理日常工作更游刃有餘，速度和品質從此兼得。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "551f6f05c562"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-06-30",
+      "category": "macOS 應用程式現已支援 Gemini Spark，能幫你處理繁瑣工作",
+      "title": "",
+      "highlights": [
+        "內容： Gemini Spark 是你的個人 AI 代理，即將在 macOS 版 Gemini 應用程式中推出。Gemini Spark 能代你完成各項任務，協助打理數位生活中的大小事。Gemini 會自主運作並聽從你的指示，幫忙整理資料夾、用本機檔案建立文件，並處理 Google Workspace 中各種複雜的工作流程。 不久後，你就能直接透過網頁版或行動應用程式，指揮 Gemini Spark 執行任務或存取 Mac 上的本機檔案。無論你人在哪裡，都能隨時掌控電腦上的工作流程。 即日起， 支援國家/地區 年滿 18 歲的 Google AI Ultra 訂閱者，可在 Gemini macOS 應用程式中使用英文版 Gemini Spark。前往 gemini.google/desktop 下載應用程式。",
+        "原因： 我們開發這項功能，是希望幫你把繁瑣的日常工作自動化，從管理本機檔案到簡化繁複的專案，都能省下心力。有了 Gemini Spark，Gemini 不再只是回答問題的 AI 助理，而是能主動幫你分擔工作的 AI 代理。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "60381ab7ef6d"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1689,6 +4322,76 @@
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-5",
       "fetched_at": "2026-12-22",
       "id": "46d668bfe1a2"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Gemini Spark is your 24/7 personal AI agent.",
+      "title": "",
+      "highlights": [
+        "What: Gemini Spark introduces a whole new way to get things done. It helps you navigate your digital life by working on your tasks on your behalf. Gemini Spark is rolling out today to trusted testers and in Beta to Google AI Ultra subscribers aged 18 and over in the United States in the coming weeks.",
+        "Why: With Gemini Spark, we are transforming Gemini from an AI assistant that answers your questions into one that actually works proactively on your behalf."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "429da0fbb48d"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Gemini Omni 是創作影片的創作好幫手。",
+      "title": "",
+      "highlights": [
+        "功能： Gemini Omni 可協助你輕鬆製作及編輯影片，只要像跟人對話一樣說出指令即可，就像影片版的 Nano Banana。你可以結合文字、相片和影片，製作高品質影片。甚至可以建立外觀和聲音都與你相似的自訂 AI 虛擬化身，讓自己直接投身於影片場景之中。你可以從零開始製作，也可以用相機膠卷中的內容為基礎，或是使用預先製作的範本。只要與 Gemini 自然對話，就能新增細節、進行編輯，看著自己的想法化為現實。 Gemini Omni 將於今天在 Gemini 應用程式中推出，全球年滿 18 歲的 Google AI 訂閱者皆可使用。功能適用情形因地區而異。",
+        "原因： 我們希望所有使用者都能輕鬆創作，無論自身技術能力為何，或是否具有複雜的軟體。有了 Gemini Omni，只需要自然語言，就能指導、調整和製作出引人入勝的影片。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "a80afd635266"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Gemini 3.5 Flash 為日常生活帶來最先進的智慧。",
+      "title": "",
+      "highlights": [
+        "功能： Gemini 3.5 Flash 是我們目前最出色的模型，能快速有效率地處理艱鉅任務，提供兼具速度與先進智慧的體驗。無論是快速分析多份文件等日常工作，還是設計原型或直覺式程式開發等多步驟專案，3.5 Flash 都能協助你處理現實世界的複雜問題、採取行動。 即將推出給全球使用者。使用方式很簡單，請在模型下拉式選單中選取「3.5 Flash」。",
+        "目的： 我們希望 Gemini 成為所有人最實用的 AI 助理。Gemini 3.5 Flash 讓你處理日常工作更自信，不必在速度和品質之間取捨。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "3b575d88de5e"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Gemini Live 的新篇章。",
+      "title": "",
+      "highlights": [
+        "內容： Gemini Live 現已整合至對話功能，讓你輕鬆切換語音和文字輸入。Gemini 現可直接連結你喜愛的應用程式，幫你處理繁瑣事務，例如比較產品和查看電子郵件。對話期間，Gemini 甚至可以顯示即時地圖、天氣資訊卡等資訊。你也可以讓 Gemini 看看周遭環境，再用 Nano Banana 構思新圖片。只要說出想法，其他的就交給 Gemini。 這項功能即將在全球 Android 和 iOS 裝置上推出。",
+        "目的： 我們希望 Gemini 能成為更完善的聲控助理。透過直接與你常用的工具搭配使用，Gemini 就能用自然對話提供流暢的協助。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "3e4de22c84a0"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "全新 Google AI Ultra 方案，每月 $100 美元",
+      "title": "",
+      "highlights": [
+        "內容： Google AI Ultra 訂閱方案現已推出，每月 $100 美元起，就能盡享 Gemini 的頂尖功能。訂閱者享有更高等級的權限，使用我們最先進的 Gemini 系列模型，及 Gemini Omni 影片生成等強大功能。AI Ultra 方案每月 $100 美元，還享有 20 TB 雲端儲存空間和 YouTube Premium 等額外福利。 已於全球推出。",
+        "原因： 我們持續投注心力，希望更快向使用者提供 Google 最新的 AI 創新產品。Google AI Ultra 是為我們最熱衷的使用者設計的方案，讓你可以隨時隨地享受最出色的 Gemini 及 Google AI 功能。除此之外，Ultra 的訂閱用戶可搶先體驗我們最新的 AI 功能，幫助形塑 AI 的未來。 升級至 Google AI Ultra。"
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "0ee5961b315a"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1752,6 +4455,138 @@
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#related-information",
       "fetched_at": "2026-12-22",
       "id": "d2e7bf999ca8"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "highlights": [
+        "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+      ],
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "fetched_at": "2026-12-23",
+      "id": "2b8ecd68af23",
+      "zh_title": "Anthropic 與 OpenAI 針對密碼學最新進展發表聯合聲明",
+      "zh_highlights": [
+        "雙方共同發表密碼學最新進展的聯合聲明，包含研究人員在測試未發布模型時各自發現的弱點。",
+        "支持美國政府呼籲迅速過渡至後量子密碼標準的立場。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "AI for Science expands to foundations and research institutions",
+      "highlights": [
+        "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program."
+      ],
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "fetched_at": "2026-12-23",
+      "id": "ce68a39c8362",
+      "zh_title": "「科學用 AI」計畫擴大至全球各基金會與研究機構",
+      "zh_highlights": [
+        "Anthropic 宣佈擴大 AI for Science 計畫，與全球 20 個科學基金會、機構及研究團隊建立合作夥伴關係。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "highlights": [
+        "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock."
+      ],
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "fetched_at": "2026-12-23",
+      "id": "088c310d1649",
+      "zh_title": "Anthropic 向美國 SEC 提交首次公開募股 S-1 註冊聲明",
+      "zh_highlights": [
+        "Anthropic, PBC 已向美國證券交易委員會提交 A 類普通股首次公開募股的 Form S-1 註冊聲明。"
+      ],
+      "tags": [
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "highlights": [
+        "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement."
+      ],
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "fetched_at": "2026-12-23",
+      "id": "2c4de68436ef"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Expanding the Cyber Verification Program",
+      "highlights": [
+        "We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals."
+      ],
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "fetched_at": "2026-12-23",
+      "id": "bb76c24ed670"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+      "highlights": [
+        "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway."
+      ],
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "fetched_at": "2026-12-23",
+      "id": "6185d6d8e8cd"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Barclays scales Claude to upgrade operations and improve client experience",
+      "highlights": [
+        "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations."
+      ],
+      "url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "fetched_at": "2026-12-23",
+      "id": "e74f38bcc907"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
+      "title": "Introducing the Life Sciences Verification Program",
+      "highlights": [
+        "The Life Sciences Verification Program (LSVP) gives life science professionals access to Claude Mythos, Opus, and Sonnet models with a refined set of safeguards more permissive for biology-related work."
+      ],
+      "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+      "fetched_at": "2026-12-23",
+      "id": "744fc83bd38a"
     }
   ]
 }
