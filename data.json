@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-22 23:31",
-  "total_count": 107,
+  "updated_at": "2026-12-23 12:09",
+  "total_count": 109,
   "items": [
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "How we got Gemini back to the frontier",
+      "highlights": [
+        "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula."
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "fetched_at": "2026-12-23",
+      "id": "f1432aa12356",
+      "zh_title": "Gemini 重返前端技術解析與模型發展回顧",
+      "zh_highlights": [
+        "文章介紹團隊如何讓 Gemini 重新回到技術最前端。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "API Release Notes",
+      "release_date": "2026-12-22",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API. Update your integration to accept these values. See Working with the API.",
+        "These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.",
+        "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes.",
+        "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages."
+      ],
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
+      "fetched_at": "2026-12-23",
+      "id": "c57539db049a",
+      "zh_title": "Claude API 更新：使用量報告、Tag API 與 Resumable Messages",
+      "zh_highlights": [
+        "Usage and Cost Analytics API 與 Claude Enterprise Analytics API 的報告欄位現在可能包含 null 值。",
+        "Claude Tag API 新增支援管理服務憑證與網域黑白名單（Beta）。",
+        "推出 Resumable Messages 功能（Beta），支援透過 resumption token 讓 Claude 從中斷處繼續生成。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
     {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
@@ -149,7 +199,16 @@
       ],
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "fetched_at": "2026-12-22",
-      "id": "fdb818329143"
+      "id": "fdb818329143",
+      "zh_title": "推出全新基金以協助科學家驗證 AI 生成的點子",
+      "zh_highlights": [
+        "推出全新的資金計畫以協助科學家驗證 AI 生成的構想。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -162,7 +221,17 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-17-2026",
       "fetched_at": "2026-12-22",
-      "id": "efa7a72cf9e5"
+      "id": "efa7a72cf9e5",
+      "zh_title": "Anthropic 推出 Enterprise Frontier Safeguards (EFS) 合作夥伴計畫",
+      "zh_highlights": [
+        "獲核准的公司現在可以向符合資格的客戶提供 Enterprise Frontier safeguards (EFS)（Beta 階段）。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -175,7 +244,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "fetched_at": "2026-12-22",
-      "id": "c2aac552799c"
+      "id": "c2aac552799c",
+      "zh_title": "藝術家在 2026 年對 AI 創作工具帶來的啟發",
+      "zh_highlights": [
+        "探討藝術家在 2026 年對創意工具的使用回饋與教學啟發。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -188,7 +266,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "fetched_at": "2026-12-22",
-      "id": "1a90da67fa5a"
+      "id": "1a90da67fa5a",
+      "zh_title": "推動自然對話極限：推出 Gemini Live 1 與 Gemini Live Duplex 1",
+      "zh_highlights": [
+        "展示 Gemini Live 1 與 Gemini Live Duplex 1 的文字卡片內容。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -201,7 +288,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "fetched_at": "2026-12-22",
-      "id": "48467d02e375"
+      "id": "48467d02e375",
+      "zh_title": "透過 Gemini Titanium 推進前沿網路防禦能力",
+      "zh_highlights": [
+        "展示具備金屬藍色背景的 Gemini Titanium 標誌。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -645,7 +741,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
       "fetched_at": "2026-12-22",
-      "id": "a2abdc6bb9e1"
+      "id": "a2abdc6bb9e1",
+      "zh_title": "Anthropic API 更新：Plugins API 正式脫離測試階段",
+      "zh_highlights": [
+        "Plugins API 已結束 beta 階段，不再需要 ce-plugins-2026-09-01 beta 標頭。",
+        "未帶入該 beta 標頭的請求必須包含有效的 anthropic-version 標頭。",
+        "回應中的 content_scan.reason 數值已將連字號改為底線（例如將 credential-exposure 改為 credential_exposure）。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -658,7 +765,16 @@
       ],
       "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
       "fetched_at": "2026-12-22",
-      "id": "413884055ad6"
+      "id": "413884055ad6",
+      "zh_title": "探討 2026 年 Nano Banana 的 14 項頂尖趨勢",
+      "zh_highlights": [
+        "呈現包含彩繪玻璃、刺繡與巧克力等多元風格的一串三根香蕉圖像。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -677,7 +793,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
       "fetched_at": "2026-12-22",
-      "id": "c1abb8d22b92"
+      "id": "c1abb8d22b92",
+      "zh_title": "Gemini 4 提示快取更新與價格調整通知",
+      "zh_highlights": [
+        "自 2027 年 1 月 12 日起，所有 Gemini 4 模型的快取寫入費用調整為服務層級基礎輸入費用的 1.25 倍。",
+        "提示快取將提供預設最低 5 分鐘的 TTL，享有 95% 的讀取折扣（0.05 倍）。",
+        "使用者可查看相關說明文件了解詳情並提前選擇退出。"
+      ],
+      "tags": [
+        "價格變動",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -691,7 +819,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-11-2026",
       "fetched_at": "2026-12-22",
-      "id": "22e1ea39f5da"
+      "id": "22e1ea39f5da",
+      "zh_title": "Compliance API 支援刪除新專案體驗及其相關檔案與遠端工作階段",
+      "zh_highlights": [
+        "Compliance API 現在可以刪除新專案體驗中的專案及其檔案。",
+        "刪除專案也會一併刪除其遠端工作階段，可能影響持續進行中的對話。",
+        "官方建議在刪除前先匯出需要保留的資料。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -705,7 +845,17 @@
       ],
       "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "fetched_at": "2026-12-22",
-      "id": "fa67db5a093f"
+      "id": "fa67db5a093f",
+      "zh_title": "Chrome 中的 Gemini 推出 3 項技能更新以提升工作效率",
+      "zh_highlights": [
+        "使用者可以在 Chrome 中開啟團隊品牌指南，讓 Gemini 建立檢查草稿的技能。",
+        "在 Gmail 中檢視同事草稿時，可直接套用該技能並取得修正建議。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -718,7 +868,16 @@
       ],
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
       "fetched_at": "2026-12-22",
-      "id": "6b3220128a4e"
+      "id": "6b3220128a4e",
+      "zh_title": "Gemini 推出超過 70 款全新連線應用程式以簡化繁雜工作",
+      "zh_highlights": [
+        "Gemini 目前已推出超過 70 款連線應用程式，方便使用者處理瑣碎工作免去切換應用的麻煩。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -738,7 +897,20 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
       "fetched_at": "2026-12-22",
-      "id": "cb8ef03c51ce"
+      "id": "cb8ef03c51ce",
+      "zh_title": "Gemini Transcribe 1 模型正式發布並支援更長音訊與多種進階功能",
+      "zh_highlights": [
+        "Gemini Transcribe 1 (gemini-transcribe-1) 已正式發布，作為 gemini-3.5-transcribe 的升級版。",
+        "支援最長 8 小時音訊、單字級時間戳記、8 聲道對話識別及高達 93 種語言。",
+        "付費層級定價比以往降低 37%。"
+      ],
+      "tags": [
+        "模型發布",
+        "價格變動",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -756,7 +928,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-10-2026",
       "fetched_at": "2026-12-22",
-      "id": "e9ce83eac09f"
+      "id": "e9ce83eac09f",
+      "zh_title": "Admin API 與 Usage and Cost Analytics API 支援專案標籤管理與使用量分析",
+      "zh_highlights": [
+        "現在可以使用 Admin API 來管理分類 Claude Enterprise 組織使用量與成本的專案標籤。",
+        "Usage and Cost Analytics API 支援依 claude.ai 專案與專案標籤細分使用量與成本。",
+        "Message Batch 處理時會發出 anthropic.messages.create spans，可透過標頭關閉。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -776,7 +960,20 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
       "fetched_at": "2026-12-22",
-      "id": "1b9d677d664b"
+      "id": "1b9d677d664b",
+      "zh_title": "Claude 推出自訂工具權限政策、Admin API 支援 IP 白名單與安全性中心正式版",
+      "zh_highlights": [
+        "Claude Managed Agents 的自訂工具新增 auto 與 always_ask 權限政策。",
+        "開放透過 Admin API 管理組織的 IP allowlist，目前處於 beta 階段。",
+        "Messages API 推出非同步工具（async tools），支援以 running 狀態回報緩慢的工具呼叫。",
+        "Claude Enterprise 的 Security center 功能已正式脫離 beta 階段。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -796,7 +993,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
       "fetched_at": "2026-12-22",
-      "id": "a931ed44b548"
+      "id": "a931ed44b548",
+      "zh_title": "Google AI Studio 推出 Managed Agents 儀表板",
+      "zh_highlights": [
+        "推出 Managed Agents 儀表板（Observe > Agents），用於觀察、設定、觸發與偵錯 Gemini Managed Agents。",
+        "支援檢查多輪互動、編輯設定、管理 Cron 與 Webhook 觸發器及瀏覽 workspace 檔案。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -814,7 +1022,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
       "fetched_at": "2026-12-22",
-      "id": "d0b76e7dd1e2"
+      "id": "d0b76e7dd1e2",
+      "zh_title": "Claude 集中式管理功能正式推出，並支援代理身分驗證與 workload authorization grants",
+      "zh_highlights": [
+        "Centralized Management 功能已正式脫離 beta 階段，支援跨組織建立 Admin API keys。",
+        "Claude Managed Agents 在 Claude API 上推出 workload authorization grants 的 beta 測試。",
+        "受限制的 Compliance API keys 可以讀取更多活動記錄（Activity Feed）。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -833,7 +1053,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-04-2026",
       "fetched_at": "2026-12-22",
-      "id": "57d5aa2dd90d"
+      "id": "57d5aa2dd90d",
+      "zh_title": "Gemini 4 模型推出具備長效隱式快取功能的 SSD 儲存支援",
+      "zh_highlights": [
+        "Gemini 4 模型可將驅逐的隱式快取前綴儲存在加密的耐久性儲存（SSD）中長達 12 小時。",
+        "此功能可提高快取命中率且不額外收取儲存費用，擁有 zero data retention 例外的專案則維持記憶體快取。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -846,7 +1077,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-4-2026",
       "fetched_at": "2026-12-22",
-      "id": "669d92b8e43d"
+      "id": "669d92b8e43d",
+      "zh_title": "Claude Enterprise 推出 Inference hooks 檔案檢查功能",
+      "zh_highlights": [
+        "Claude Enterprise 組織推出 Inference hooks 檔案檢查的 beta 測試。",
+        "AI 安全伺服器可在使用者於 claude.ai 上傳檔案並儲存前，進行允許或拒絕的檢查。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -866,7 +1108,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
       "fetched_at": "2026-12-22",
-      "id": "45b82103f8df"
+      "id": "45b82103f8df",
+      "zh_title": "Interactions API 支援對話中系統指令與工具更新",
+      "zh_highlights": [
+        "Interactions API (v1beta) 推出對話中系統指令（Public Preview），可在不使 prompt cache 失效的情況下發送新指令或更新 function tools。",
+        "支援 gemini-4-carbon、gemini-4-neon 與 gemini-4-hydrogen 等 gemini-4 模型。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -883,7 +1136,19 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
       "fetched_at": "2026-12-22",
-      "id": "61d322b6e2df"
+      "id": "61d322b6e2df",
+      "zh_title": "Anthropic API 更新包含 Claude Tag 擴充、Compliance API 篩選與 Terraform 供應商測試版",
+      "zh_highlights": [
+        "Claude Tag API 進入 Claude Enterprise 組織測試版，支援讀取與替換 Access bundle 中的 GitHub repositories 與 plugins。",
+        "Compliance API 的遠端工作階段列表現在可依時間篩選有活動的工作階段。",
+        "推出 Terraform provider 測試版，可透過程式碼管理 Claude Platform 與 Claude Managed Agents 資源。"
+      ],
+      "tags": [
+        "開發者/API",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Google (Gemini)",
@@ -903,7 +1168,19 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
       "fetched_at": "2026-12-22",
-      "id": "c530a6f6f3d8"
+      "id": "c530a6f6f3d8",
+      "zh_title": "Gemini 4 Live 推出並整合快速對話與背景推理能力",
+      "zh_highlights": [
+        "推出 gemini-4-live 模型於 Gemini Live API，整合快速預設對話與更深的背景推理。",
+        "省略 thinkinglevel 或設為 MINIMAL 時，Time to First Audio 比 Gemini 3.8 Live 快 3 倍以上。",
+        "支援設為 LOW、MEDIUM 或 HIGH 進行多步驟推理與非同步工具使用，並提供超過 2,000 種預設語音的擴充語音庫。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -984,7 +1261,18 @@
       ],
       "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
       "fetched_at": "2026-12-22",
-      "id": "d09fe649833b"
+      "id": "d09fe649833b",
+      "zh_title": "Gemini 4 Argon 模型將於 2026 年 12 月 15 日起正式淘汰",
+      "zh_highlights": [
+        "gemini-4-argon 已標記為淘汰，自 2026 年 12 月 15 日起將無法在 Google AI Studio 中選取。",
+        "所有 API 請求將自動導向 gemini-4-carbon 並以 Gemini Carbon 費率計費，現有整合因共用結構與速率限制可繼續運作。"
+      ],
+      "tags": [
+        "注意/停用",
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -997,7 +1285,18 @@
       ],
       "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
       "fetched_at": "2026-12-22",
-      "id": "75b7ac869236"
+      "id": "75b7ac869236",
+      "zh_title": "Claude Managed Agents 於 Amazon Bedrock 推出 Beta 測試版",
+      "zh_highlights": [
+        "Anthropic 已在 Amazon Bedrock 上推出 Claude Managed Agents 的 beta 版本。",
+        "由 AWS 營運並負責計費，並透過 AWS IAM 控制存取權限。"
+      ],
+      "tags": [
+        "模型發布",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1650,10 +1949,12 @@
         "client for AI coding agents, scripts, and CI pipelines. Use gemini-api on",
         "the Interactions API to generate text and",
         "media, analyze files, and run Gemini managed agents. See the",
-        "Gemini API CLI guide to get started."
+        "Gemini API CLI guide to get started.",
+        "Gemini API CLI guide to get started, and [GitHub",
+        "Releases](https://github.com/google-gemini/gemini-api-cli/releases) for"
       ],
       "url": "https://aistudio.google.com/docs/changelog#10-27-2026",
-      "fetched_at": "2026-12-22",
+      "fetched_at": "2026-12-23",
       "id": "225344ba527a"
     },
     {
