@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:16",
+  "updated_at": "2026-12-25 11:57",
   "total_count": 235,
   "items": [
     {
@@ -2979,10 +2979,12 @@
         "ChatGPT 圖片 2.6 ｜ Cowork 使用 ChatGPT Images 2.6 來生成圖片。 ｜ 產生圖片",
         "控制本機瀏覽器操作 ｜ Cowork 可以在使用者的裝置上執行 Microsoft Edge 的網頁任務，使用該使用者的瀏覽器設定檔及現有登入紀錄。管理員可以控制誰可以使用本機瀏覽器動作，以及這些動作可以存取哪些網站。 ｜ 管理 Copilot Cowork 的本機瀏覽器使用",
         "在 Copilot Cowork 與 Chat 中使用專案 ｜ 在 Copilot Cowork 和 Chat 中使用專案，將相關任務、指示與情境整合在一起。 ｜ 在 Copilot Cowork 與 Chat 中使用專案",
-        "Mistral Large 4 型號 ｜ 用於日常文件與資料處理。 Mistral Large 4 是一款開放權重模型，從未包含在 Auto 裡。 ｜ 開源與開放權重模型"
+        "Mistral Large 4 型號 ｜ 用於日常文件與資料處理。 Mistral Large 4 是一款開放權重模型，從未包含在 Auto 裡。 ｜ 開源與開放權重模型",
+        "Claude Opus 5.6 模型 ｜ Opus 5.6 可在模型選擇器中取得，適用於複雜且高風險的工作。 ｜ 為 Cowork 選擇模型",
+        "Claude Sonnet 5.6 模型 ｜ Sonnet 5.6 可在模型選擇器中選用，作為日常工作中高效的選擇。 ｜ 為 Cowork 選擇模型"
       ],
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features",
-      "fetched_at": "2026-12-22",
+      "fetched_at": "2026-12-25",
       "id": "afded84b6e82"
     },
     {
