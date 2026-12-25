@@ -24,6 +24,11 @@ GEMINI_THINKING_LEVEL = os.getenv("GEMINI_THINKING_LEVEL", "").strip()  # 選填
 AI_BATCH_SIZE = max(1, int(os.getenv("AI_BATCH_SIZE", "5")))
 MAX_AI_ITEMS_PER_RUN = max(1, int(os.getenv("MAX_AI_ITEMS", "25")))
 AI_SLEEP_SECONDS = float(os.getenv("AI_SLEEP_SECONDS", "2.0"))
+AI_PROMPT_VERSION = "v3-triage-5sec"
+AI_FORCE_REFRESH = os.getenv("AI_FORCE_REFRESH", "").strip().lower() in ("1", "true", "yes")
+USE_PLAYWRIGHT = os.getenv("USE_PLAYWRIGHT", "1").strip().lower() not in ("0", "false", "no")
+TC_LOAD_MORE_CLICKS = max(0, int(os.getenv("TC_LOAD_MORE_CLICKS", "3")))
+TC_MAX_ITEMS = max(10, int(os.getenv("TC_MAX_ITEMS", "60")))
 
 ALLOWED_TAGS = [
     "模型發布",
@@ -71,6 +76,22 @@ SOURCES = [
         "source": "Copilot Blog (Tech Community)",
         "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
         "mode": "rss",
+        "lang": "en",
+    },
+    {
+        "vendor": "Microsoft 365 Copilot",
+        "source": "Copilot FAQ / Discussions",
+        "url": "https://techcommunity.microsoft.com/category/microsoft-copilot/discussions/microsoft-copilot",
+        "fallback_rss_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot",
+        "mode": "techcommunity_playwright",
+        "lang": "en",
+    },
+    {
+        "vendor": "Microsoft 365 Copilot",
+        "source": "Copilot Studio FAQ / Discussions",
+        "url": "https://techcommunity.microsoft.com/category/microsoft-copilot/discussions/copilot-studio",
+        "fallback_rss_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio",
+        "mode": "techcommunity_playwright",
         "lang": "en",
     },
     {
@@ -144,6 +165,12 @@ IMG_CAPTION_RE = re.compile(
     re.IGNORECASE,
 )
 
+TRIAGE_CATEGORIES = ("異常災情", "重大變更", "功能更新", "模型發布", "一般討論")
+TRIAGE_IMPACTS = ("全體用戶", "IT/管理員", "Copilot Studio 開發者", "特定應用")
+TRIAGE_SEVERITIES = ("高", "中", "低")
+TRIAGE_ACTIONS = ("先觀察", "建議至管理中心確認", "建議通知IT或治理單位", "可列入推廣宣導")
+SEVERITY_TO_PRIORITY = {"高": "high", "中": "medium", "低": "low"}
+
 BATCH_RESPONSE_SCHEMA = {
     "type": "OBJECT",
     "properties": {
@@ -153,21 +180,39 @@ BATCH_RESPONSE_SCHEMA = {
                 "type": "OBJECT",
                 "properties": {
                     "id": {"type": "STRING"},
-                    "zh_title": {"type": "STRING"},
-                    "zh_highlights": {
-                        "type": "ARRAY",
-                        "items": {"type": "STRING"},
+                    "title_zh": {"type": "STRING"},
+                    "summary": {"type": "STRING"},
+                    "category": {
+                        "type": "STRING",
+                        "enum": list(TRIAGE_CATEGORIES),
+                    },
+                    "impact_scope": {
+                        "type": "STRING",
+                        "enum": list(TRIAGE_IMPACTS),
+                    },
+                    "severity": {
+                        "type": "STRING",
+                        "enum": list(TRIAGE_SEVERITIES),
+                    },
+                    "action_suggestion": {
+                        "type": "STRING",
+                        "enum": list(TRIAGE_ACTIONS),
                     },
                     "tags": {
                         "type": "ARRAY",
                         "items": {"type": "STRING"},
                     },
-                    "priority": {
-                        "type": "STRING",
-                        "enum": ["high", "medium", "low"],
-                    },
                 },
-                "required": ["id", "zh_title", "zh_highlights", "tags", "priority"],
+                "required": [
+                    "id",
+                    "title_zh",
+                    "summary",
+                    "category",
+                    "impact_scope",
+                    "severity",
+                    "action_suggestion",
+                    "tags",
+                ],
             },
         }
     },
@@ -516,7 +561,7 @@ def extract_clean_rss_summary(desc_raw, title):
     frag = BeautifulSoup(desc_raw, "html.parser")
     for bad in frag.find_all(["figure", "figcaption", "picture", "img", "script", "style"]):
         bad.decompose()
-    plain = clean_spacing(frag.get_text(" ", strip=True))
+    plain = clean_css_noise(frag.get_text(" ", strip=True))
     if len(plain) < 12 or plain == clean_spacing(title) or IMG_CAPTION_RE.search(plain):
         return ""
     return truncate_text(plain)
@@ -595,7 +640,7 @@ def parse_rss(xml_text, cfg, fetched_at):
             "url": link,
             "fetched_at": fetched_at,
         })
-        if len(results) >= 15:
+        if len(results) >= MAX_GROUPS_PER_SOURCE:
             break
 
     return results
@@ -650,7 +695,7 @@ def parse_blog_listing(html_text, cfg, fetched_at):
             "url": full_url,
             "fetched_at": fetched_at,
         })
-        if len(results) >= 15:
+        if len(results) >= MAX_GROUPS_PER_SOURCE:
             break
 
     return results
@@ -663,7 +708,7 @@ def sanitize_existing_item(item, rss_sources):
         is_rss = (item.get("vendor"), item.get("source")) in rss_sources
         cleaned = []
         for line in highlights:
-            s = clean_spacing(str(line))
+            s = clean_css_noise(str(line))
             if not s:
                 continue
             if is_rss and IMG_CAPTION_RE.search(s):
@@ -693,16 +738,18 @@ def call_gemini_batch(batch):
     ]
 
     system_text = (
-        "你是熟悉 AI 產品與企業軟體的台灣繁體中文編輯，主要服務對象是企業內的 M365 Copilot 推廣單位。"
-        "請針對輸入的官方更新條目，逐筆輸出繁體中文（台灣用語）重點摘要，並只回傳符合 schema 的 JSON。\n"
-        "規則：\n"
-        "1. id 必須與輸入完全一致，不可遺漏或新增。\n"
-        "2. zh_title：精簡標題（約 12～36 字），直接點出主要變化與應用價值，不要只寫「一般更新」。\n"
-        "3. zh_highlights：整理 2～4 條短重點（每條一句話），優先呈現「新增了什麼功能/模型、對企業或日常工作有什麼實際應用、以及需要注意的限制/價格/合規變化」；若輸入沒有 highlights 只有 title，請回傳空陣列或 1 條簡短說明。嚴格忠於原文，不可自行編造規格、數字或推論。\n"
-        "4. 模型代碼（如 claude-opus-5-6）、產品英文專有名詞、API 參數、美元價格與單位（如 $4 USD、MTok）請保留原文精確寫法。\n"
-        f"5. tags：從以下清單選 1～2 個最適合的標籤：{', '.join(ALLOWED_TAGS)}。\n"
-        "6. priority：high（新模型發布、價格異動、停用/淘汰、不相容變更、資料保留/合規變更）、"
-        "medium（一般功能新增或改進）、low（使用技巧、案例彙整、回顧或行銷活動）。"
+        "你是企業 M365 Copilot 推廣窗口的情報分析助理。"
+        "請閱讀輸入的官方公告或社群討論內容，並以繁體中文（台灣用語）輸出嚴格符合 schema 的 JSON，"
+        "協助窗口在 5 秒內判斷「要不要緊、影響誰、要不要處理」。\n"
+        "欄位規則：\n"
+        "1. id：必須與輸入完全一致，不可遺漏或新增。\n"
+        "2. title_zh：精準簡短的繁中標題（保留專有名詞如 Purview、Cowork、SharePoint、claude-opus-5-6）。\n"
+        "3. summary：1～2 句話說明發生什麼事，若為異常則指出具體故障現象。嚴格忠於原文，不可編造規格、數字或推論。\n"
+        f"4. category：只能選其一：{' | '.join(TRIAGE_CATEGORIES)}。\n"
+        f"5. impact_scope：只能選其一：{' | '.join(TRIAGE_IMPACTS)}。\n"
+        f"6. severity：只能選其一：{' | '.join(TRIAGE_SEVERITIES)}。\n"
+        f"7. action_suggestion：只能選其一：{' | '.join(TRIAGE_ACTIONS)}。\n"
+        "8. tags：最多 3 個簡短標籤，例如 Teams、Purview、Agents、注意/停用。"
     )
 
     generation_config = {
@@ -764,19 +811,26 @@ def enrich_with_gemini(items, source_lang_map, fetched_at):
         lang = source_lang_map.get((item.get("vendor"), item.get("source")), "en")
         if lang == "zh-TW":
             continue
-        if item.get("zh_title"):
+        needs_ai = not item.get("zh_title")
+        if AI_FORCE_REFRESH and item.get("ai_prompt_version") != AI_PROMPT_VERSION:
+            needs_ai = True
+        if not needs_ai:
             continue
         if not item.get("title") and not item.get("highlights"):
             continue
         candidates.append(item)
 
     if not candidates:
-        print("[OK] 所有英文條目皆已有繁中摘要，無需呼叫 Gemini API")
+        if AI_FORCE_REFRESH:
+            print(f"[OK] 所有英文條目皆已使用最新版 prompt（{AI_PROMPT_VERSION}）完成摘要")
+        else:
+            print("[OK] 所有英文條目皆已有繁中摘要，無需呼叫 Gemini API")
         return 0
 
     target = candidates[:MAX_AI_ITEMS_PER_RUN]
     remaining = len(candidates) - len(target)
-    print(f"[INFO] 準備以 {GEMINI_MODEL} 處理 {len(target)} 則新/未翻譯條目（尚有 {remaining} 則留待下次）")
+    mode_label = f"重跑新版 triage prompt ({AI_PROMPT_VERSION})" if AI_FORCE_REFRESH else "新/未翻譯"
+    print(f"[INFO] 準備以 {GEMINI_MODEL} 處理 {len(target)} 則{mode_label}條目（尚有 {remaining} 則留待下次）")
 
     by_id = {item["id"]: item for item in target}
     enriched_count = 0
@@ -793,34 +847,47 @@ def enrich_with_gemini(items, source_lang_map, fetched_at):
                 if not item:
                     continue
 
-                zh_title = clean_spacing(str(res.get("zh_title", "")))
-                if not zh_title:
+                title_zh = clean_spacing(str(res.get("title_zh", "")))
+                if not title_zh:
                     continue
 
-                zh_hl_raw = res.get("zh_highlights") or []
-                zh_highlights = [
-                    clean_spacing(str(x))
-                    for x in zh_hl_raw
-                    if clean_spacing(str(x))
-                ][:4]
+                summary = clean_spacing(str(res.get("summary", "")))
+                category = str(res.get("category", "")).strip()
+                if category not in TRIAGE_CATEGORIES:
+                    category = "一般討論"
+
+                impact_scope = str(res.get("impact_scope", "")).strip()
+                if impact_scope not in TRIAGE_IMPACTS:
+                    impact_scope = "特定應用"
+
+                severity = str(res.get("severity", "")).strip()
+                if severity not in TRIAGE_SEVERITIES:
+                    severity = "中"
+
+                action_suggestion = str(res.get("action_suggestion", "")).strip()
+                if action_suggestion not in TRIAGE_ACTIONS:
+                    action_suggestion = "先觀察"
 
                 tags_raw = res.get("tags") or []
                 tags = []
                 for t in tags_raw:
-                    t_clean = str(t).strip()
-                    if t_clean in ALLOWED_TAGS and t_clean not in tags:
+                    t_clean = clean_spacing(str(t))
+                    if t_clean and t_clean not in tags:
                         tags.append(t_clean)
                 tags = tags[:3]
 
-                priority = str(res.get("priority", "medium")).strip().lower()
-                if priority not in ALLOWED_PRIORITIES:
-                    priority = "medium"
-
-                item["zh_title"] = zh_title
-                item["zh_highlights"] = zh_highlights
+                # 寫入新 triage 欄位，同時同步舊欄位保持前端完全相容
+                item["zh_title"] = title_zh
+                item["ai_summary"] = summary
+                item["zh_highlights"] = [summary] if summary else []
+                item["ai_category"] = category
+                item["impact_scope"] = impact_scope
+                item["severity"] = severity
+                item["action_suggestion"] = action_suggestion
                 item["tags"] = tags
-                item["priority"] = priority
+                item["priority"] = SEVERITY_TO_PRIORITY.get(severity, "medium")
                 item["ai_enriched_at"] = fetched_at
+                item["ai_prompt_version"] = AI_PROMPT_VERSION
                 hit += 1
                 enriched_count += 1
 
@@ -915,7 +982,7 @@ def parse_openai_release_notes(html_text, cfg, fetched_at):
             "url": link,
             "fetched_at": fetched_at,
         })
-        if len(results) >= 15:
+        if len(results) >= MAX_GROUPS_PER_SOURCE:
             break
 
     return results
@@ -975,7 +1042,7 @@ def parse_anthropic_announcements(html_text, cfg, fetched_at):
             "url": full_url,
             "fetched_at": fetched_at,
         })
-        if len(results) >= 15:
+        if len(results) >= MAX_GROUPS_PER_SOURCE:
             break
 
     return results
@@ -1038,12 +1105,116 @@ def parse_m365_roadmap(json_text, cfg, fetched_at):
     return results
 
 
+def clean_css_noise(text):
+    """清除 Tech Community 內文偶爾外漏的 inline CSS（例如 a { text-decoration: none; }）。"""
+    text = re.sub(r"\b[a-z0-9.,\s>+:#_-]{1,40}\{[^}]{0,240}\}", " ", text, flags=re.IGNORECASE)
+    return clean_spacing(text)
+
+
+def scrape_techcommunity_playwright(cfg, fetched_at):
+    """使用 Playwright 無頭瀏覽器開啟 Tech Community 討論區，自動點 Load more 抓更多文章。"""
+    from playwright.sync_api import sync_playwright
+
+    results = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        try:
+            ctx = browser.new_context(
+                user_agent=HEADERS["User-Agent"],
+                locale="en-US",
+            )
+            page = ctx.new_page()
+            page.goto(cfg["url"], wait_until="domcontentloaded", timeout=45000)
+            page.wait_for_timeout(5000)
+
+            for _ in range(TC_LOAD_MORE_CLICKS):
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(1500)
+                btn = page.locator(
+                    "button:has-text('Load more'), button:has-text('Show more'), button:has-text('View more')"
+                ).first
+                if btn.count() > 0 and btn.is_visible():
+                    try:
+                        btn.click(timeout=3000)
+                        page.wait_for_timeout(2000)
+                    except Exception:
+                        pass
+
+            raw_items = page.evaluate("""() => {
+              const out = [];
+              const seen = new Set();
+              for (const a of document.querySelectorAll('a[href*="/discussions/"]')) {
+                const href = a.href.split('#')[0].split('?')[0];
+                if (seen.has(href) || !/\\d{6,}$/.test(href)) continue;
+                const title = (a.innerText || '').replace(/\\s+/g, ' ').trim();
+                if (title.length < 12 || title.length > 220) continue;
+                if (/^share/i.test(title)) continue;
+                seen.add(href);
+                let card = a.parentElement;
+                for (let i = 0; i < 6 && card; i++) {
+                  const txt = (card.innerText || '').replace(/\\s+/g, ' ').trim();
+                  if (txt.length > title.length + 40 && txt.length < 1200) break;
+                  card = card.parentElement;
+                }
+                const cardText = card ? (card.innerText || '').replace(/\\s+/g, ' ').trim() : '';
+                const timeEl = card ? card.querySelector('time') : null;
+                const dt = timeEl ? (timeEl.getAttribute('datetime') || timeEl.innerText || '') : '';
+                out.push({ title, href, dt, cardText });
+              }
+              return out;
+            }""")
+        finally:
+            browser.close()
+
+    for it in raw_items[:TC_MAX_ITEMS]:
+        title = clean_spacing(it.get("title", ""))
+        link = (it.get("href") or "").strip()
+        if not title or not link:
+            continue
+
+        date_str = extract_date(it.get("dt", "")) or extract_date(it.get("cardText", "")[:240]) or fetched_at
+        snippet = it.get("cardText", "")
+        if snippet.startswith(title):
+            snippet = snippet[len(title):].strip()
+        snippet = truncate_text(clean_css_noise(snippet))
+        if len(snippet) < 15:
+            snippet = ""
+
+        results.append({
+            "vendor": cfg["vendor"],
+            "source": cfg["source"],
+            "release_date": date_str,
+            "category": "文章快訊",
+            "title": title,
+            "highlights": [snippet] if snippet else [],
+            "url": link,
+            "fetched_at": fetched_at,
+        })
+
+    return results
+
+
 def scrape_source(cfg, fetched_at):
+    mode = cfg.get("mode", "changelog_html")
+    if mode == "techcommunity_playwright":
+        if USE_PLAYWRIGHT:
+            try:
+                items = scrape_techcommunity_playwright(cfg, fetched_at)
+                if items:
+                    return items
+            except Exception as e:
+                print(f"[WARN] Playwright 抓取 {cfg['source']} 失敗，改用 RSS 備援：{e}")
+        rss_url = cfg.get("fallback_rss_url")
+        if rss_url:
+            resp = requests.get(rss_url, headers=HEADERS, timeout=30)
+            resp.raise_for_status()
+            return parse_rss(resp.content.decode("utf-8-sig", errors="replace"), cfg, fetched_at)
+        return []
+
     resp = requests.get(cfg["url"], headers=HEADERS, timeout=30)
     resp.raise_for_status()
     text = resp.content.decode("utf-8-sig", errors="replace")
 
-    mode = cfg.get("mode", "changelog_html")
     if mode == "rss":
         return parse_rss(text, cfg, fetched_at)
     if mode == "changelog_md":
@@ -1059,6 +1230,18 @@ def scrape_source(cfg, fetched_at):
     return parse_changelog_html(text, cfg, fetched_at)
 
 
+def canonical_url_key(url):
+    """將同一篇討論的不同網址格式（RSS /m-p/<id> 與 Playwright /discussions/.../<id>）統一成相同去重鍵。"""
+    u = (url or "").strip()
+    if not u:
+        return ""
+    if "techcommunity.microsoft.com" in u:
+        m = re.search(r"/(\d{6,})(?:$|[#/?])", u)
+        if m:
+            return f"tc:{m.group(1)}"
+    return u.split("#")[0].rstrip("/")
+
+
 def main():
     fetched_at = datetime.now(TW_TZ).strftime("%Y-%m-%d")
     source_lang_map = {(c["vendor"], c["source"]): c.get("lang", "en") for c in SOURCES}
@@ -1066,12 +1249,16 @@ def main():
 
     old_data = load_existing()
     merged = {}
+    seen_urls = set()
     for item in old_data.get("items", []):
         if isinstance(item, dict) and "release_date" in item and "category" in item:
             if not item.get("id"):
                 item["id"] = make_id(item)
             sanitize_existing_item(item, rss_sources)
             merged[make_key(item)] = item
+            ck = canonical_url_key(item.get("url"))
+            if ck:
+                seen_urls.add(ck)
 
     for cfg in SOURCES:
         try:
@@ -1081,10 +1268,15 @@ def main():
 
             added, updated = 0, 0
             for item in items:
+                norm_url = canonical_url_key(item.get("url"))
                 item["id"] = make_id(item)
                 key = make_key(item)
                 if key not in merged:
+                    if cfg.get("mode") == "techcommunity_playwright" and norm_url and norm_url in seen_urls:
+                        continue
                     merged[key] = item
+                    if norm_url:
+                        seen_urls.add(norm_url)
                     added += 1
                 else:
                     existing = merged[key]

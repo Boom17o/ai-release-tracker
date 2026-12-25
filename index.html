@@ -653,6 +653,283 @@
 
     .source-link:hover { text-decoration: underline; }
 
+    /* Subtle scrollbars for side rails */
+    .left-rail::-webkit-scrollbar,
+    .right-rail::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .left-rail::-webkit-scrollbar-thumb,
+    .right-rail::-webkit-scrollbar-thumb {
+      background: transparent;
+      border-radius: 999px;
+    }
+
+    .left-rail:hover::-webkit-scrollbar-thumb,
+    .right-rail:hover::-webkit-scrollbar-thumb {
+      background: var(--border-strong);
+    }
+
+    /* Date divider for chronological view */
+    .date-group-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .date-group-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .date-group-count {
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    /* Quick app filter bar above feed */
+    .app-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0 4px;
+    }
+
+    .app-chip {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .app-chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .app-chip.active {
+      background: var(--ms-soft);
+      border-color: var(--ms);
+      color: var(--ms);
+      font-weight: 600;
+    }
+
+    /* Live Intelligence Radar & Weekly Report Basket */
+    .radar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .radar-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 500;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .radar-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+      color: var(--text);
+    }
+
+    .radar-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .radar-count {
+      font-size: 0.82rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+
+    .radar-count.is-danger { color: var(--rose); }
+    .radar-count.is-warn { color: var(--ms); }
+    .radar-count.is-ok { color: var(--google); }
+
+    .basket-box {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .basket-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .basket-meta strong {
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .basket-btn {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .basket-btn:hover:not(:disabled) {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .basket-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      border-color: var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+
+    /* Quick verify links (right rail top) */
+    .quick-verify-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .verify-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: border-color 0.14s ease, color 0.14s ease, background-color 0.14s ease;
+    }
+
+    .verify-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .verify-link-arrow {
+      font-size: 0.76rem;
+      opacity: 0.75;
+    }
+
+    /* 5-second triage strip */
+    .triage-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      margin: 8px 0 6px;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .triage-cat {
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .triage-incident { background: var(--rose-soft); color: var(--rose); }
+    .triage-major { background: var(--anthropic-soft); color: var(--anthropic); }
+    .triage-feature { background: var(--ms-soft); color: var(--ms); }
+    .triage-model { background: var(--openai-soft); color: var(--openai); }
+    .triage-general { background: var(--surface-2); color: var(--text-secondary); }
+
+    .triage-action {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Verification status pill on FAQ cards */
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 0.72rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity 0.14s ease, transform 0.1s ease;
+    }
+
+    .status-pill:hover { opacity: 0.85; }
+    .status-pill:active { transform: scale(0.97); }
+
+    .status-pending {
+      background: var(--surface-2);
+      border-color: var(--border-strong);
+      color: var(--text-secondary);
+    }
+
+    .status-checking {
+      background: var(--ms-soft);
+      border-color: rgba(126, 196, 207, 0.35);
+      color: var(--ms);
+    }
+
+    .status-known {
+      background: var(--google-soft);
+      border-color: rgba(125, 188, 169, 0.35);
+      color: var(--google);
+    }
+
+    .status-na {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
     /* Right Sidebar (Staff Picks / Topics) */
     .right-rail {
       position: sticky;
@@ -661,6 +938,10 @@
       overflow-y: auto;
       padding: 28px 24px 40px 28px;
       border-left: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+
+    .right-rail:hover {
       scrollbar-width: thin;
       scrollbar-color: var(--border-strong) transparent;
     }
@@ -824,6 +1105,7 @@
         <button type="button" data-mode="expanded" class="active">完整</button>
         <button type="button" data-mode="compact">精簡</button>
       </div>
+      <button id="markOldReadBtn" class="top-btn" type="button" title="將發布超過 14 天的未讀項目一次標記已讀">歸檔14天前</button>
       <button id="markAllReadBtn" class="top-btn" type="button">全部已讀</button>
       <button id="themeBtn" class="top-btn" type="button">深色</button>
     </div>
@@ -841,6 +1123,10 @@
         <button type="button" class="nav-item" data-section="copilot">
           <span class="nav-item-label">M365 Copilot</span>
           <span class="nav-count" id="countCopilot">0</span>
+        </button>
+        <button type="button" class="nav-item" data-section="faq">
+          <span class="nav-item-label">FAQ / 討論</span>
+          <span class="nav-count" id="countFaq">0</span>
         </button>
         <button type="button" class="nav-item" data-section="others">
           <span class="nav-item-label">其他 AI 動態</span>
@@ -869,13 +1155,40 @@
         <button type="button" class="feed-tab" data-sort="latest">最新時間軸</button>
       </div>
       <div id="feedContext" class="feed-context"></div>
+      <div id="appFilterBar" class="app-filter-bar" aria-label="快速依應用篩選"></div>
       <div id="timeline"></div>
     </main>
 
     <!-- Right Discovery Rail -->
-    <aside class="right-rail" aria-label="精選與主題">
+    <aside class="right-rail" aria-label="情報雷達與精選">
       <div class="right-section">
-        <h2 class="right-title">本週推廣精選</h2>
+        <h2 class="right-title">情報雷達</h2>
+        <div class="radar-list">
+          <button type="button" class="radar-btn" data-radar="high14">
+            <span>異常災情／停用風險（14天）</span>
+            <span class="radar-count is-danger" id="radarHigh">0</span>
+          </button>
+          <button type="button" class="radar-btn" data-radar="faqPending">
+            <span>待確認 FAQ</span>
+            <span class="radar-count is-warn" id="radarFaq">0</span>
+          </button>
+          <button type="button" class="radar-btn" data-radar="m365_7">
+            <span>近 7 天 M365 更新</span>
+            <span class="radar-count is-ok" id="radarM365">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <h2 class="right-title">週報素材籃</h2>
+        <div class="basket-box">
+          <div class="basket-meta">已收藏 <strong id="basketCount">0</strong> 則待整理至週報</div>
+          <button type="button" id="copyBasketBtn" class="basket-btn" disabled>一鍵複製全部週報</button>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <h2 class="right-title">本週推廣精選（近 14 天）</h2>
         <div id="staffPicks" class="picks-list"></div>
       </div>
 
@@ -893,10 +1206,115 @@
   <script>
     const READ_KEY = 'ai_tracker_read_v1';
     const BOOKMARK_KEY = 'ai_tracker_bookmarks_v1';
+    const VERIFY_KEY = 'ai_tracker_verify_v1';
     const THEME_KEY = 'ai_tracker_theme_v1';
     const MODE_KEY = 'ai_tracker_mode_v2';
     const SORT_KEY = 'ai_tracker_sort_v1';
     const GENERIC_TITLES = new Set(['一般更新', 'Changelog', '更新', 'General', '']);
+    const VERIFY_STATES = [
+      { key: 'pending', label: '待確認', cls: 'status-pending' },
+      { key: 'checking', label: '官方確認中', cls: 'status-checking' },
+      { key: 'known', label: '已知問題/有解法', cls: 'status-known' },
+      { key: 'na', label: '不影響本司', cls: 'status-na' },
+    ];
+    const RECENT_DAYS_LIMIT = 14;
+
+    function loadMap(key) {
+      try {
+        const obj = JSON.parse(localStorage.getItem(key) || '{}');
+        return obj && typeof obj === 'object' ? obj : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveMap(key, obj) {
+      try {
+        localStorage.setItem(key, JSON.stringify(obj));
+      } catch {}
+    }
+
+    const verifyMap = loadMap(VERIFY_KEY);
+
+    function getVerifyState(id) {
+      const key = verifyMap[id] || 'pending';
+      return VERIFY_STATES.find(s => s.key === key) || VERIFY_STATES[0];
+    }
+
+    function cycleVerifyState(id) {
+      const curr = getVerifyState(id).key;
+      const idx = VERIFY_STATES.findIndex(s => s.key === curr);
+      const next = VERIFY_STATES[(idx + 1) % VERIFY_STATES.length].key;
+      verifyMap[id] = next;
+      saveMap(VERIFY_KEY, verifyMap);
+    }
+
+    function getDaysAgo(item) {
+      const dStr = item.release_date || item.fetched_at || '';
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dStr)) return null;
+      return (Date.now() - Date.parse(dStr + 'T00:00:00+08:00')) / 86400000;
+    }
+
+    function isWithinRecentDays(item, days = RECENT_DAYS_LIMIT) {
+      const age = getDaysAgo(item);
+      // 排除未來日期（例如 2027-01-15 停用預告），避免負數通過 <= days
+      return age !== null && age >= -1 && age <= days;
+    }
+
+    const INCIDENT_RE = /(?:異常|災情|故障|空白|無法|失敗|錯誤|變慢|延遲|停用|終止支援|退場|淘汰|不相容|調查|中斷|資料保留|\b(?:issue|bug|fail(?:s|ed|ing)?|blank|outage|error|broken|breaking|deprecat\w*|retir\w*|cannot|unable|not showing|missing|crash|slow)\b)/i;
+
+    function isIncidentOrRisk(item) {
+      // 新版 v3 triage 欄位優先
+      if (item.ai_category) {
+        if (item.ai_category === '異常災情') return true;
+        if (item.ai_category === '重大變更' && item.severity === '高') return true;
+        return false;
+      }
+      // 相容舊版 v2 資料：排除 Roadmap 新功能與單純安全功能詞（如「資料外洩防護」）
+      const tags = Array.isArray(item.tags) ? item.tags : [];
+      if (tags.includes('注意/停用')) return true;
+      if (item.source === 'M365 Roadmap (Copilot)') return false;
+      const hay = [item.title, item.zh_title, ...(item.zh_highlights || []), ...(item.highlights || [])].join(' ');
+      if (INCIDENT_RE.test(hay)) {
+        return item.priority === 'high' || isFaqItem(item) || isCopilotItem(item);
+      }
+      return false;
+    }
+
+    function isOlderThanDays(item, days = RECENT_DAYS_LIMIT) {
+      const age = getDaysAgo(item);
+      return age !== null && age > days;
+    }
+
+    function buildCopySummary(item) {
+      const { title } = deriveTitle(item);
+      const source = `${item.vendor || ''} · ${displaySourceLabel(item.vendor || '', item.source || '')}`.trim();
+      const date = item.release_date || item.fetched_at || '-';
+      const apps = detectApps(item);
+      const appScope = apps.length > 0 ? apps.join('、') : (isCopilotItem(item) ? 'M365 Copilot 通用' : (item.vendor || '通用'));
+      const scope = item.impact_scope ? `${item.impact_scope}（${appScope}）` : appScope;
+      const zhHighlights = Array.isArray(item.zh_highlights) ? item.zh_highlights : [];
+      const highlights = Array.isArray(item.highlights) ? item.highlights : [];
+      const list = zhHighlights.length > 0 ? zhHighlights : highlights;
+      const summary = list.length > 0 ? list.map(fixSpacing).join(' ') : '（暫無內文摘要，請查看原文）';
+      const url = safeUrl(item.url);
+      return `【標題】${title}\n來源：${source}\n日期：${date}\n影響範圍：${scope}\n摘要：${summary}\n原文連結：${url}`;
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return;
+      }
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
 
     // M365 Copilot 推廣窗口關注的應用關鍵字
     const APP_KEYWORDS = [
@@ -928,6 +1346,8 @@
     let activeSection = 'all';
     let selectedSourceKey = '';
     let selectedTag = '';
+    let selectedApp = '';
+    let activeRadar = '';
     let sortMode = localStorage.getItem(SORT_KEY) || 'recommended';
     let viewMode = localStorage.getItem(MODE_KEY) || 'expanded';
     const openIds = new Set();
@@ -955,6 +1375,10 @@
       return v.includes('microsoft') || v.includes('copilot');
     }
 
+    function isFaqItem(item) {
+      return (item.source || '').includes('FAQ / Discussions');
+    }
+
     function sourceKey(item) {
       return `${item.vendor || ''}||${item.source || ''}`;
     }
@@ -964,7 +1388,16 @@
         if (vendor.includes('Microsoft')) return 'M365 Release Notes';
         if (vendor.includes('OpenAI')) return 'OpenAI Release Notes';
       }
-      return source || vendor || '';
+      const shortMap = {
+        'M365 Roadmap (Copilot)': 'M365 Roadmap',
+        'Copilot Blog (Tech Community)': 'Copilot Blog',
+        'Copilot FAQ / Discussions': 'Copilot FAQ',
+        'Copilot Studio FAQ / Discussions': 'Studio FAQ',
+        'Gemini App Release Notes (zh-TW)': 'Gemini App (zh-TW)',
+        'ChatGPT Release Notes': 'ChatGPT Notes',
+        "Cowork What's New (zh-TW)": "Cowork What's New",
+      };
+      return shortMap[source] || source || vendor || '';
     }
 
     function escapeHtml(str) {
@@ -1015,13 +1448,22 @@
     }
 
     function detectApps(item) {
-      const hay = [item.title, item.zh_title, ...(item.zh_highlights || []), ...(item.highlights || [])].join(' ');
-      const found = [];
+      // 優先比對標題（避免內文順帶提到「在 Outlook、Word 正常運作」而誤標成 Outlook）
+      const titleText = [item.zh_title, item.title, item.category].join(' ');
+      const titleHits = [];
       for (const a of APP_KEYWORDS) {
-        if (a.re.test(hay)) found.push(a.key);
-        if (found.length >= 2) break;
+        if (a.re.test(titleText)) titleHits.push(a.key);
+        if (titleHits.length >= 2) break;
       }
-      return found;
+      if (titleHits.length > 0) return titleHits;
+
+      const bodyText = [...(item.zh_highlights || []), ...(item.highlights || [])].join(' ');
+      const bodyHits = [];
+      for (const a of APP_KEYWORDS) {
+        if (a.re.test(bodyText)) bodyHits.push(a.key);
+        if (bodyHits.length >= 2) break;
+      }
+      return bodyHits;
     }
 
     // 推廣窗口推薦排序分數（結合：Copilot 相關性 + 應用價值 + 重要度 + 新近度）
@@ -1029,8 +1471,12 @@
       let score = 0;
       const hay = [item.title, item.zh_title, item.category, ...(item.zh_highlights || []), ...(item.highlights || [])].join(' ');
 
-      // 1. 主場加權：M365 Copilot 優先
-      if (isCopilotItem(item)) score += 38;
+      // 1. 主場加權：M365 Copilot 官方更新優先；社群 FAQ 略降權避免蓋過正式發布
+      if (isFaqItem(item)) {
+        score += 12;
+      } else if (isCopilotItem(item)) {
+        score += 38;
+      }
       if (item.source === 'Copilot Blog (Tech Community)') score += 16;
       if (item.source === 'M365 Roadmap (Copilot)') score += 14;
 
@@ -1039,7 +1485,9 @@
       score += apps.length * 10;
 
       // 3. 重要度與標籤
-      if (item.priority === 'high') score += 22;
+      if (item.priority === 'high' || item.severity === '高') score += 22;
+      if (item.ai_category === '異常災情') score += 16;
+      if (item.ai_category === '重大變更') score += 14;
       const tags = Array.isArray(item.tags) ? item.tags : [];
       if (tags.includes('功能更新')) score += 10;
       if (tags.includes('模型發布')) score += 14;
@@ -1152,11 +1600,43 @@
       `).join('');
     }
 
+    function renderAppFilterBar() {
+      const bar = document.getElementById('appFilterBar');
+      bar.innerHTML = APP_KEYWORDS.map(a => `
+        <button type="button" data-app="${escapeHtml(a.key)}" class="app-chip${selectedApp === a.key ? ' active' : ''}">${escapeHtml(a.key)}</button>
+      `).join('');
+    }
+
+    function renderRadarAndBasket() {
+      const highCount = allItems.filter(i => isWithinRecentDays(i, 14) && isIncidentOrRisk(i)).length;
+      const faqPendingCount = allItems.filter(i => isFaqItem(i) && isIncidentOrRisk(i) && ['pending', 'checking'].includes(getVerifyState(i.id).key)).length;
+      const m365RecentCount = allItems.filter(i => isCopilotItem(i) && !isFaqItem(i) && isWithinRecentDays(i, 7)).length;
+
+      document.getElementById('radarHigh').textContent = highCount;
+      document.getElementById('radarFaq').textContent = faqPendingCount;
+      document.getElementById('radarM365').textContent = m365RecentCount;
+
+      document.querySelectorAll('.radar-btn[data-radar]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.radar === activeRadar);
+      });
+
+      const bCount = bookmarkIds.size;
+      document.getElementById('basketCount').textContent = bCount;
+      const bBtn = document.getElementById('copyBasketBtn');
+      bBtn.disabled = bCount === 0;
+    }
+
     function renderStaffPicks() {
       const picks = [...allItems]
-        .filter(item => isCopilotItem(item) || item.priority === 'high')
+        .filter(item => !isFaqItem(item) && isWithinRecentDays(item, RECENT_DAYS_LIMIT) && (isCopilotItem(item) || item.priority === 'high'))
         .sort((a, b) => b._score - a._score)
         .slice(0, 5);
+
+      if (picks.length === 0) {
+        document.getElementById('staffPicks').innerHTML =
+          '<div style="font-size: 0.78rem; color: var(--muted);">近 14 天內暫無符合精選條件的項目。</div>';
+        return;
+      }
 
       document.getElementById('staffPicks').innerHTML = picks.map(item => {
         const vs = vendorStyle(item.vendor || '');
@@ -1179,11 +1659,16 @@
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
 
       const filtered = allItems.filter(item => {
-        if (activeSection === 'copilot' && !isCopilotItem(item)) return false;
+        if (activeSection === 'copilot' && (!isCopilotItem(item) || isFaqItem(item))) return false;
+        if (activeSection === 'faq' && !isFaqItem(item)) return false;
         if (activeSection === 'others' && isCopilotItem(item)) return false;
         if (activeSection === 'unread' && readIds.has(item.id)) return false;
         if (activeSection === 'bookmarked' && !bookmarkIds.has(item.id)) return false;
         if (selectedSourceKey && sourceKey(item) !== selectedSourceKey) return false;
+        if (selectedApp && !detectApps(item).includes(selectedApp)) return false;
+        if (activeRadar === 'high14' && !(isWithinRecentDays(item, 14) && isIncidentOrRisk(item))) return false;
+        if (activeRadar === 'faqPending' && !(isFaqItem(item) && isIncidentOrRisk(item) && ['pending', 'checking'].includes(getVerifyState(item.id).key))) return false;
+        if (activeRadar === 'm365_7' && !(isCopilotItem(item) && !isFaqItem(item) && isWithinRecentDays(item, 7))) return false;
         if (selectedTag === '__high__' && item.priority !== 'high') return false;
         if (selectedTag && selectedTag !== '__high__' && !(Array.isArray(item.tags) && item.tags.includes(selectedTag))) return false;
         if (q) {
@@ -1209,15 +1694,18 @@
 
     function render() {
       const unreadTotal = allItems.filter(i => !readIds.has(i.id)).length;
-      const copilotTotal = allItems.filter(isCopilotItem).length;
-      const othersTotal = allItems.length - copilotTotal;
+      const faqTotal = allItems.filter(isFaqItem).length;
+      const copilotTotal = allItems.filter(i => isCopilotItem(i) && !isFaqItem(i)).length;
+      const othersTotal = allItems.filter(i => !isCopilotItem(i)).length;
 
       document.getElementById('countAll').textContent = allItems.length;
       document.getElementById('countCopilot').textContent = copilotTotal;
+      document.getElementById('countFaq').textContent = faqTotal;
       document.getElementById('countOthers').textContent = othersTotal;
       document.getElementById('countUnread').textContent = unreadTotal;
       document.getElementById('countBookmarked').textContent = bookmarkIds.size;
       document.getElementById('statsBadge').textContent = `未讀 ${unreadTotal} / ${allItems.length}`;
+      renderRadarAndBasket();
 
       const filtered = getFilteredItems();
 
@@ -1227,7 +1715,7 @@
       } else {
         ctxParts.push('依官方發布日期由新到舊排序');
       }
-      const hasExtraFilter = selectedSourceKey || selectedTag || document.getElementById('searchInput').value.trim();
+      const hasExtraFilter = selectedSourceKey || selectedTag || selectedApp || activeRadar || document.getElementById('searchInput').value.trim();
       const ctxLabel = hasExtraFilter ? ` · 篩選結果 ${filtered.length} 則` : '';
       document.getElementById('feedContext').innerHTML = `
         <span>${ctxParts.join('')}${ctxLabel}</span>
@@ -1240,7 +1728,7 @@
         return;
       }
 
-      container.innerHTML = filtered.map(item => {
+      const renderArticle = item => {
         const id = item.id || '';
         const isRead = readIds.has(id);
         const isBookmarked = bookmarkIds.has(id);
@@ -1269,6 +1757,22 @@
                 <span>${escapeHtml(formatShortDate(item.release_date))}</span>
               </div>
               <h3 class="article-title">${escapeHtml(title)}</h3>
+              ${(item.ai_category || item.impact_scope || item.action_suggestion) ? (() => {
+                const cat = item.ai_category || '';
+                const catCls = cat === '異常災情' ? 'triage-incident'
+                  : cat === '重大變更' ? 'triage-major'
+                  : cat === '功能更新' ? 'triage-feature'
+                  : cat === '模型發布' ? 'triage-model'
+                  : 'triage-general';
+                return `
+                  <div class="triage-strip">
+                    ${cat ? `<span class="triage-cat ${catCls}">${escapeHtml(cat)}</span>` : ''}
+                    ${item.severity ? `<span>嚴重度：<strong>${escapeHtml(item.severity)}</strong></span>` : ''}
+                    ${item.impact_scope ? `<span>影響：${escapeHtml(item.impact_scope)}</span>` : ''}
+                    ${item.action_suggestion ? `<span class="triage-action">→ ${escapeHtml(item.action_suggestion)}</span>` : ''}
+                  </div>
+                `;
+              })() : ''}
               ${previewText ? `<p class="article-preview">${escapeHtml(previewText)}</p>` : ''}
             </div>
 
@@ -1299,6 +1803,10 @@
 
             <div class="article-foot">
               <div class="foot-left">
+                ${isFaqItem(item) ? (() => {
+                  const st = getVerifyState(id);
+                  return `<button type="button" data-action="verify" data-id="${escapeHtml(id)}" class="status-pill ${st.cls}" title="點擊切換確認狀態">${escapeHtml(st.label)}</button>`;
+                })() : ''}
                 ${item.priority === 'high' ? `<span class="tag tag-priority">重要</span>` : ''}
                 ${apps.map(a => `<span class="tag tag-app">${escapeHtml(a)}</span>`).join('')}
                 ${aiTags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('')}
@@ -1306,12 +1814,35 @@
               <div class="foot-right">
                 <button type="button" data-action="bookmark" data-id="${escapeHtml(id)}" class="action-btn${isBookmarked ? ' active' : ''}" title="收藏">${isBookmarked ? '★ 已收藏' : '☆ 收藏'}</button>
                 <button type="button" data-action="read" data-id="${escapeHtml(id)}" class="action-btn">${isRead ? '已讀' : '標記已讀'}</button>
+                <button type="button" data-action="copy" data-id="${escapeHtml(id)}" class="action-btn" title="複製純文字摘要供貼到 Teams 或週報">複製摘要</button>
                 <a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" class="source-link">官方原文 ↗</a>
               </div>
             </div>
           </article>
         `;
-      }).join('');
+      };
+
+      if (sortMode === 'latest') {
+        const groups = new Map();
+        filtered.forEach(item => {
+          const key = item.release_date || '近期';
+          if (!groups.has(key)) groups.set(key, []);
+          groups.get(key).push(item);
+        });
+        const html = [];
+        groups.forEach((items, dateKey) => {
+          html.push(`
+            <div class="date-group-head">
+              <span>${escapeHtml(formatShortDate(dateKey))}</span>
+              <span class="date-group-count">${items.length} 則</span>
+            </div>
+            ${items.map(renderArticle).join('')}
+          `);
+        });
+        container.innerHTML = html.join('');
+      } else {
+        container.innerHTML = filtered.map(renderArticle).join('');
+      }
     }
 
     async function init() {
@@ -1329,6 +1860,7 @@
 
         renderSourceList();
         renderTopicChips();
+        renderAppFilterBar();
         renderStaffPicks();
         render();
       } catch {
@@ -1344,10 +1876,13 @@
       activeSection = 'all';
       selectedSourceKey = '';
       selectedTag = '';
+      selectedApp = '';
+      activeRadar = '';
       document.getElementById('searchInput').value = '';
       syncControls();
       renderSourceList();
       renderTopicChips();
+      renderAppFilterBar();
       render();
     });
     document.getElementById('themeBtn').addEventListener('click', () => {
@@ -1375,6 +1910,12 @@
       if (!btn) return;
       activeSection = btn.dataset.section;
       selectedSourceKey = '';
+      // FAQ / 討論與未讀清單預設切到「最新時間軸」，方便追最新使用者問題
+      if (activeSection === 'faq' || activeSection === 'unread') {
+        sortMode = 'latest';
+      } else if (activeSection === 'all' || activeSection === 'copilot') {
+        sortMode = localStorage.getItem(SORT_KEY) || 'recommended';
+      }
       syncControls();
       renderSourceList();
       render();
@@ -1408,14 +1949,71 @@
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
+    document.getElementById('appFilterBar').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-app]');
+      if (!btn) return;
+      const val = btn.dataset.app;
+      selectedApp = selectedApp === val ? '' : val;
+      renderAppFilterBar();
+      render();
+    });
     document.getElementById('feedContext').addEventListener('click', e => {
       if (!e.target.closest('#clearFiltersBtn')) return;
       selectedSourceKey = '';
       selectedTag = '';
+      selectedApp = '';
+      activeRadar = '';
       document.getElementById('searchInput').value = '';
       renderSourceList();
       renderTopicChips();
+      renderAppFilterBar();
       render();
+    });
+    document.getElementById('markOldReadBtn').addEventListener('click', () => {
+      let marked = 0;
+      allItems.forEach(i => {
+        if (i.id && isOlderThanDays(i, RECENT_DAYS_LIMIT) && !readIds.has(i.id)) {
+          readIds.add(i.id);
+          marked += 1;
+        }
+      });
+      saveSet(READ_KEY, readIds);
+      render();
+      const btn = document.getElementById('markOldReadBtn');
+      const prev = btn.textContent;
+      btn.textContent = marked > 0 ? `已歸檔 ${marked} 則 ✓` : '無超過 14 天未讀';
+      setTimeout(() => { btn.textContent = '歸檔14天前'; }, 1800);
+    });
+    document.querySelector('.radar-list').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-radar]');
+      if (!btn) return;
+      const val = btn.dataset.radar;
+      activeRadar = activeRadar === val ? '' : val;
+      activeSection = 'all';
+      selectedSourceKey = '';
+      if (activeRadar === 'faqPending' || activeRadar === 'm365_7') {
+        sortMode = 'latest';
+      }
+      syncControls();
+      renderSourceList();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('copyBasketBtn').addEventListener('click', () => {
+      const items = allItems.filter(i => bookmarkIds.has(i.id));
+      if (items.length === 0) return;
+      const header = `【M365 Copilot 推廣週報素材】共 ${items.length} 則\n` + '─'.repeat(28) + '\n\n';
+      const body = items.map((it, idx) => `${idx + 1}. ${buildCopySummary(it)}`).join('\n\n' + '─'.repeat(28) + '\n\n');
+      const btn = document.getElementById('copyBasketBtn');
+      copyText(header + body)
+        .then(() => {
+          btn.textContent = `已複製 ${items.length} 則週報 ✓`;
+          setTimeout(() => { btn.textContent = '一鍵複製全部週報'; }, 1800);
+        })
+        .catch(() => {
+          btn.textContent = '複製失敗';
+          setTimeout(() => { btn.textContent = '一鍵複製全部週報'; }, 1800);
+        });
     });
     document.getElementById('timeline').addEventListener('click', e => {
       if (e.target.closest('a')) return;
@@ -1426,11 +2024,27 @@
         if (action === 'read') {
           readIds.has(id) ? readIds.delete(id) : readIds.add(id);
           saveSet(READ_KEY, readIds);
+          render();
         } else if (action === 'bookmark') {
           bookmarkIds.has(id) ? bookmarkIds.delete(id) : bookmarkIds.add(id);
           saveSet(BOOKMARK_KEY, bookmarkIds);
+          render();
+        } else if (action === 'verify') {
+          cycleVerifyState(id);
+          render();
+        } else if (action === 'copy') {
+          const item = allItems.find(x => x.id === id);
+          if (!item) return;
+          copyText(buildCopySummary(item))
+            .then(() => {
+              btn.textContent = '已複製 ✓';
+              setTimeout(() => { btn.textContent = '複製摘要'; }, 1600);
+            })
+            .catch(() => {
+              btn.textContent = '複製失敗';
+              setTimeout(() => { btn.textContent = '複製摘要'; }, 1600);
+            });
         }
-        render();
         return;
       }
       const head = e.target.closest('[data-action="toggle"]');

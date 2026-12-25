@@ -4,11 +4,11 @@
 
 ## 功能特色
 
-- **涵蓋四大廠商、11 個官方來源**（繁中來源會自動略過翻譯，節省 API 額度）。
+- **涵蓋四大廠商、13 個官方來源**（繁中來源會自動略過翻譯，節省 API 額度）。
 - **AI 繁中重點摘要**：透過 `GEMINI_API_KEY` 將英文條目整理為 `zh_title`、`zh_highlights`、`tags` 與 `priority`，聚焦「功能變化、企業應用價值、管理員/合規限制」。
 - **推廣窗口推薦排序**：預設「為你推薦」頁籤會依 **M365 Copilot 主場優先、辦公應用關鍵字（Teams / Outlook / Excel / Word / PPT / SharePoint / Cowork / Agents / Purview）、重要度與新近度** 綜合排序，並將純底層開發者細節往後排。
 - **Medium 風格三欄介面**（北歐「深海暖沙」深淺色雙主題）：
-  - 左欄：分區導覽（`全部情報` / `M365 Copilot` / `其他 AI 動態` / `未讀清單` / `已收藏`）與獨立捲動的追蹤來源清單。
+  - 左欄：分區導覽（`全部情報` / `M365 Copilot` / `FAQ / 討論` / `其他 AI 動態` / `未讀清單` / `已收藏`）與獨立捲動的追蹤來源清單。
   - 中欄：`為你推薦` / `最新時間軸` 雙頁籤，直接顯示完整中文摘要、應用標籤、可折疊英文原文與底部官方原文連結。
   - 右欄：**本週推廣精選**（Top 5）與「依應用與主題」快速篩選。
 - **容錯與增量更新**：單一來源失敗會保留上次成功資料；已翻譯條目不會重複呼叫 API。
@@ -22,6 +22,8 @@
 | Microsoft 365 Copilot | `Cowork What's New (zh-TW)` | `zh-TW`（免翻譯） | `changelog_html` |
 | Microsoft 365 Copilot | `M365 Roadmap (Copilot)` | `en`（會翻譯） | 官方 JSON API（僅篩選 Copilot） |
 | Microsoft 365 Copilot | `Copilot Blog (Tech Community)` | `en`（會翻譯） | `rss` |
+| Microsoft 365 Copilot | `Copilot FAQ / Discussions` | `en`（會翻譯） | `rss` |
+| Microsoft 365 Copilot | `Copilot Studio FAQ / Discussions` | `en`（會翻譯） | `rss` |
 | OpenAI | `Release Notes (zh-TW)` | `zh-TW`（免翻譯） | `openai_rn` |
 | OpenAI | `ChatGPT Release Notes` | `en`（會翻譯） | `changelog_html` |
 | Google (Gemini) | `Gemini App Release Notes (zh-TW)` | `zh-TW`（免翻譯） | `changelog_html` |

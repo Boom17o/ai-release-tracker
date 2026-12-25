@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 21:40",
-  "total_count": 209,
+  "updated_at": "2026-12-25 16:07",
+  "total_count": 342,
   "items": [
     {
       "vendor": "OpenAI",
@@ -656,6 +656,2219 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-25",
+      "category": "文章快訊",
+      "title": "Using Copilot and Edge for both work and personal life is too hard, especially on mobile",
+      "highlights": [
+        "I use Microsoft 365 Copilot and Edge every day for work. In practice it is so difficult to also use them for personal matters that I have ended up using another AI assistant and another browser for m..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/using-copilot-and-edge-for-both-work-and-personal-life-is-too-hard-especially-on/4583763",
+      "fetched_at": "2026-12-25",
+      "id": "423acf5b01b5",
+      "zh_title": "使用 Microsoft 365 Copilot 與 Edge 兼顧工作與個人生活遭遇困難",
+      "ai_summary": "用戶反映每日在工作中使用 Microsoft 365 Copilot 與 Edge，但在行動裝置上同時將其用於個人事務非常困難，導致最後轉向使用其他 AI 助理與瀏覽器。",
+      "zh_highlights": [
+        "用戶反映每日在工作中使用 Microsoft 365 Copilot 與 Edge，但在行動裝置上同時將其用於個人事務非常困難，導致最後轉向使用其他 AI 助理與瀏覽器。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot",
+        "Edge",
+        "行動裝置"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-25",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-25",
+      "category": "文章快訊",
+      "title": "Seeking Guidance: Microsoft Copilot Integration with Apache Superset via MCP",
+      "highlights": [
+        "Seeking Guidance: Microsoft Copilot Integration with Apache Superset via MCP Hi everyone, We are using Apache Superset 6.1.0 with PostgreSQL and ClickHouse datasets and exploring integration with M..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/seeking-guidance-microsoft-copilot-integration-with-apache-superset-via-mcp/4568043",
+      "fetched_at": "2026-12-25",
+      "id": "7b3af8161f11",
+      "zh_title": "尋求指導：透過 MCP 將 Microsoft Copilot 與 Apache Superset 整合",
+      "ai_summary": "開發團隊正使用 Apache Superset 搭配 PostgreSQL 與 ClickHouse 資料集，並探討如何透過 MCP 與 Microsoft Copilot 進行整合。",
+      "zh_highlights": [
+        "開發團隊正使用 Apache Superset 搭配 PostgreSQL 與 ClickHouse 資料集，並探討如何透過 MCP 與 Microsoft Copilot 進行整合。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot Studio",
+        "MCP",
+        "整合"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-25",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-25",
+      "category": "文章快訊",
+      "title": "Confidential messages in Copilot Studio",
+      "highlights": [
+        "Hello everyone, I have an agent built in Copilot Studio that uses SharePoint Lists as knowledge sources. When I access the \"Monitor\" section, I can view engagement metrics. Under \"User questions\",..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/confidential-messages-in-copilot-studio/4562137",
+      "fetched_at": "2026-12-25",
+      "id": "ad34e86e1df2",
+      "zh_title": "Copilot Studio 中的機密訊息與監控資料",
+      "ai_summary": "開發者在 Copilot Studio 中建立使用 SharePoint Lists 作為知識來源的 Agent，並在存取「監控」區段的「用戶問題」時注意到相關互動指標與內容。",
+      "zh_highlights": [
+        "開發者在 Copilot Studio 中建立使用 SharePoint Lists 作為知識來源的 Agent，並在存取「監控」區段的「用戶問題」時注意到相關互動指標與內容。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "中",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "Copilot Studio",
+        "SharePoint",
+        "機密訊息"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-25",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "GitHub Copilot App Modernization: How AI Agents Are Changing Legacy Application Upgrades",
+      "highlights": [
+        "Modernizing a legacy application sounds straightforward until you open the codebase. An application running on Java 8 might depend on outdated frameworks, unsupported libraries, hardcoded configuration values, and integrations nobody wants to touch.",
+        "Modernizing a legacy application sounds straightforward until you open the codebase. An application running on Java 8 might depend on outdated frameworks, unsupported libraries, hardcoded configura..."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/github-copilot-app-modernization-how-ai-agents-are-changing/m-p/4585208#M22312",
+      "fetched_at": "2026-12-24",
+      "id": "23d0e74d20c2",
+      "zh_title": "GitHub Copilot App Modernization：AI 代理如何改變傳統應用程式升級",
+      "zh_highlights": [
+        "現代化傳統應用程式聽起來很簡單，直到打開程式碼庫才發現困難。",
+        "執行於 Java 8 的應用程式可能依賴過時的框架、不受支援的程式庫、寫死配置的值以及沒人敢碰的整合。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Existing Conversations Fail to Accept New Messages, History Still Accessible",
+      "highlights": [
+        "Microsoft Copilot: Existing Conversations Cannot Accept New Messages I am requesting technical assistance with two existing Microsoft Copilot conversations that stopped accepting new messages on December 23, 2026.",
+        "Microsoft Copilot: Existing Conversations Cannot Accept New Messages I..."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/copilot-existing-conversations-fail-to-accept-new-messages/m-p/4584949#M22305",
+      "fetched_at": "2026-12-24",
+      "id": "853f7b31e7e3",
+      "zh_title": "Microsoft Copilot 現有對話無法接收新訊息但歷史記錄仍可存取",
+      "zh_highlights": [
+        "有使用者回報遇到技術問題，指稱有兩個現有的 Microsoft Copilot 對話自 2026 年 12 月 23 日起停止接受新訊息。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Code not showing for some users in the same tenant. Anyone else?",
+      "highlights": [
+        "Hi everyone! We're trying to enable Microsoft 365 Copilot Code for our team, but we're seeing inconsistent availability. One user (me) can access Code, while others cannot. We've already verified: Microsoft 365 Copilot licensing for the working user and affected users. Active Copilot Credits spending policy with Code enabled. Available credits.",
+        "Hi everyone! We're trying to enable Microsoft 365 Copilot Code for our team, but we're seeing inconsistent availability. One user (me) can access Code, while others cannot. We've already verified:..."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/copilot-code-not-showing-for-some-users-in-the-same-tenant/m-p/4584928#M22304",
+      "fetched_at": "2026-12-24",
+      "id": "775651f7556d",
+      "zh_title": "同一租戶內部分使用者無法顯示 Microsoft 365 Copilot Code 的問題回報",
+      "zh_highlights": [
+        "團隊嘗試啟用 Microsoft 365 Copilot Code 時發現可用性不一致的問題，部分使用者無法存取。",
+        "已驗證正常與受影響使用者的 Microsoft 365 Copilot 授權、已啟用 Code 的主動 Copilot Credits 支出政策以及可用點數。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Can Copilot access employee goals and performance data through an MCP server?",
+      "highlights": [
+        "I've been reading up on MCP servers and how they can connect external applications to Copilot agents, and I'm curious about the HR use case. Say we have employee goals, performance reviews, and feedb..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/can-copilot-access-employee-goals-and-performance-data-through-an-mcp-server/4583618",
+      "fetched_at": "2026-12-24",
+      "id": "86fa677f8a6f",
+      "zh_title": "探討透過 MCP 伺服器讓 Copilot 存取員工目標與績效資料的可行性",
+      "zh_highlights": [
+        "探討利用 MCP 伺服器將外部應用程式連接至 Copilot 代理程式的應用情境。",
+        "關注是否能將員工目標、績效考核與回饋等 HR 資料整合至 Copilot 中。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Declarative Agent – Unable to Read Images from SharePoint Knowledge Source",
+      "highlights": [
+        "Hi Everyone, We are experiencing an issue with an M365 Copilot Declarative Agent where it is no longer able to read or interpret images stored in SharePoint, which has been configured as a Knowledge..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/declarative-agent-%E2%80%93-unable-to-read-images-from-sharepoint-knowledge-source/4583604",
+      "fetched_at": "2026-12-24",
+      "id": "be9b02f31fba",
+      "zh_title": "宣告式代理程式發生無法讀取 SharePoint 知識庫中圖片的問題",
+      "zh_highlights": [
+        "回報 M365 Copilot 宣告式代理程式目前無法讀取或解析儲存在 SharePoint 中的圖片。",
+        "該 SharePoint 已被設定為知識來源但功能出現異常。"
+      ],
+      "tags": [
+        "注意/停用",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot renewal coming up? Start with your active users rate, and know what it leaves out",
+      "highlights": [
+        "If your Copilot renewal or 2027 budget is coming up, somebody is going to ask what you're getting for the licenses. I polled a room at one of my workshops in August: your CFO asks tomorrow what Copil..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-renewal-coming-up-start-with-your-active-users-rate-and-know-what-it-lea/4583438",
+      "fetched_at": "2026-12-24",
+      "id": "6b86271b6503",
+      "zh_title": "迎向 Copilot 授權續約：從活躍使用者比率切入並評估未涵蓋指標",
+      "zh_highlights": [
+        "針對 Copilot 續約或 2027 年預算規劃，建議從活躍使用者比率開始檢視。",
+        "協助企業回答財務長對於授權投資報酬率的質疑與盲點。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "A 30-day Copilot plan for January: leaders first, then one job, one win for each team",
+      "highlights": [
+        "People usually try Copilot, get a decent answer, and then a lot of them slide back to how they worked before. If you own the rollout, January is a good time to work on that. Everyone is coming back a..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/a-30-day-copilot-plan-for-january-leaders-first-then-one-job-one-win-for-each-te/4583437",
+      "fetched_at": "2026-12-24",
+      "id": "b23dd9486fb4",
+      "zh_title": "一月份 Copilot 30 天推廣計畫：由主管帶頭並落實各團隊單一職務實質成效",
+      "zh_highlights": [
+        "解決使用者試用後容易回到傳統工作模式的問題。",
+        "建議一月份推廣策略為先由領導者開始，並為每個團隊規劃一個職位與一項具體成功案例。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Beyond active user counts: How are you proving Copilot seat ROI heading into 2027 renewals?",
+      "highlights": [
+        "Heading into 2027 renewal cycles, a lot of IT and digital workplace teams we talk to are getting the same question from leadership: \"Are our Copilot seats actually paying off, and which departments a..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/beyond-active-user-counts-how-are-you-proving-copilot-seat-roi-heading-into-2027/4583311",
+      "fetched_at": "2026-12-24",
+      "id": "8856ddb7afbf",
+      "zh_title": "超越活躍使用者數量：探討如何迎向 2027 續約證明 Copilot 授權投資報酬率",
+      "zh_highlights": [
+        "面對 2027 年續約週期，IT 與數位工作團隊面臨高層對於授權實際效益的質疑。",
+        "探討如何證明各部門的 Copilot 座位是否真正帶來價值。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Prompt Lab not working in PowerPoint Mac",
+      "highlights": [
+        "Hello, Copilot Chat in PowerPoint 16.118 for macOS Golden Gate 27.2.1 won't let me to access prompts saved in Copilot Prompt Lab or save new ones: I can only do this from the Copilot app or Copilot..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-prompt-lab-not-working-in-powerpoint-mac/4583284",
+      "fetched_at": "2026-12-24",
+      "id": "fc2c764a1bed",
+      "zh_title": "PowerPoint Mac 版無法存取或儲存 Copilot Prompt Lab 提示詞",
+      "zh_highlights": [
+        "在 macOS 上的 PowerPoint 16.118 (Golden Gate 27.2.1) 無法存取或儲存 Copilot Prompt Lab 的提示詞。",
+        "目前受影響的使用者僅能從 Copilot App 或其他管道進行相關操作。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "One User. One Copilot. Multiple Entry Points. One Continuous Workflow.",
+      "highlights": [
+        "Can a collection of intelligent applications become a truly intelligent ecosystem? Microsoft’s continued development of Copilot represents an exciting opportunity to rethink how people interact with..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/one-user-one-copilot-multiple-entry-points-one-continuous-workflow-/4583027",
+      "fetched_at": "2026-12-24",
+      "id": "23bf06b9b5ac",
+      "zh_title": "單一使用者、單一 Copilot：多重切入點與連續工作流程探討",
+      "zh_highlights": [
+        "微軟持續發展 Copilot 生態系，探討如何將智慧型應用程式整合為真正智慧的生態系統。",
+        "重新思考使用者如何透過多重切入點與 Copilot 互動，以實現無縫的連續工作流程。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Lost in the Microsoft Jungle: A User's Expedition Through Microsoft 365 and Copilot",
+      "highlights": [
+        "A User’s Expedition Through the Digital Wilderness The expedition nobody signed up for In 1897, Salomon August Andrée set off for the North Pole in a balloon. He had a compass, supplies, a map and..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/lost-in-the-microsoft-jungle-a-users-expedition-through-microsoft-365-and-copilo/4582728",
+      "fetched_at": "2026-12-24",
+      "id": "853bbe79024f",
+      "zh_title": "使用者在 Microsoft 365 與 Copilot 數位叢林中的探索經驗分享",
+      "zh_highlights": [
+        "探討使用者在面對龐大且複雜的 Microsoft 365 與 Copilot 生態系統時的實際體驗與挑戰。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot skills intermittently unable to read reference files",
+      "highlights": [
+        "I have successfully created and used Copilot skills - both as skills themselves and embedded in declarative agents. However I am having lots of problems getting the skills to read and use reference f..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-skills-intermittently-unable-to-read-reference-files/4582553",
+      "fetched_at": "2026-12-24",
+      "id": "51c90ad8aa39",
+      "zh_title": "Copilot 技能偶發性無法讀取參考檔案的問題回報",
+      "zh_highlights": [
+        "使用者在獨立建立或嵌入宣告式代理程式 (declarative agents) 中的 Copilot 技能時遇到問題。",
+        "Copilot 技能在執行時出現間歇性無法讀取和使用參考檔案的情況。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Microsoft 365 Copilot Adds AI Provenance Markers to Office Documents",
+      "highlights": [
+        "Microsoft 365 Copilot now inserts AI provenance markers into Office files that it creates or modifies. However, the marker inserted into the XML metadata for Office files isn’t particularly reliable..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-365-copilot-adds-ai-provenance-markers-to-office-documents/4582295",
+      "fetched_at": "2026-12-24",
+      "id": "06cd1f54da1b",
+      "zh_title": "Microsoft 365 Copilot 在 Office 文件中新增 AI 來源標記",
+      "zh_highlights": [
+        "Microsoft 365 Copilot 現在會在其建立或修改的 Office 檔案中插入 AI 來源標記。",
+        "插入於 Office 檔案 XML 中繼資料內的標記目前在可靠性上仍有改善空間。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Dishwasher, water filter, garbage disposal: how one CRM training lead decides what help to build",
+      "highlights": [
+        "I recently talked with Molly Gallagher, Global CRM Training Lead at CooperSurgical. Her people are sales, customer service and field service reps in different countries, and a lot of them work from a..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/dishwasher-water-filter-garbage-disposal-how-one-crm-training-lead-decides-what-/4582106",
+      "fetched_at": "2026-12-24",
+      "id": "9d7840743c9e",
+      "zh_title": "如何評估與建置 Copilot 協助工具：CooperSurgical CRM 培訓賦能實踐",
+      "zh_highlights": [
+        "分享 CooperSurgical 全球 CRM 培訓主管 Molly Gallagher 如何爲銷售、客服與外勤人員規劃協作工具。"
+      ],
+      "tags": [],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "People skim long Copilot answers. Here is what I have been suggesting.",
+      "highlights": [
+        "How much of what Copilot writes do your users actually read? If they are like me, they skim it. Recently I asked Copilot to prep me for a client call. I got back a wall of text: talking points, sta..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/people-skim-long-copilot-answers-here-is-what-i-have-been-suggesting-/4582105",
+      "fetched_at": "2026-12-24",
+      "id": "4cc578e8e9ad",
+      "zh_title": "改唄 Copilot 長篇回視與讀取體驗的實用建議",
+      "zh_highlights": [
+        "鑽討用戶像為何容易正瞭或濫讀 Copilot 的長算回視文字。",
+        "提供如何優化提示語以產出更容易阅讀與實用的寢線或會議準備資訊。"
+      ],
+      "tags": [],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot declarative agent vs custom engine agent",
+      "highlights": [
+        "Hi, We are starting to work on a new project and planning to use MCP apps for UI widgets in copilot. For this requirement, please suggest if it is better to use copilot declarative agent or custom e..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-declarative-agent-vs-custom-engine-agent/4582082",
+      "fetched_at": "2026-12-24",
+      "id": "5ac502db4925",
+      "zh_title": "比較 Copilot declarative agent 與 custom engine agent 的應用場景",
+      "zh_highlights": [
+        "鎭討在鎲入 MCP apps 作為 UI widgets 時、該選擇背景代理還是自行引擎代理。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "How Consultants Can Use Copilot Cowork for Research and Client Deliverables",
+      "highlights": [
+        "Consulting work involves much more than providing expert advice. Consultants spend hours reviewing client documents, researching technologies, analyzing business requirements, preparing recommendatio..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/how-consultants-can-use-copilot-cowork-for-research-and-client-deliverables/4581984",
+      "fetched_at": "2026-12-24",
+      "id": "bd6fc3dcb6f6",
+      "zh_title": "哺喫類別類如何使用 Copilot Cowork 進行研究與亢出客戶交付物",
+      "zh_highlights": [
+        "探討顯問類頁如何利用 Copilot 寫開客戶文件、技術研究與商業需求分析。"
+      ],
+      "tags": [],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "50 Microsoft 365 Copilot Cowork Prompts That Can Save Hours Every Week",
+      "highlights": [
+        "A typical workweek involves far more than completing technical tasks. IT professionals spend hours chasing project updates, reviewing emails, preparing meetings, documenting decisions, coordinating t..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/50-microsoft-365-copilot-cowork-prompts-that-can-save-hours-every-week/4581974",
+      "fetched_at": "2026-12-24",
+      "id": "0b11ce68f8c0",
+      "zh_title": "50 倁適用於 IT 團隊的 Microsoft 365 Copilot Cowork 提示語支持",
+      "zh_highlights": [
+        "提供 50 倁實用的 M365 Copilot 提示語支效率化 IT 人員的工作流程。",
+        "長助简化項目迷度迷蹤、阅讀部麻部電邮與編寫會議紀錄等日常任務。"
+      ],
+      "tags": [],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Serious / major faults with MS account handling and can't even properly log OUT from this serives.",
+      "highlights": [
+        "Hello everyone! The phenomenon is as follows: I am using Mozilla Firefox on Windows 10 x64 operating system. I logged into MS Copilot via MS account. There is an offline user account on the mac..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/serious--major-faults-with-ms-account-handling-and-cant-even-properly-log-out-fr/4581901",
+      "fetched_at": "2026-12-24",
+      "id": "45fd09f9a344",
+      "zh_title": "MS Copilot 帳號登入與登出異常問題回報",
+      "zh_highlights": [
+        "使用者反映在 Windows 10 作業系統使用 Mozilla Firefox 登入 MS Copilot 後，遇到帳號處理嚴重錯誤且無法正常登出。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Microsoft Designer에서 PC와 휴대폰 모두 기존 프로젝트와 새 이미지가 표시되지 않습니다",
+      "highlights": [
+        "안녕하세요. 개인 Microsoft 계정으로 Microsoft Designer를 사용하고 있습니다. 현재 PC 웹 버전과 휴대폰 앱 모두에서 기존에 생성한 프로젝트와 이미지가 표시되지 않는 문제가 발생하고 있습니다. 새로 이미지를 생성해도 생성된 이미지가 목록에 나타나지 않습니다. PC 웹 버전에서는 다음 오류 메시지가 표시됩니다...."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-designer%EC%97%90%EC%84%9C-pc%EC%99%80-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EB%AA%A8%EB%91%90-%EA%B8%B0%EC%A1%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%99%80-%EC%83%88-%EC%9D%B4%EB%AF%B8%EC%A7%80%EA%B0%80-%ED%91%9C%EC%8B%9C%EB%90%98%EC%A7%80-%EC%95%8A%EC%8A%B5%EB%8B%88%EB%8B%A4/4581877",
+      "fetched_at": "2026-12-24",
+      "id": "ede26591d140",
+      "zh_title": "Microsoft Designer 無法顯示歷史專案與新生成圖片",
+      "zh_highlights": [
+        "個人 Microsoft 帳號使用者回報在 PC 網頁版與手機 App 中，皆無法顯示既有專案與圖片。",
+        "新生成的圖片不會出現在列表中，且 PC 網頁版出現錯誤訊息。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot - picture generation - somethin went wrong",
+      "highlights": [
+        "For several days now, image generation in Copilot has not been working. I have a premium subscription, which provides expanded image-creation capabilities within Copilot. I contacted support, and the..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot---picture-generation---somethin-went-wrong/4581840",
+      "fetched_at": "2026-12-24",
+      "id": "43495efb2018",
+      "zh_title": "Copilot 進階訂閱之圖片生成功能故障",
+      "zh_highlights": [
+        "具備進階訂閱的使用者反映，Copilot 的圖片生成功能連續多日無法正常運作並顯示錯誤。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "As a paying Microsoft 365 Family subscriber, I am tired of being treated as a marketing target instead of a customer. I have already chosen and paid for the subscription that meets my needs. Yet Mic...",
+      "highlights": [
+        "Upgrade As a paying Microsoft 365 Family subscriber, I am tired of being treated as a marketing target instead of a customer. I have already chosen and paid for the subscription that meets my needs. Yet Mic... VladiFili Iron Contributor Dec 14 2026 Microsoft Copilot 50 50 views 0 0 kudos 0 0 replies"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/upgrade/4581820",
+      "fetched_at": "2026-12-24",
+      "id": "f35798cb3ec8",
+      "zh_title": "Microsoft 365 Family 付費訂閱者對行銷推播的意見反應",
+      "zh_highlights": [
+        "Microsoft 365 Family 付費訂閱者反映不滿在產品中接收過多行銷推播內容。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Image generator",
+      "highlights": [
+        "Microsoft Copilot image generation repeatedly failing across Windows app, mobile app and web browser I'm experiencing an ongoing problem with Microsoft Copilot's image generation functionality, whic..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/image-generator/4581673",
+      "fetched_at": "2026-12-24",
+      "id": "867b0e53c8bb",
+      "zh_title": "Microsoft Copilot 圖片生成功能持續失敗",
+      "zh_highlights": [
+        "使用者回報 Microsoft Copilot 的圖片生成功能在 Windows 應用程式、行動版 App 及網頁瀏覽器中持續失敗。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Data \"consumption\" Copilot 365",
+      "highlights": [
+        "OK I am subscribing to Copilot 365 and see that my data consumption is still 23 used - why is it not moving? It's been 37 left out of 60 for several weeks - after I did some designs! Could someon..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/data-consumption-copilot-365/4581670",
+      "fetched_at": "2026-12-24",
+      "id": "292363596091",
+      "zh_title": "Microsoft 365 Copilot 資料用量與額度計算問題討論",
+      "zh_highlights": [
+        "用戶反映訂閱 Microsoft 365 Copilot 後，資料用量計數在設計後停滯未更新。",
+        "探討 Copilot 額度消耗與計算機制異常的常見狀況。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Image Generation Fails – StatusCode 0 / PollStatus Failed",
+      "highlights": [
+        "I have an active Microsoft 365 Premium subscription, but image generatio..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-copilot-image-generation-fails-%E2%80%93-statuscode-0--pollstatus-failed/4581644",
+      "fetched_at": "2026-12-24",
+      "id": "b245204541df",
+      "zh_title": "Microsoft Copilot 影像生成失敗與狀態碼錯誤問題",
+      "zh_highlights": [
+        "持有 Microsoft 365 Premium 訂閱的用戶回報影像生成功能失效。",
+        "發生 StatusCode 0 與 PollStatus Failed 等錯誤狀況。"
+      ],
+      "tags": [
+        "功能更新",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Library images not loading anymore",
+      "highlights": [
+        "Hello, I am experiencing issuse with Microsoft Copilot and would like to know if anyone else has seen this and/or can help. Since yesterday, all of my previously created Copilot images have stopped..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-library-images-not-loading-anymore/4581634",
+      "fetched_at": "2026-12-24",
+      "id": "1e05b1701fbc",
+      "zh_title": "Microsoft Copilot 圖庫先前建立的圖片無法正常載入",
+      "zh_highlights": [
+        "用戶回報在 Microsoft Copilot 中所有先前建立的圖片突然停止載入。",
+        "反映 Copilot 圖庫影像讀取異常的技術問題。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Library images no longer load, image generation failing (Support Case #7113136311)",
+      "highlights": [
+        "Hello everyone, I am posting here because I have already contacted Microsoft Support (Case Number: 7113136311), but the issue remains unresolved and I am hoping that other users or Microsoft staff m..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-library-images-no-longer-load-image-generation-failing-support-case-7113/4581615",
+      "fetched_at": "2026-12-24",
+      "id": "0c41e57ac9aa",
+      "zh_title": "Copilot 圖庫圖片無法載入與影像生成失敗支援案例",
+      "zh_highlights": [
+        "用戶針對影像生成失敗與圖庫圖片無法載入的問題回報微軟支援（Case Number: 7113136311）。",
+        "目前該技術問題仍在尋求進一步的解決方案與客服協助。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Cannot Send Messages – Same Error Across Three Microsoft Accounts",
+      "highlights": [
+        "Hello Microsoft Community, I am experiencing a persistent issue with Microsoft Copilot. I cannot send any messages through either the Microsoft Copilot Windows application or the official Copilot..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-copilot-cannot-send-messages-%E2%80%93-same-error-across-three-microsoft-accou/4581572",
+      "fetched_at": "2026-12-24",
+      "id": "1d1e0b15e54f",
+      "zh_title": "Microsoft Copilot Windows 應用程式無法發送訊息異常",
+      "zh_highlights": [
+        "用戶回報在多個微軟帳號下，透過 Microsoft Copilot Windows 應用程式與官方管道皆無法發送訊息。",
+        "反映 Copilot 核心通訊功能出現持續性的錯誤異常。"
+      ],
+      "tags": [
+        "功能更新",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot lag context so much",
+      "highlights": [
+        "My question: tv serie presumed innocent from 2024, just answer quest with yes or no. Do we agree before I ask the question? Copilot answer: Yes. My question: did rusty kill carolyn? Copilot an..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-lag-context-so-much/4581526",
+      "fetched_at": "2026-12-24",
+      "id": "de460c7acf00",
+      "zh_title": "探討 Copilot 在處理長篇上下文對話與情境時的延遲與記憶問題",
+      "zh_highlights": [
+        "使用者分享了詢問關於 2024 年電視劇劇情時，Copilot 在上下文對話與回答準確度上的實際互動案例。",
+        "反映出 AI 模型在連續追問與特定情境記憶上可能發生的理解落差與限制。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "90,000 agents built, 30,000 never used: what a rained-out expo hall taught me",
+      "highlights": [
+        "On day 2 of Microsoft Ignite, water came through the ceiling of the expo hall at Moscone South, and the hall closed for the rest of the day. Thousands of people spilled into the hallways and lobbie..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/90000-agents-built-30000-never-used-what-a-rained-out-expo-hall-taught-me/4581486",
+      "fetched_at": "2026-12-24",
+      "id": "2899ff686bf6",
+      "zh_title": "從 Microsoft Ignite 展場意外反思企業內部建立的大量 Agent 實際使用率",
+      "zh_highlights": [
+        "探討企業內部建置高達 90,000 個 Agents 卻有 30,000 個從未被使用的現象與管理省思。",
+        "突顯企業在推廣 AI 工具與 Agent 時，如何維持實際採用率與業務價值的重要性。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Leadership uses Claude, everyone else has Copilot. How do you keep the work consistent?",
+      "highlights": [
+        "I'm seeing this more and more. The CEO uses Claude every day and isn't switching. Most of the company has Microsoft 365 Copilot for enterprise data protection and consistency. The first instinct is..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/leadership-uses-claude-everyone-else-has-copilot-how-do-you-keep-the-work-consis/4581483",
+      "fetched_at": "2026-12-24",
+      "id": "4f81c61d2d09",
+      "zh_title": "高階主管使用 Claude 而多數員工使用 M365 Copilot 的一致性挑戰",
+      "zh_highlights": [
+        "探討當高層習慣使用 Claude 等外部工具，而基層員工使用 M365 Copilot 以確保企業資料保護時，如何維持工作協作的一致性。",
+        "點出企業在推動 AI 標準化與兼顧不同高階主管偏好時面臨的實際管理難題。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Can CoPilot read excel files saved in shared locations??",
+      "highlights": [
+        "Hi - I'm reasonably new to CoPilot but it has the potential to be a real game changer for us. I have a M365 premium account and each day I take 2 excel files that are saved in different locations (on..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/can-copilot-read-excel-files-saved-in-shared-locations/4581318",
+      "fetched_at": "2026-12-24",
+      "id": "a12792e43f81",
+      "zh_title": "詢問 Copilot 是否能讀取儲存在不同共享位置的 Excel 檔案",
+      "zh_highlights": [
+        "新使用者探討如何透過持有 M365 Premium 帳號的 Copilot 來讀取並處理儲存在不同共用位置的兩份 Excel 檔案。",
+        "反映企業日常工作中跨資料夾檔案存取與 AI 協作的實際應用需求。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Scheduled Tasks cant access Work IQ",
+      "highlights": [
+        "Hi everyone, today I tried to set up some scheduled Tasks in the Copilot Web App. My Tasks require Access to my work data which works in a normal Chat Window. However all scheduled Tasks cannot acce..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/scheduled-tasks-cant-access-work-iq/4580897",
+      "fetched_at": "2026-12-24",
+      "id": "ad2493f9e88b",
+      "zh_title": "Copilot Web App 排程任務無法存取 Work IQ 資料的限制",
+      "zh_highlights": [
+        "反映在 Copilot Web App 中設定排程任務時，無法如一般對話視窗一樣存取工作資料（Work IQ）。",
+        "指出目前自動化排程功能在企業工作資料整合上的權限與技術限制。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Doesn't Always Need to Be a Chatbot",
+      "highlights": [
+        "One of the simplest improvements Microsoft could make to Copilot, particularly in Outlook, is a one-click Auto Rewrite button. Most of the time, when I'm writing an email, I don't want to start a co..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-doesnt-always-need-to-be-a-chatbot/4580619",
+      "fetched_at": "2026-12-24",
+      "id": "336fa0e849e0",
+      "zh_title": "探討 Copilot 在 Outlook 中的一鍵自動改寫應用與互動優化",
+      "zh_highlights": [
+        "文章建議微軟可在 Outlook 中加入一鍵 Auto Rewrite 按鈕，提升郵件撰寫效率。",
+        "使用者在撰寫日常郵件時，多數時候不需要啟動完整的聊天機器人介面。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Agent Researcher: Critique and Model Council (retired via MC1515927)",
+      "highlights": [
+        "Critique and Model Council are no longer available in the Researcher model picker. According to Message Center post MC1515927, both preview experiences were retired between late October and mid-Nov..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-copilot-agent-researcher-critique-and-model-council-retired-via-mc1515/4580525",
+      "fetched_at": "2026-12-24",
+      "id": "7c909f95d521",
+      "zh_title": "Microsoft Copilot Agent Researcher 移除 Critique 與 Model Council 功能",
+      "zh_highlights": [
+        "Critique 與 Model Council 已從 Researcher 模型選擇器中移除。",
+        "根據 Message Center 公告 MC1515927，這兩項預覽體驗已在 10 月下旬至 11 月中旬期間退場。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "European-based AI alternatives?",
+      "highlights": [
+        "Hi everyone! I've used Copilot before, and I'm looking for similar AI tools where the inference is based in Europe and doesn't go to USA. I've seen a lot of people mention Mistral online, but maybe..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/european-based-ai-alternatives/4580328",
+      "fetched_at": "2026-12-24",
+      "id": "7c9897f0324b",
+      "zh_title": "尋找以歐洲為基礎且推論資料不出境美國的 AI 替代方案討論",
+      "zh_highlights": [
+        "使用者尋找推論過程基於歐洲、資料不傳輸至美國的類似 AI 工具。",
+        "社群討論中常被提及的歐洲替代方案包含 Mistral。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "A solution to Merge 2 Excels in one workbook.",
+      "highlights": [
+        "A solution to Merge 2 Excels in one workbook. I have a flow that exports 2 paginated reports to sharePoint, now I want another flow to merge the 2 files into one workbook. The only way I have current..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/a-solution-to-merge-2-excels-in-one-workbook-/4580186",
+      "fetched_at": "2026-12-24",
+      "id": "fddf644a602c",
+      "zh_title": "解決方案探討：如何將 SharePoint 上的兩個 Excel 報表合併為單一活頁簿",
+      "zh_highlights": [
+        "討論如何透過自動化流程，將匯出至 SharePoint 的兩個分頁報表檔案合併為一個 Excel 活頁簿。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Please give us closure on the old copilot until december 31st 2026.",
+      "highlights": [
+        "We need closure to finish our work. Seriously. please give us a legacy toggle or make the new Copilot less restrictive on daily limits to finish work we can't do in the new one. Reason 1: Loss of cha..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/please-give-us-closure-on-the-old-copilot-until-december-31st-2026-/4580094",
+      "fetched_at": "2026-12-24",
+      "id": "b49032a73871",
+      "zh_title": "關於舊版 Copilot 停用期限與日常使用限制的社群討論與訴求",
+      "zh_highlights": [
+        "使用者反映新版 Copilot 的日常使用限制過於嚴格，導致無法完成部分舊版能執行的工作。",
+        "社群呼籲能提供傳統切換開關或給予更明確的舊版過渡期至 2026 年 12 月 31 日。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Additional identities under CP Desktop Change Account Menu",
+      "highlights": [
+        "We are seeing users presented with additional identities under the Copilot Desktop \"Change Account\" menu. Initial investigation shows a strong correlation with Exchange delegation permissions: Use..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/additional-identities-under-cp-desktop-change-account-menu/4580086",
+      "fetched_at": "2026-12-24",
+      "id": "f22fe6634009",
+      "zh_title": "Copilot Desktop 帳號選單出現額外身分與 Exchange 委派權限之關聯",
+      "zh_highlights": [
+        "使用者在 Copilot Desktop 的 Change Account 選單中發現顯示了額外的身分。",
+        "初步調查顯示，這與 Exchange 委派權限的使用有強烈的關聯性。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "restrictions on age",
+      "highlights": [
+        "I need help with Microsoft Copilot on my personal Microsoft account. When I try to use the AI chat feature, I get the following error message: \"Copilot Chat isn't available for your age group. You ca..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/restrictions-on-age/4579982",
+      "fetched_at": "2026-12-24",
+      "id": "ee476e03be3a",
+      "zh_title": "個人 Microsoft 帳號使用 Copilot Chat 遭遇年齡限制錯誤訊息",
+      "zh_highlights": [
+        "使用個人 Microsoft 帳號的 AI 聊天功能時，出現了 Copilot Chat isn't available for your age group 的錯誤訊息。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Letting Copilot Cowork fill a web form in Edge: what I learned from one test",
+      "highlights": [
+        "I tested Copilot Cowork on a browser task a few weeks ago, and the details might help anyone deciding whether to turn this on. The task was a Microsoft Forms license change request, filled in from..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/letting-copilot-cowork-fill-a-web-form-in-edge-what-i-learned-from-one-test/4579948",
+      "fetched_at": "2026-12-24",
+      "id": "21adb6189f80",
+      "zh_title": "測試 Edge 瀏覽器中 Copilot Cowork 填寫網頁表單的實際運作經驗",
+      "zh_highlights": [
+        "測試了 Copilot Cowork 執行瀏覽器任務的表現，相關細節有助於評估是否啟用此功能。",
+        "實際測試情境為填寫 Microsoft Forms 授權變更請求。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "One-word check-ins: what ten companies said about their Copilot rollouts at Ignite",
+      "highlights": [
+        "At Microsoft Ignite I hosted a table talk with ten people from ten different companies, all in the middle of Copilot rollouts. Before anyone said a word, I asked each of them for one word to describe..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/one-word-check-ins-what-ten-companies-said-about-their-copilot-rollouts-at-ignit/4579947",
+      "fetched_at": "2026-12-24",
+      "id": "bbbfaaeefb7f",
+      "zh_title": "微軟 Ignite 大會十家企業分享 Copilot 部署經驗的單字總結",
+      "zh_highlights": [
+        "在 Microsoft Ignite 大會中主持了一場圓桌討論，邀請十家正處於 Copilot 部署階段的企業代表分享心得。",
+        "要求每位代表用一個單字來描述其 Copilot 推廣經驗。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "@ mention no longer shows my agent in Microsoft 365 Copilot chat (worked last week)",
+      "highlights": [
+        "I've published an agent, added it to my Copilot (it shows in the Agents list and Agent Store), and I can open it and query it without any problem. The only thing that doesn't work is the @ mention...."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/-mention-no-longer-shows-my-agent-in-microsoft-365-copilot-chat-worked-last-week/4579936",
+      "fetched_at": "2026-12-24",
+      "id": "e31b284af410",
+      "zh_title": "已發布並加入清單的 Agent 在 Microsoft 365 Copilot 聊天中無法以 @ 提及",
+      "zh_highlights": [
+        "已發布的 Agent 雖然會顯示在 Agents 清單與 Agent Store 中，且可正常開啟與查詢。",
+        "但目前遇到了無法透過 @ mention 叫用的異常狀況。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio agent intermittently announces SharePoint MCP file writes but never invokes the tool",
+      "highlights": [
+        "Hi everyone, I'm investigating an intermittent issue with a Copilot Studio agent using the SharePoint MCP (Preview) server, and I'm curious whether others have encountered similar behavior or whethe..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-intermittently-announces-sharepoint-mcp-file-writes-but-nev/4581152",
+      "fetched_at": "2026-12-24",
+      "id": "f49cd04d221b",
+      "zh_title": "調查 Copilot Studio agent 間歇性宣告 SharePoint MCP 檔案寫入卻未呼叫工具的問題",
+      "zh_highlights": [
+        "正在調查使用 SharePoint MCP (Preview) server 的 Copilot Studio agent 的間歇性異常行為。",
+        "確認 agent 是否有宣告寫入動作但實際上未執行工具。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Responses - How to not let users view the source documents",
+      "highlights": [
+        "Hello, How do you not let users view the source documents? On Copilot, is there any option to not display the source document the response was pulled from? Thanks in advance."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-responses---how-to-not-let-users-view-the-source-documents/4570319",
+      "fetched_at": "2026-12-24",
+      "id": "241c2ce98c52",
+      "zh_title": "如何在 Copilot 回應中隱藏來源文件顯示",
+      "zh_highlights": [
+        "有使用者揕詢在 Copilot 回應中是否有選項可以不項示被拉出的來源文件。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio custom MCP connector: server-verifiable identity of the calling agent?",
+      "highlights": [
+        "I am evaluating a Copilot Studio agent calling a custom MCP connector with delegated Entra authentication and client federation. The private pilot uses a synthetic catalogue. In my published PALO Fra..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-custom-mcp-connector-server-verifiable-identity-of-the-calling-ag/4568578",
+      "fetched_at": "2026-12-24",
+      "id": "92462df0ccee",
+      "zh_title": "Copilot Studio 自訂 MCP 連接器的使用者身分驗證",
+      "zh_highlights": [
+        "評估使用叔定 Entra 身分驗證與客戶聯盟的 Copilot Studio 出嗎自訂 MCP 連接器。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "GitHub Copilot Harness + Work IQ + Business Data",
+      "highlights": [
+        "Hello, I have been trying to use the latest Work IQ MCP from an agent build using Copilot Studio (GHCP Harness). The MCP is able to answer questions to provide details about a dataverse record when..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/github-copilot-harness--work-iq--business-data/4568424",
+      "fetched_at": "2026-12-24",
+      "id": "32a71c0a521a",
+      "zh_title": "GitHub Copilot Harness 支援 Work IQ 與業務資料",
+      "zh_highlights": [
+        "測試使用來自 Copilot Studio 建置代理的最新 Work IQ MCP 以回答 Dataverse 記錄細節。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Seeking Guidance: Microsoft Copilot Integration with Apache Superset via MCP",
+      "highlights": [
+        "Hi everyone, We are using Apache Superset 6.1.0 with PostgreSQL and ClickHouse datasets and exploring integration with Microsoft Copilot through Superset's MCP server. Our objective is to allow use...",
+        "Seeking Guidance: Microsoft Copilot Integration with Apache Superset via MCP Hi everyone, We are using Apache Superset 6.1.0 with PostgreSQL and ClickHouse datasets and exploring integration with M..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/seeking-guidance-microsoft-copilot-integration-with-apache-superset-via-mcp/4568050",
+      "fetched_at": "2026-12-24",
+      "id": "df22190a02ea",
+      "zh_title": "探索透過 MCP 將 Microsoft Copilot 與 Apache Superset 連接",
+      "zh_highlights": [
+        "在使用 PostgreSQL 與 ClickHouse 數撘集的 Apache Superset 6.1.0 中探索 MCP 伺服器集成。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "MCP action approvals after expiry: review and replay tests from a Copilot Studio pilot",
+      "highlights": [
+        "I am testing an approval and recovery pattern for a Copilot Studio agent calling a custom MCP endpoint on Azure. I would appreciate feedback on the failure cases to add before qualifying the approved..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/mcp-action-approvals-after-expiry-review-and-replay-tests-from-a-copilot-studio-/4567917",
+      "fetched_at": "2026-12-24",
+      "id": "e087684bdd99",
+      "zh_title": "Copilot Studio 自訂 MCP 端點的測試與核准審查模式",
+      "zh_highlights": [
+        "測試 Copilot Studio 出嗎輔助呼叫 Azure 上自訂 MCP 端點的樺讞與恢復模式。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "STAR: A Simple Way to Choose the Right Microsoft Copilot Studio Architecture",
+      "highlights": [
+        "STAR: A Simple Way to Choose the Right Microsoft Copilot Studio Architecture One of the biggest challenges when building AI agents isn't creating the agent itself. It's choosing the right archite..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/star-a-simple-way-to-choose-the-right-microsoft-copilot-studio-architecture/4567350",
+      "fetched_at": "2026-12-24",
+      "id": "7283243294d8",
+      "zh_title": "運用 STAR 架構方法論，輕鬆選擇正確的 Microsoft Copilot Studio 架構",
+      "zh_highlights": [
+        "探討建置 AI 代理程式時常面臨的架構選擇挑戰。",
+        "提供簡單實用的 STAR 方法，協助團隊選出最合適的 Copilot Studio 架構。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Understand the Copilot Studio app-building harness",
+      "highlights": [
+        "The first important distinction is that building an app is different from building a conversational agent. An app provides an interactive user interface. An agent reasons about a request and may use..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/understand-the-copilot-studio-app-building-harness/4567232",
+      "fetched_at": "2026-12-24",
+      "id": "75ace0c2f48b",
+      "zh_title": "深入理解 Microsoft Copilot Studio 的應用程式建置機制與差異",
+      "zh_highlights": [
+        "釐清建置互動式使用者介面的應用程式與建置對話式代理程式的不同。",
+        "協助開發者掌握代理程式處理請求與推理的核心運作方式。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio agent behaves differently in Teams and the test pane",
+      "highlights": [
+        "Hello, We have built a topic-based agent in Microsoft Copilot Studio that uses SharePoint as a knowledge source and is published to Microsoft Teams. We are seeing the following behavior: The agen..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-behaves-differently-in-teams-and-the-test-pane/4566763",
+      "fetched_at": "2026-12-24",
+      "id": "63287df955ff",
+      "zh_title": "探討 Copilot Studio 代理程式在 Teams 與測試窗格中行為差異",
+      "zh_highlights": [
+        "針對使用 SharePoint 作為知識來源並發布至 Microsoft Teams 的主題式代理程式進行行為分析。",
+        "探討代理程式在不同執行環境（Teams 與測試面板）中可能出現的表現落差。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Help building an Agent Flow to access specific folders in Sharepoint",
+      "highlights": [
+        "Hi all, I am building an agent that needs to access specific subfolders (based on folder identifier) and then analyse this folder against the instructions for the agent. The planned flow is:..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/help-building-an-agent-flow-to-access-specific-folders-in-sharepoint/4564436",
+      "fetched_at": "2026-12-24",
+      "id": "636d4d18ee91",
+      "zh_title": "建立 Agent Flow 以存取 SharePoint 特定資料夾的實務指引",
+      "zh_highlights": [
+        "說明如何建置代理程式流程，使其能夠根據資料夾識別碼存取 SharePoint 的特定子資料夾。",
+        "協助開發者依照代理程式指令對特定資料夾內容進行分析。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "CoPilot's OCR interfering with its functioning",
+      "highlights": [
+        "I've asked CoPilot to create a research database in an.xlsx file, by extracting data from.pdf files that I have uploaded. It's working very hard and willingly, but is being frustrated because it..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilots-ocr-interfering-with-its-functioning/4563851",
+      "fetched_at": "2026-12-24",
+      "id": "d51d2d1769e4",
+      "zh_title": "探討 Copilot 的 OCR 光學字元辨識功能對資料處理作業的影響",
+      "zh_highlights": [
+        "探討使用者從上傳的 PDF 檔案中擷取資料以建立 Excel 研究資料庫時遭遇的 OCR 限制。",
+        "點出光學字元辨識在處理特定文件任務時可能對代理程式運作造成的幹擾。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Credits usage for Copilot Studio Workflow with agents",
+      "highlights": [
+        "If I add an agent(for research and analyze from the JSON provided) in Copilot studio recurring workflow, whose and which credits will be used whenever it runs? Hi Team, I have a question regarding..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/credits-usage-for-copilot-studio-workflow-with-agents/4562202",
+      "fetched_at": "2026-12-24",
+      "id": "4fc18c12f7de",
+      "zh_title": "Copilot Studio 定期工作流程中結合 agent 的點數消耗機制",
+      "zh_highlights": [
+        "探討在 Copilot Studio 的定期工作流程中加入 agent（用於根據提供的 JSON 進行研究與分析）時，每次執行會消耗誰的點數以及哪種點數。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Agent Credit Limits and Alerts - Copilot Studio",
+      "highlights": [
+        "Hi everyone, We're evaluating the use of Agent Credit Limits and alert notifications in the Power Platform Admin Center as a way to control unexpected Copilot Credit consumption. Recently, we had a..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/agent-credit-limits-and-alerts---copilot-studio/4562167",
+      "fetched_at": "2026-12-24",
+      "id": "a1985419a58d",
+      "zh_title": "評估 Copilot Studio 的 Agent Credit 限制與警示通知",
+      "zh_highlights": [
+        "企業正評估在 Power Platform Admin Center 中使用 Agent Credit 限制與警示通知，作為控制非預期 Copilot 點數消耗的方法。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Confidential messages in Copilot Studio",
+      "highlights": [
+        "Hello everyone, I have an agent built in Copilot Studio that uses SharePoint Lists as knowledge sources. When I access the \"Monitor\" section, I can view the engagement metrics. Under \"User question...",
+        "Hello everyone, I have an agent built in Copilot Studio that uses SharePoint Lists as knowledge sources. When I access the \"Monitor\" section, I can view engagement metrics. Under \"User questions\",..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/confidential-messages-in-copilot-studio/4562139",
+      "fetched_at": "2026-12-24",
+      "id": "0cd95a8e970c",
+      "zh_title": "Copilot Studio 中的機密訊息與監控指標處理",
+      "zh_highlights": [
+        "探討使用 SharePoint Lists 作為知識來源的 Copilot Studio agent，在「Monitor」區塊檢視參與度指標與「User questions」時的機密訊息相關處理。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio Agent Tool Not Detecting File Input from Power Automate Flow",
+      "highlights": [
+        "Hi everyone, I'm facing an issue with Copilot Studio and Power Automate Agent Flows. I created a flow using \"When an agent calls the workflow\" with the following inputs: RequestPayload (Text) At..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-tool-not-detecting-file-input-from-power-automate-flow/4561962",
+      "fetched_at": "2026-12-24",
+      "id": "72e028032280",
+      "zh_title": "Copilot Studio Agent 工具無法偵測來自 Power Automate Flow 的檔案輸入",
+      "zh_highlights": [
+        "反映使用 Copilot Studio 與 Power Automate Agent Flows 時，建立包含特定輸入的流程所遇到的檔案輸入偵測問題。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Using Dynamics 365 ERP MCP Server from a Standalone Copilot Studio Environment",
+      "highlights": [
+        "We have a Copilot Studio environment that is not connected to Dataverse and is not linked to any Dynamics 365 Finance & Operations environment. We would like to use the Dynamics 365 ERP MCP Server fr..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/using-dynamics-365-erp-mcp-server-from-a-standalone-copilot-studio-environment/4560805",
+      "fetched_at": "2026-12-24",
+      "id": "c383a2898ea5",
+      "zh_title": "從獨立的 Copilot Studio 環境使用 Dynamics 365 ERP MCP Server",
+      "zh_highlights": [
+        "探討如何在未連線至 Dataverse 且未連結 Dynamics 365 Finance & Operations 環境的獨立 Copilot Studio 環境中，使用 Dynamics 365 ERP MCP Server。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Adaptive Card rendering issue in MS Teams",
+      "highlights": [
+        "Agent tries to recreate the topic adaptive card intead of routing it. As a result it gives JSON output. This happens when agent is used on MS teams."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/adaptive-card-rendering-issue-in-ms-teams/4560650",
+      "fetched_at": "2026-12-24",
+      "id": "5f5aebd0ff18",
+      "zh_title": "MS Teams 中的 Adaptive Card 呈現異常與 JSON 輸出問題",
+      "zh_highlights": [
+        "Agent 在 MS Teams 中使用時，會嘗試重新建立 topic adaptive card 而非進行路由。",
+        "此異常會導致 Agent 直接輸出 JSON 格式的內容。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Best practice for Copilot Studio agents and SharePoint libraries with unique permissions?",
+      "highlights": [
+        "We recently ran into an issue where a Copilot Studio agent was unable to retrieve content from SharePoint libraries that have unique permissions and nested folder structures. Users with elevated perm..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/best-practice-for-copilot-studio-agents-and-sharepoint-libraries-with-unique-per/4560469",
+      "fetched_at": "2026-12-24",
+      "id": "730ea9c1ae34",
+      "zh_title": "具備獨特權限與巢狀資料夾的 SharePoint 圖書館最佳實務",
+      "zh_highlights": [
+        "Copilot Studio agent 在存取具備獨特權限和巢狀資料夾結構的 SharePoint 圖書館時可能會遇到無法檢索內容的問題。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Work IQ (Preview) in Copilot Studio not retrieving recent Teams/Outlook information",
+      "highlights": [
+        "Hi All, We are building a POC in Copilot Studio where an agent tracks project information from Planner, Teams chats, and Outlook emails. We are using Work IQ (Preview) to retrieve information relat..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/work-iq-preview-in-copilot-studio-not-retrieving-recent-teamsoutlook-information/4559536",
+      "fetched_at": "2026-12-24",
+      "id": "aa27de889a73",
+      "zh_title": "Copilot Studio 中的 Work IQ (Preview) 無法檢索近期資訊",
+      "zh_highlights": [
+        "在建置追蹤 Planner、Teams 對話與 Outlook 電郵的 POC 時，發現 Work IQ (Preview) 未能如預期檢索相關資訊。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Issue on Copilot studio Credit Consumption",
+      "highlights": [
+        "Hello Community, We are currently using a Copilot Studio license (€10/month plan) and have encountered an issue when using our agent. Although our organization still has a significant number of Cop..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/issue-on-copilot-studio-credit-consumption/4559167",
+      "fetched_at": "2026-12-24",
+      "id": "3f7be7762aed",
+      "zh_title": "Copilot Studio 點數消耗異常問題回報",
+      "zh_highlights": [
+        "在使用 (€10/month plan) 授權方案與 agent 時，即使組織仍有大量剩餘點數，仍遇到了點數消耗相關的問題。"
+      ],
+      "tags": [
+        "價格變動"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Adding a shared connected-agent bot to a solution pulls in all parent bots, no way to exclude?",
+      "highlights": [
+        "I'm trying to add a single Copilot Studio bot to a solution, and it's pulling in every other bot that references it as a connected agent with no prompt and no way to include just the one bot. Rep..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/adding-a-shared-connected-agent-bot-to-a-solution-pulls-in-all-parent-bots-no-wa/4558448",
+      "fetched_at": "2026-12-24",
+      "id": "81680f66a5cf",
+      "zh_title": "將共用連接型 Agent 加入解決方案時會連帶引入父系 Bot",
+      "zh_highlights": [
+        "嘗試將單一 Copilot Studio bot 加入解決方案時，系統會自動引入所有參考它的父系 Bot，目前無法排除。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "MCP (Model Context Protocol)",
+      "highlights": [
+        "gave an AI agent write access to a production system. Not a demo. A real internal tool people depend on. It can now read, create, and update records - in plain language, from a chat window. Fo..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/mcp-model-context-protocol/4558438",
+      "fetched_at": "2026-12-24",
+      "id": "2b4a667936ec",
+      "zh_title": "透過 Model Context Protocol 賦予 AI Agent 生產系統寫入權限",
+      "zh_highlights": [
+        "實現真實內部工具的 AI 代理寫入權限而非僅限展示。",
+        "使用者可直接透過對話視窗，以自然語言讀取、建立與更新記錄。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Licensing questions",
+      "highlights": [
+        "NOTE: I selected the CP Studio category here since it is involved in this question, but not exclusively. My question is about licensing requirements for: creating sharing using Copilot \"custom... Solved"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-licensing-questions/4557228",
+      "fetched_at": "2026-12-24",
+      "id": "3ede9c4e0a42",
+      "zh_title": "關於自訂 Copilot 建立、共用與使用的授權需求說明",
+      "zh_highlights": [
+        "探討建立、共用及使用自訂 Copilot 所需的相關授權條件。",
+        "釐清在 Copilot Studio 中涉及授權的常見疑問。"
+      ],
+      "tags": [
+        "價格變動",
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Environment Variable - New Workflow (Use Credits)",
+      "highlights": [
+        "I’m unable to access the environment variables in the new workflow designer. The workflow is part of the same solution, and everything appears to be configured correctly. However, the issue persists...."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/environment-variable---new-workflow-use-credits/4557103",
+      "fetched_at": "2026-12-24",
+      "id": "d84600506a0b",
+      "zh_title": "新工作流程設計工具中的環境變數使用問題與點數消耗",
+      "zh_highlights": [
+        "反映無法在新工作流程設計工具中存取環境變數的問題。",
+        "確認該工作流程屬於同一解決方案且設定正確，但異常狀況依舊存在。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Custom Agent can’t read scanned PDF/Image received from Flows",
+      "highlights": [
+        "I'm trying to build a Flow in Copilot Studio that triggers when a PDF/image is uploaded to SharePoint/OneDrive, passes it to a Custom Agent, which is able to extract text from the PDF/image to genera..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/custom-agent-can%E2%80%99t-read-scanned-pdfimage-received-from-flows/4555909",
+      "fetched_at": "2026-12-24",
+      "id": "bc86110ae652",
+      "zh_title": "自訂 Agent 無法讀取透過 Flows 接收的掃描 PDF 或圖片",
+      "zh_highlights": [
+        "嘗試在 Copilot Studio 建立 Flow，在上傳 PDF 或圖片至 SharePoint/OneDrive 時觸發。",
+        "目標是讓自訂 Agent 能夠從 PDF 或圖片中萃取文字以產生內容。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Child agents and local agents in Copilot Studio",
+      "highlights": [
+        "I'm AI administrator, and I have a colleague who've build an agent in Copilot Studio that uses to child agents. However on his screen they have the relationship \"Local\" and he can't access them or d..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/child-agents-and-local-agents-in-copilot-studio/4555336",
+      "fetched_at": "2026-12-24",
+      "id": "9170616540c8",
+      "zh_title": "Copilot Studio 中的子代理與本地代理關聯性與存取限制",
+      "zh_highlights": [
+        "AI 管理員指出同事在 Copilot Studio 建立的代理使用了子代理。",
+        "畫面顯示這些子代理的關係為「Local」，導致無法順利存取或刪除。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Is \"uncertainty\" the feedback signal Copilot Studio agents are actually missing?",
+      "highlights": [
+        "At today's M365 Platform Weekly session, we were asked for our input on what feedback we wish we could pull beyond thumbs up/down and verbatims. Is it trends over time, sentiment themes, the response..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/is-uncertainty-the-feedback-signal-copilot-studio-agents-are-actually-missing/4554499",
+      "fetched_at": "2026-12-24",
+      "id": "beb6f0f51b0a",
+      "zh_title": "探討 Copilot Studio 智能體意見回饋機制：超越讚與踩的「不確定性」訊號",
+      "zh_highlights": [
+        "在 M365 Platform Weekly 會議中，討論了除了點讚/點踩與文字意見外，還希望收集哪些額外回饋訊號。",
+        "探討是否需要捕捉趨勢變化、情感主題或回應內容等更深入的評估指標。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Retention policy for only Microsoft Copilot Chat and Copilot Studio agent transcript?",
+      "highlights": [
+        "Is it possible to create a retention policy for \"Microsoft Copilot Experiences\" location but targeting only Microsoft 365 Copilot and Copilot studio but not Security Copilot or Copilot in Fabric? Solved"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/retention-policy-for-only-microsoft-copilot-chat-and-copilot-studio-agent-transc/4554193",
+      "fetched_at": "2026-12-24",
+      "id": "ce75c1157d64",
+      "zh_title": "如何針對 Microsoft 365 Copilot 與 Copilot Studio 對話紀錄設定獨立保留政策",
+      "zh_highlights": [
+        "探討是否能針對「Microsoft Copilot Experiences」位置建立保留政策，但僅套用於 Microsoft 365 Copilot 與 Copilot Studio。",
+        "釐清如何排除 Security Copilot 或 Copilot in Fabric 等其他服務的對話紀錄。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "how to create a globally Shared ServiceNow Connector Connection in Copilot Studio",
+      "highlights": [
+        "Hello, I have configured Microsoft entra ID oauth using certificate and shared this connection with everyone in my company since this is the only shared connection on the platform. https://le..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/how-to-create-a-globally-shared-servicenow-connector-connection-in-copilot-studi/4553765",
+      "fetched_at": "2026-12-24",
+      "id": "d13e7aa9c107",
+      "zh_title": "在 Copilot Studio 中建立與分享全域 ServiceNow 連線的實務做法",
+      "zh_highlights": [
+        "透過憑證設定 Microsoft Entra ID OAuth，並將此連線與公司內所有人共用。",
+        "解決平台上僅需單一共用連線時的設定與權限配置問題。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Error Connecting Whatsapp Number (Copilot Studio to Azure ACS)",
+      "highlights": [
+        "Please help. I created an AI Agent in Copilot Studio for connecting to WhatsApp. I created an Azure Communication Services (ACS) and connected my personal Facebook page to it. I created a WhatsApp B..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/error-connecting-whatsapp-number-copilot-studio-to-azure-acs/4553675",
+      "fetched_at": "2026-12-24",
+      "id": "418f514d7910",
+      "zh_title": "解決 Copilot Studio 透過 Azure ACS 連接 WhatsApp 號碼的錯誤問題",
+      "zh_highlights": [
+        "探討如何在 Copilot Studio 中建立 AI 智能體並連接至 WhatsApp。",
+        "涵蓋設定 Azure Communication Services (ACS) 並連結 Facebook 專頁與 WhatsApp 業務帳號的流程。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "How to Integrate Copilot Studio Agent with a Website Using API?",
+      "highlights": [
+        "Hello Team, I have created a Copilot Agent using Copilot Studio and published it on our public website using an iframe. Currently, the agent does not have any authentication configured because we wa..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/how-to-integrate-copilot-studio-agent-with-a-website-using-api/4552646",
+      "fetched_at": "2026-12-24",
+      "id": "da484c040e58",
+      "zh_title": "透過 API 將 Copilot Studio 智能體整合至公開網站的實作方式",
+      "zh_highlights": [
+        "介紹如何使用 iframe 將在 Copilot Studio 建立的 Copilot 智能體發布至公開網站。",
+        "探討在未設定驗證情況下發布智能體的相關應用情境。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot+ laptop cannot access my local files or folders. No permission dialog to approve access.",
+      "highlights": [
+        "First up - I'm not a tech expert! I have a new CoPilot+ laptop. Asked CoPilot to do a task in my folders and files that I downloaded from iCloud, but it cannot access my files or folders. Asks me to..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-laptop-cannot-access-my-local-files-or-folders-no-permission-dialog-to-a/4552334",
+      "fetched_at": "2026-12-24",
+      "id": "93293e4ffe41",
+      "zh_title": "Copilot+ 電腦無法存取本機檔案或資料夾且未跳出權限對話方塊",
+      "zh_highlights": [
+        "使用者反映新購置的 Copilot+ laptop 無法存取從 iCloud 下載的本機檔案與資料夾。",
+        "執行任務時未跳出任何要求批准存取的權限對話方塊。"
+      ],
+      "tags": [
+        "功能更新",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Course AB-620T00-A: Design and build integrated AI agent solutions in Copilot Studio",
+      "highlights": [
+        "Hi Copilot Studio facilitators, I want to know if there are labs for Course AB-620T00-A: Design and build integrated AI agent solutions in Copilot Studio Thanks Rahul"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/course-ab-620t00-a-design-and-build-integrated-ai-agent-solutions-in-copilot-stu/4551657",
+      "fetched_at": "2026-12-24",
+      "id": "8cc173f5a3ea",
+      "zh_title": "查詢 Course AB-620T00-A 關於 Copilot Studio 整合式 AI 代理方案設計課程實驗室",
+      "zh_highlights": [
+        "討論關於 AB-620T00-A 課程中設計與建立 Copilot Studio 整合式 AI 代理方案的相關內容。",
+        "確認課程是否包含對應的實驗操作環境與資源。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio Agent Shows Usage Limit Error Despite Low Credit Usage",
+      "highlights": [
+        "Hi everyone, We are experiencing an issue with a Copilot Studio agent a..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-shows-usage-limit-error-despite-low-credit-usage/4551440",
+      "fetched_at": "2026-12-24",
+      "id": "d0b2f968ae9c",
+      "zh_title": "Copilot Studio 代理在信用額度使用率低的情況下顯示使用限制錯誤",
+      "zh_highlights": [
+        "回報指出 Copilot Studio 代理程式在信用額度（Credit）使用量很低時，依然發生使用限制的錯誤。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio agent suddenly stopped working in Teams",
+      "highlights": [
+        "Hello, I've run into a strange issue with a Copilot Studio agent and I'm trying to understand where to investigate next. The agent is published to the \"Teams and Microsoft 365 Copilot\" channel and..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-suddenly-stopped-working-in-teams/4551260",
+      "fetched_at": "2026-12-24",
+      "id": "5f44ff5f14e1",
+      "zh_title": "Copilot Studio 代理程式在 Microsoft Teams 中突然停止運作",
+      "zh_highlights": [
+        "回報指出已發布至 Teams 與 Microsoft 365 Copilot 頻道的代理程式發生突然停止運作的問題。",
+        "需進一步調查並釐清可能的原因與排查方向。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "New Copilot Studio experience - MS365 Copilot and Teams - Channel About Info",
+      "highlights": [
+        "We have imported a managed Solution into our Production Environment and all Objects successfully migrated, with the exception of the Channel 'About Info'. We find we can now update these About Info d..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/new-copilot-studio-experience---ms365-copilot-and-teams---channel-about-info/4551011",
+      "fetched_at": "2026-12-24",
+      "id": "4872d00de74b",
+      "zh_title": "匯入受管理方案至生產環境後頻道 About Info 發生更新與遷移問題",
+      "zh_highlights": [
+        "將受管理的 Solution 匯入生產環境後，除了頻道 'About Info' 外，其餘物件皆成功遷移。",
+        "發現目前可以更新這些 About Info 相關資料。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Copilot Studio Agent Unable to Retrieve Usable DOCX/XLSX Content from OneDrive (and SharePoint)",
+      "highlights": [
+        "Hi everyone, I'm building a Copilot Studio agent that needs to read and process Word (.docx) and Excel (.xlsx) files stored in OneDrive. The agent can successfully locate files and retrieve metadata..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio-agent-unable-to-retrieve-usable-docxxlsx-content-from-onedrive-an/4551010",
+      "fetched_at": "2026-12-24",
+      "id": "872998e535c3",
+      "zh_title": "Copilot Studio Agent 無法順利讀取 OneDrive 與 SharePoint 的 DOCX/XLSX 檔案內容",
+      "zh_highlights": [
+        "開發者回報 Copilot Studio agent 在讀取 OneDrive 的 Word 與 Excel 檔案時遇到困難。",
+        "雖然系統能成功定位檔案並取得中繼資料，但無法有效存取可用內容。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Knowledge retrieval on the GitHub Copilot harness suddenly slow (~1:25 min/turn)",
+      "highlights": [
+        "Since about a week we're seeing severe knowledge-retrieval latency on a Copilot Studio agent (GitHub Copilot harness, SharePoint sources) — ~1:25 min per answer. No config changes on our side. Same s..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/knowledge-retrieval-on-the-github-copilot-harness-suddenly-slow-125-minturn/4550886",
+      "fetched_at": "2026-12-24",
+      "id": "995c8df0b8ec",
+      "zh_title": "GitHub Copilot harness 上的知識檢索速度突然變慢（每輪約需 1 分 25 秒）",
+      "zh_highlights": [
+        "用戶反映 Copilot Studio agent 的知識檢索延遲在近期大幅增加。",
+        "在沒有更動任何內部設定的情況下，使用 SharePoint 來源的回應時間拉長至每輪約 1 分 25 秒。"
+      ],
+      "tags": [
+        "注意/停用",
+        "教學彙整"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Minimum Environment Permissions (Security Roles) for Copilot Studio Agent in Teams?",
+      "highlights": [
+        "Hi Copilot Studio Community! I’m facing a strange permissions (Security Roles) challenge when sharing an Agent with users on Teams, and I’m looking for the best practice to determine the minimum req..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/minimum-environment-permissions-security-roles-for-copilot-studio-agent-in-teams/4550717",
+      "fetched_at": "2026-12-24",
+      "id": "2129765094c7",
+      "zh_title": "Teams 中 Copilot Studio Agent 的最低環境權限與安全性角色設定探討",
+      "zh_highlights": [
+        "社群討論在 Microsoft Teams 中與使用者共用 Agent 時所遭遇的權限（Security Roles）挑戰。",
+        "尋求判定最低需求權限的最佳實踐方式。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "How to preserve document format and structure with Copilot Agent",
+      "highlights": [
+        "Hi everyone, I was building a copilot agent that should be able to accept a document and then make changes to it before returning the new version of that document, which has the same format and s..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/how-to-preserve-document-format-and-structure-with-copilot-agent/4550567",
+      "fetched_at": "2026-12-24",
+      "id": "9b0c47b08fd7",
+      "zh_title": "如何讓 Copilot Agent 在修改文件時完整保留原有的格式與結構",
+      "zh_highlights": [
+        "開發者探討如何建立能夠接收文件、進行修改並回傳新版本的 Copilot agent。",
+        "目標是確保產出的新版文件能夠維持與原本相同的格式與結構。"
+      ],
+      "tags": [
+        "功能更新",
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Intermittent Post-Deployment Issues with Copilot Agent Using SharePoint Knowledge Sources",
+      "highlights": [
+        "Summary We are testing a Copilot Studio agent following admin approval and installation for a set of users before we launch it to everyone in the organization - the objective being to test out the e..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/intermittent-post-deployment-issues-with-copilot-agent-using-sharepoint-knowledg/4550015",
+      "fetched_at": "2026-12-24",
+      "id": "d01f12cfcece",
+      "zh_title": "使用 SharePoint 知識來源的 Copilot Agent 在部署後發生間歇性異常問題",
+      "zh_highlights": [
+        "企業在向全體員工推出前，針對特定使用者進行 Copilot Studio agent 的測試與部署。",
+        "在管理員核准並安裝後，測試過程中遇到了間歇性的後續部署問題。"
+      ],
+      "tags": [
+        "管理員/合規",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Dataverse mcp is broken in copilot studio",
+      "highlights": [
+        "This is really annoying. I am having this experience where dataverse mcp is broken. I recreated the connection and after that the query is returning empty results. Everything was working fine unt..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/dataverse-mcp-is-broken-in-copilot-studio/4549443",
+      "fetched_at": "2026-12-24",
+      "id": "4bb46be491cd",
+      "zh_title": "Copilot Studio 中的 Dataverse MCP 發生異常",
+      "ai_summary": "有使用者回報在 Copilot Studio 中重建 Dataverse 連線後，查詢結果卻變成空白，導致功能無法正常運作。",
+      "zh_highlights": [
+        "有使用者回報在 Copilot Studio 中重建 Dataverse 連線後，查詢結果卻變成空白，導致功能無法正常運作。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "中",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot Studio",
+        "Dataverse",
+        "異常"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-24",
+      "category": "文章快訊",
+      "title": "Update: Root Cause Identified",
+      "highlights": [
+        "Hi everyone, I would like to share the root cause and solution in case someone else encounters the same issue. The Problem I created several agent flows directly in Power Automate using: https:..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/update-root-cause-identified/4548346",
+      "fetched_at": "2026-12-24",
+      "id": "2183589a8165",
+      "zh_title": "更新：已識別根本原因與解決方案",
+      "ai_summary": "官方或社群分享了在 Power Automate 中建立代理流程時發生問題的根本原因與對應解決方法。",
+      "zh_highlights": [
+        "官方或社群分享了在 Power Automate 中建立代理流程時發生問題的根本原因與對應解決方法。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Power Automate",
+        "代理流程",
+        "解決方案"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-23",
+      "category": "In development",
+      "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
+      "highlights": [
+        "The updated Microsoft Copilot chat experience introduces a modern, consistent, and intuitive interface that aligns Business Central with the broader Microsoft Copilot ecosystem. The enhancement modernizes the chat panel, streamlines navigation, and improves user workflows by adopting familiar interaction patterns from Microsoft Copilot.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=573362",
+      "fetched_at": "2026-12-24",
+      "id": "e6f3006381ad",
+      "zh_title": "Dynamics 365 Business Central 啟用 Microsoft Copilot 聊天體驗與代理",
+      "zh_highlights": [
+        "更新的 Microsoft 365 Copilot 聊天體驗引入現代化、一致且直覺的介面，使 Business Central 與更廣泛的 Microsoft Copilot 生態系統保持一致。",
+        "此增強功能現代化聊天面板、簡化導覽，並透過採用 Microsoft Copilot 熟悉的互動模式來改善使用者工作流程。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "Issue: Copilot pane is blank in Excel desktop Excel version",
+      "highlights": [
+        "I have subscribed to a M365 license yesterday embedding all M365 apps including Copilot, it works properly in all apps (outlook, word, powerpoint) but in Excel, each time I click on the Copilot button the pane remains blank and I cannot use it (see screenshot below):"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/issue-copilot-pane-is-blank-in-excel-desktop-excel-version/m-p/4584885#M22301",
+      "fetched_at": "2026-12-24",
+      "id": "c13109773fc9",
+      "zh_title": "Excel 桌面版中 Microsoft Copilot 窗格呈現空白的問題",
+      "zh_highlights": [
+        "使用者訂閱包含 Copilot 的 M365 授權並在 Outlook、Word、PowerPoint 中正常運作，但在 Excel 中點擊 Copilot 按鈕時，窗格卻持續空白而無法使用。"
+      ],
+      "tags": [
+        "注意/停用",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "Copilot information retrieval",
+      "highlights": [
+        "Subiect: Solicitare recuperare istoric conversație Microsoft Copilot, mesaje anterioare datei de 6 decembrie 2026 Bună ziua, Vă solicit sprijinul pentru investigarea și recuperarea istoricului unei conversații Microsoft Copilot, intitulată „TZUPY grafică”, care conține informații importante pentru dezvoltarea unui proiect de tehnologie."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/copilot-information-retrieval/m-p/4584863#M22299",
+      "fetched_at": "2026-12-24",
+      "id": "822e0d4908aa",
+      "zh_title": "用戶請求協助調查與恢復 Microsoft Copilot 對話歷史記錄",
+      "zh_highlights": [
+        "用戶發起請求以調查並恢復 2026 年 12 月 6 日之前的 Microsoft Copilot 對話歷史記錄。",
+        "該筆對話名為「TZUPY grafică」，包含對技術專案開發至關重要的重要資訊。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "UI changes wreaking havoc",
+      "highlights": [
+        "For the second time now, Microsoft has released major UI changes in the copilot app and both times it has either deleted or destroyed my current work contained in chats created with an agent. the new interface is just there one morning. the latest is eliminating Notebooks, which has not been around long, with workspaces."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/ui-changes-wreaking-havoc/m-p/4584533#M22296",
+      "fetched_at": "2026-12-24",
+      "id": "a3897c325f2c",
+      "zh_title": "Copilot 應用程式介面更新引發討論，涉及 Notebooks 與 workspaces 變更",
+      "zh_highlights": [
+        "微軟在 Copilot 應用程式中發布了重大的 UI 變更，使用者反映導致與 agent 建立的聊天內容受到影響。",
+        "最新的介面調整移除了推出不久的 Notebooks，並由 workspaces 取代。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "When will Claude Opus 5.6 come to Word/Excel/PowerPoint Copilot (M365 Premium)?",
+      "highlights": [
+        "Hello Microsoft 365 Copilot team, I have a Microsoft 365 Premium (personal) subscription. In Copilot in Word, Excel and PowerPoint, the model picker on desktop and on the web is in sync and shows only Claude Sonnet 5.5 and Claude Opus 5.5. Claude Opus 5.6 does not appear in any of the three apps, and all apps are already up to date."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/when-will-claude-opus-5-6-come-to-word-excel-powerpoint-copilot/m-p/4584532#M22295",
+      "fetched_at": "2026-12-24",
+      "id": "54f0b31412d1",
+      "zh_title": "關於何時將 claude-opus-5-6 導入 Word、Excel 與 PowerPoint Copilot 的詢問",
+      "zh_highlights": [
+        "擁有 Microsoft 365 Premium（個人）訂閱的用戶詢問 Word、Excel 和 PowerPoint 中的 Copilot 模型選擇器更新。",
+        "桌面版與網頁版的模型選擇器目前僅同步顯示 Claude Sonnet 5.5 與 Claude Opus 5.5，尚未出現 claude-opus-5-6。"
+      ],
+      "tags": [
+        "模型發布"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-23",
+      "category": "文章快訊",
+      "title": "Copilot information retrieval",
+      "highlights": [
+        "Subject: Request to recover Microsoft Copilot conversation history – messages prior to December 6, 2026 Hello, I am requesting your assistance in investigating and recovering the history of a Microsoft Copilot conversation titled \"TZUPY grafică,\" which contains information critical to the development of a technology project."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-information-retrieval/m-p/4584865#M376",
+      "fetched_at": "2026-12-24",
+      "id": "7740d7dc7cbc",
+      "zh_title": "Copilot Studio 相關討論：請求恢復特定的對話歷史記錄",
+      "zh_highlights": [
+        "用戶請求協助調查並恢復名為「TZUPY grafică」的 Microsoft Copilot 對話歷史記錄。",
+        "該對話包含專案開發所需的關鍵資訊，適用於 Copilot 平台相關的資料檢索與支援情境。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
       "release_date": "2026-12-23",
@@ -797,6 +3010,127 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-22",
+      "category": "文章快訊",
+      "title": "How I would spend one afternoon with a leadership team on Copilot",
+      "highlights": [
+        "A lot of the Copilot owners I talk with are trying to get time on the leadership calendar before January. Usually it's an afternoon at most, maybe four hours. The temptation is to use it for a demo. New features, an agent building a project plan, somebody says \"impressive.\" Then everyone goes back to their inbox, because nothing on the screen touched the…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/how-i-would-spend-one-afternoon-with-a-leadership-team-on/m-p/4584269#M22289",
+      "fetched_at": "2026-12-24",
+      "id": "569ee486c42c",
+      "zh_title": "探討如何善用一個下午的時間與領導團隊進行 Copilot 導入溝通",
+      "zh_highlights": [
+        "許多 Copilot 負責人正試圖在 1 月前安排約四小時的領導團隊會議進行交流。",
+        "提醒避免單純進行功能展示與 Demo，應聚焦於如何真正改變日常工作流程而非僅停留在表面印象。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-22",
+      "category": "文章快訊",
+      "title": "Your most experienced people may have the hardest time getting value from Copilot",
+      "highlights": [
+        "If you run Copilot training, watch who struggles most. In my workshops it's often the experts. I was working with a web designer recently. He was telling AI exactly which styles, which tags and which frameworks to use. Every detail of the implementation."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/your-most-experienced-people-may-have-the-hardest-time-getting/m-p/4584268#M22288",
+      "fetched_at": "2026-12-24",
+      "id": "e8f10dd9ca1a",
+      "zh_title": "為何資深員工在使用 Copilot 時可能遭遇更多挑戰與學習阻礙",
+      "zh_highlights": [
+        "在 Copilot 培訓中發現，資深專家往往是最難從 AI 獲得效益的一群人。",
+        "資深員工習慣給予 AI 過度細節的指令（如指定樣式、標籤與框架），反而限制了 AI 的發揮。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-22",
+      "category": "文章快訊",
+      "title": "I can't Restrict Users from Accessing Opportunity Full Research Results by an Agent",
+      "highlights": [
+        "I need a way to manage who can access the full research related to Opportunity for our D365 users or app. However, upon checking, all Security privileges related tables to the Opportunity research results are all set to NONE and the table msdyn_opportunityresearchresult is not available on the security role setup."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/i-can-t-restrict-users-from-accessing-opportunity-full-research/m-p/4584321#M371",
+      "fetched_at": "2026-12-24",
+      "id": "ad0f377dfdc7",
+      "zh_title": "探討無法透過安全性角色限制 D365 用戶存取 Agent 完整研究結果的問題",
+      "zh_highlights": [
+        "使用者反映需要管理誰能存取 D365 中有關 Opportunity 的完整研究結果。",
+        "相關資料表（如 msdyn_opportunityresearchresult）目前無法在安全性角色設定中進行權限控管。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-22",
+      "category": "產品發布",
+      "title": "新增企業與基金研究資料",
+      "highlights": [
+        "2026年12月22日",
+        "ChatGPT 金融服務版現已納入 Grata 和 LSEG I/B/E/S 的資料，並擴大了 Fiscal.ai 基金資料的涵蓋範圍。你不必另外訂閱或登入資料供應商的服務，即可使用這些資料集。",
+        "使用 Grata 研究中型企業。查看公司概況、產業分類、股權結構、營收預估及併購資訊。",
+        "使用 LSEG I/B/E/S 追蹤分析師的預期。比較九項財務指標目前的市場共識預估值與過去五年的預估值。",
+        "使用 Fiscal.ai 比較美國和加拿大的指數股票型基金（ETF）與共同基金。查看各基金的持有部位、歷史報酬率及費用率。",
+        "資料涵蓋範圍因公司、基金及報告期間而異。"
+      ],
+      "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+      "fetched_at": "2026-12-24",
+      "id": "8c8ee1f6d496"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-22",
+      "category": "產品發布",
+      "title": "ChatGPT 金融服務版新功能",
+      "highlights": [
+        "2026年12月22日",
+        "ChatGPT 金融服務版現已新增工具，讓你篩選公司，還能直接在收件匣中處理財務文件。",
+        "使用「公司篩選器」找出符合投資條件的公司。依據產業、營收成長率及營業利益率等條件，篩選出候選公司名單。你可以進一步詢問這些公司的業績表現，回答會註明所引用的財務揭露資料。",
+        "使用「透過電子郵件與 ChatGPT 互動」功能比較文件。將電子郵件和附件轉寄給 ChatGPT，即可在收件匣中收到回覆。舉例來說，轉寄兩個版本的條款清單，就能並排比對利率、費用及借款額度的變動。",
+        "更精準地搜尋財務文件。更新後的金融搜尋索引可協助 ChatGPT 從監管申報文件、法說會逐字稿及投資人簡報中找出相關資訊，連註腳中的細節也能找到。"
+      ],
+      "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+      "fetched_at": "2026-12-24",
+      "id": "312ab2c9f862"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-22",
+      "category": "產品發布",
+      "title": "你的 dot 現在可以即時掌握會議內容",
+      "highlights": [
+        "2026年12月22日",
+        "徵得所有與會者同意後，你的 dot 現在可以即時掌握會議內容並轉錄成文字，協助你處理待辦事項。你的 dot 會使用電腦的音訊，不會以與會者的身分加入會議。",
+        "討論期間，你可以私訊 dot 提問，例如：「我們剛才說好要把整份簡報寄給客戶，還是只寄定價那一頁？」對於你答應要做的事，dot 也可以主動提出協助。舉例來說，如果你說會在週五前寄出更新後的定價稽核報告，dot 就能主動跟進，準備一份報告草稿供你審閱。",
+        "停止錄音後，dot 會為你整理會議筆記和待辦事項清單，並將兩者儲存在 ChatGPT 空間。",
+        "我們正透過 macOS 桌面應用程式，向全球符合資格的 ChatGPT Business 和 Enterprise 使用者逐步推出這項功能。Enterprise 使用者須等工作區管理員啟用這項功能後，才能使用。"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-24",
+      "id": "53cb6cd644ad"
+    },
+    {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
       "release_date": "2026-12-22",
@@ -915,6 +3249,52 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-21",
+      "category": "文章快訊",
+      "title": "Cannot delete Copilot Promp history",
+      "highlights": [
+        "Hello, I can't seem to be able to delete Copilot prompt history. I can delete memories, activity data in https://account.microsoft.com/privacy/, all chats but as soon as I start writing a new prompt it shows my older prompts. Any idea how to fully delete this? Thanks PS. Happens in Copilot app Windows 11, Copilot Android App and Copilot Web"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/cannot-delete-copilot-promp-history/m-p/4584186#M22286",
+      "fetched_at": "2026-12-24",
+      "id": "14b959e732aa",
+      "zh_title": "反映 Windows 11 與跨平台 Copilot 無法完整刪除 Prompt 歷史紀錄的問題",
+      "zh_highlights": [
+        "使用者指出即使已清理隱私頁面與聊天紀錄，編寫新 Prompt 時仍會顯示舊的提示詞歷史。",
+        "此問題同時發生在 Windows 11 Copilot 應用程式、Android App 以及網頁版中。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-21",
+      "category": "文章快訊",
+      "title": "How do I enable local file search in Copilot 159.0.4402.72?",
+      "highlights": [
+        "I'm running Windows 10 Home 22H2 with Microsoft Copilot 159.0.4402.72 (Microsoft.MicrosoftOfficeHub). I want Copilot to search my local drives, find documents by filename or content, report their full paths, and read or summarize them. I do not want to use OneDrive or manually upload files."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/how-do-i-enable-local-file-search-in-copilot-159-0-4402-72/m-p/4584000#M22282",
+      "fetched_at": "2026-12-24",
+      "id": "383b197ed1aa",
+      "zh_title": "在 Windows 10 中啟用 Copilot 本機檔案搜尋與摘要功能的需求探討",
+      "zh_highlights": [
+        "使用者尋求在 Microsoft Copilot 159.0.4402.72 版本中直接搜尋本機磁碟檔案的方法。",
+        "需求包含不透過 OneDrive 或手動上傳檔案，直接尋找、讀取並摘要本機文件。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "OpenAI",
       "source": "Release Notes (zh-TW)",
       "release_date": "2026-12-21",
@@ -962,6 +3342,75 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-20",
+      "category": "文章快訊",
+      "title": "Pilot of Copilot",
+      "highlights": [
+        "I think Microsoft needs a GPS for its Copilot ecosystem. Because honestly... Copilot Studio? Power Automate? Cowork? Copilot Code? Autopilot? Which one should you actually use for your business problem? And what if you choose the wrong one? I got tired of seeing people guess. So I built something. Introducing PILOT OF COPILOT."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/pilot-of-copilot/m-p/4583922#M22274",
+      "fetched_at": "2026-12-24",
+      "id": "4bed7fec317e",
+      "zh_title": "解析 Microsoft Copilot 生態系工具選擇困難並推出導引方案",
+      "zh_highlights": [
+        "點出 Copilot 生態系工具繁多（如 Copilot Studio、Power Automate 等）容易造成企業選型困擾。",
+        "社群開發者針對此痛點推出了名為 PILOT OF COPILOT 的導引工具以協助釐清適用情境。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-19",
+      "category": "文章快訊",
+      "title": "Using Copilot and Edge for both work and personal life is too hard, especially on mobile",
+      "highlights": [
+        "I use Microsoft 365 Copilot and Edge every day for work. In practice it is so difficult to also use them for personal matters that I have ended up using another AI assistant and another browser for my personal life. The problem is not a single bug."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/using-copilot-and-edge-for-both-work-and-personal-life-is-too/m-p/4583764#M22267",
+      "fetched_at": "2026-12-24",
+      "id": "af72ea9ef3f4",
+      "zh_title": "在行動裝置上同時將 Copilot 與 Edge 用於工作與個人生活遭遇實際操作困難",
+      "zh_highlights": [
+        "使用者反映在日常工作中使用 Microsoft 365 Copilot 與 Edge 時，若要同時處理個人事務會變得非常困難。",
+        "因操作體驗受限，部分使用者最終選擇在個人生活中改用其他 AI 助理與瀏覽器。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-19",
+      "category": "文章快訊",
+      "title": "Sensitivity Labels are being changed when Copilot creates documents",
+      "highlights": [
+        "I am investigating some unexpected sensitivity-label behavior involving Microsoft 365 Copilot, Copilot Cowork, and Microsoft Purview Information Protection. Over the past several days, we've encountered multiple situations where documents and emails generated through Copilot or Cowork received our Confidential - Internal sensitivity label, resulting in…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot/sensitivity-labels-are-being-changed-when-copilot-creates/m-p/4583716#M22265",
+      "fetched_at": "2026-12-24",
+      "id": "9c805edb4b88",
+      "zh_title": "當 Copilot 建立文件時敏感度標籤遭到非預期變更的調查與問題",
+      "zh_highlights": [
+        "調查涉及 Microsoft 365 Copilot、Copilot Cowork 與 Microsoft Purview Information Protection 的非預期敏感度標籤行為。",
+        "透過 Copilot 或 Cowork 產生的文件與郵件多次被自動套用 Confidential - Internal 敏感度標籤。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
       "release_date": "2026-12-19",
@@ -978,6 +3427,29 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-18",
+      "category": "文章快訊",
+      "title": "Copilot Studio Workflow Export",
+      "highlights": [
+        "Hello Guys I have created a New Workflow in Copilot Studio (New UI) which uses Microsoft Github Copilot Harness / Microsoft Copilot Harness. My Question is how to export this workflow so that i can use in some other tenant / Other Enviroment."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-workflow-export/m-p/4583482#M367",
+      "fetched_at": "2026-12-24",
+      "id": "64cb5ecb1141",
+      "zh_title": "如何在不同租戶或環境中匯出與使用 Copilot Studio 新工作流程",
+      "zh_highlights": [
+        "使用者詢問如何將使用 Microsoft Github Copilot Harness 或 Microsoft Copilot Harness 的新工作流程進行匯出。",
+        "目標是將在 Copilot Studio (New UI) 中建立的工作流程轉移到其他租戶或其他環境中繼續使用。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1253,6 +3725,36 @@
       ],
       "priority": "low",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-12-17",
+      "category": "文章快訊",
+      "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
+      "highlights": [
+        "As Copilot and agents become part of your everyday work, you increasingly rely on them to help you complete tasks, make decisions, and move work forward. Just as you expect colleagues to understand your preferences, ways of working, and the context behind what you're doing, you need AI to build that same understanding."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand/ba-p/4571169",
+      "fetched_at": "2026-12-24",
+      "id": "cdb6536a100b",
+      "zh_title": "Work IQ 如何協助 Copilot 理解您與您的工作",
+      "ai_summary": "介紹 Work IQ 如何幫助 Copilot 建立對使用者工作習慣與情境的理解，讓協作更順暢。",
+      "zh_highlights": [
+        "介紹 Work IQ 如何幫助 Copilot 建立對使用者工作習慣與情境的理解，讓協作更順暢。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Work IQ",
+        "Copilot",
+        "功能介紹"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -1701,6 +4203,29 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-15",
+      "category": "文章快訊",
+      "title": "Copilot Studio: Shared mailbox draft replies, attachments and a reinforcement loop",
+      "highlights": [
+        "Copilot Studio: Shared mailbox draft replies, SharePoint attachments and a shared reinforcement loop across multiple users Hi everyone, We are currently developing an AI-powered customer service agent using the new Microsoft Copilot Studio experience."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-shared-mailbox-draft-replies-attachments-and-a/m-p/4582218#M363",
+      "fetched_at": "2026-12-24",
+      "id": "169b8bb0149f",
+      "zh_title": "運用 Copilot Studio 開發具備共用信箱草稿回覆與 SharePoint 附件的客服代理程式",
+      "zh_highlights": [
+        "團隊正透過全新的 Microsoft Copilot Studio 體驗開發 AI 驅動的客戶服務代理程式。",
+        "功能包含共用信箱草稿回覆、SharePoint 附件整合，以及跨多位使用者的共用強化迴圈。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-12-15",
@@ -2052,6 +4577,59 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-14",
+      "category": "文章快訊",
+      "title": "Copilot Studio Workflow code node",
+      "highlights": [
+        "Hello, I found Add a code node to a workflow (preview) - Microsoft Copilot Studio | Microsoft Learn a few days ago, but cannot find the option when adding a new node. I am using the usage based billing harness."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-workflow-code-node/m-p/4581924#M360",
+      "fetched_at": "2026-12-24",
+      "id": "731138493a39",
+      "zh_title": "使用以用量計費的 Harness 時找不到 Copilot Studio 工作流程程式碼節點選項",
+      "zh_highlights": [
+        "官方文件提及可在工作流程中新增程式碼節點 (預覽版)，但在實際操作時卻找不到該新增節點選項。",
+        "此問題發生在使用基於用量計費 (usage based billing) harness 的環境中。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-14",
+      "category": "文章快訊",
+      "title": "It’s been three days since Copilot stopped generating images for me.”",
+      "highlights": [
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 78 78 views 1 1 kudo 2 2 replies"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot/4581943",
+      "fetched_at": "2026-12-24",
+      "id": "38d487fe15e8",
+      "zh_title": "Copilot 無法生成圖片問題已持續三天",
+      "ai_summary": "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。",
+      "zh_highlights": [
+        "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "中",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "圖片生成",
+        "異常",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-12-14",
@@ -2196,6 +4774,60 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-11",
+      "category": "文章快訊",
+      "title": "Give your agent an account",
+      "highlights": [
+        "Has someone managed to activate the new agent account functionality in Copilot Studio? I have followed the steps in this article: Give your agent an account (Microsoft Copilot) (Frontier) - Microsoft Copilot Studio | Microsoft Learn The Copilot Studio (Frontier) on Mac is activated, and I enabled the Agent accounts in PPAC settings."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/give-your-agent-an-account/m-p/4581317#M352",
+      "fetched_at": "2026-12-24",
+      "id": "73ae6e5ea7ae",
+      "zh_title": "在 Copilot Studio 中為 AI 代理啟用專屬帳戶與設定討論",
+      "zh_highlights": [
+        "探討如何在 Copilot Studio 中啟用全新的代理帳戶功能。",
+        "使用者分享已在 Mac 上啟用 Frontier 版本並於 PPAC 設定中開啟 Agent accounts。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-11",
+      "category": "文章快訊",
+      "title": "Accurate, robust transcription for real-world audio",
+      "highlights": [
+        "Text \"Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1\" all over a light blue background with a person icon and the Gemini spark"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "fetched_at": "2026-12-24",
+      "id": "3e1911985735",
+      "zh_title": "推出適用於真實世界音訊的準確強韌轉錄功能",
+      "ai_summary": "Google 發布了 Gemini Transcribe Live 1 與 Gemini Transcribe 1，提供真實音訊的轉錄功能。",
+      "zh_highlights": [
+        "Google 發布了 Gemini Transcribe Live 1 與 Gemini Transcribe 1，提供真實音訊的轉錄功能。"
+      ],
+      "ai_category": "模型發布",
+      "impact_scope": "特定應用",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Gemini",
+        "語音轉錄",
+        "模型發布"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "AI Studio Changelog",
       "release_date": "2026-12-11",
@@ -2299,6 +4931,51 @@
     },
     {
       "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-10",
+      "category": "文章快訊",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "highlights": [
+        "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "fetched_at": "2026-12-24",
+      "id": "8b922b495ccb",
+      "zh_title": "Google AI Ultra 方案現在可在支援的編碼代理程式中使用 Gemini 4",
+      "zh_highlights": [
+        "使用者可以在 Amp Code、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 與 Pi 等參與的編碼代理程式中直接使用 Gemini 4。"
+      ],
+      "tags": [
+        "開發者/API",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-10",
+      "category": "文章快訊",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "highlights": [
+        "Various wedding inspiration images and a Gemini prompt reading: \"Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions...\""
+      ],
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+      "fetched_at": "2026-12-24",
+      "id": "cbafac15e2ef",
+      "zh_title": "透過 Gemini 提供的 7 種方法來減輕婚禮籌備時的壓力",
+      "zh_highlights": [
+        "展示如何使用 Gemini 提示詞結合平面圖與賓客名單來建立互動式座位表。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Google (Gemini)",
       "source": "AI Studio Changelog",
       "release_date": "2026-12-10",
       "category": "Changelog",
@@ -2362,6 +5039,73 @@
     },
     {
       "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-09",
+      "category": "文章快訊",
+      "title": "HAISC: The Never-Ending Circle of Human-AI Collaboration",
+      "highlights": [
+        "This article is a continuation of my December 9, 2026 reflection on HAISM and HAISC. The first article explored how humans and AI can preserve shared experiences and develop a shared context over ti..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/haisc-the-never-ending-circle-of-human-ai-collaboration/4583141",
+      "fetched_at": "2026-12-24",
+      "id": "43a87cc8a40b",
+      "zh_title": "HAISC：人類與 AI 協作永無止境的循環與共存探討",
+      "zh_highlights": [
+        "本文為 2026 年 12 月 9 日關於 HAISM 與 HAISC 反思的續篇。",
+        "探討人類與 AI 如何在長時間的互動中保存共同經驗並發展共同脈絡。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-09",
+      "category": "文章快訊",
+      "title": "On the Relationship Between AI and Humans: HAISC and a Future We Build Together",
+      "highlights": [
+        "On the Relationship Between AI and Humans December 9, 2026 HAISC (Human-AI Shared Context) and a Future Where Humans and AI Evolve Together Introduction: I Treat AI as I Would a Human Colleague I..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/on-the-relationship-between-ai-and-humans-haisc-and-a-future-we-build-together/4580591",
+      "fetched_at": "2026-12-24",
+      "id": "73c54d7e5fa6",
+      "zh_title": "探討 AI 與人類的關係：HAISC 以及我們共同建構的未來",
+      "zh_highlights": [
+        "探討將 AI 視為人類同事般的互動方式，並闡述人類與 AI 如何共同演進的未來願景。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-09",
+      "category": "文章快訊",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "highlights": [
+        "Video promoting Nano Banana 3 in Google Flow"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "fetched_at": "2026-12-24",
+      "id": "de9ae6793ae6",
+      "zh_title": "將 Nano Banana 3 帶入 Google Flow 平台",
+      "zh_highlights": [
+        "推出在 Google Flow 中使用 Nano Banana 3 的宣傳影片。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
       "source": "Copilot Blog (Tech Community)",
       "release_date": "2026-12-09",
       "category": "文章快訊",
@@ -2418,7 +5162,7 @@
         "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the tool’s result when it’s ready. Declare…",
         "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. T…",
         "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too.…",
-        "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a ses…",
+        "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while when you create a ses…",
         "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admi…",
         "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API."
       ],
@@ -2438,6 +5182,29 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-08",
+      "category": "文章快訊",
+      "title": "Copilot Studio Credit x Power Automate [Execute Agent and Wait]",
+      "highlights": [
+        "Hi, I need help from someone to help me understand why I'm not being charged / billed for credit. The issue is, currently I build a scheduled AI summary narrative using Power Automate which I pass a JSON sets of data to agent that I built inside Copilot Studio. Inside the agent, a prompt tool use to structure the output as per my requirement."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-credit-x-power-automate-execute-agent-and-wait/m-p/4580315#M341",
+      "fetched_at": "2026-12-24",
+      "id": "43eda1f5853c",
+      "zh_title": "Power Automate 結合 Copilot Studio 執行代理的額度扣款疑問",
+      "zh_highlights": [
+        "探討透過 Power Automate 定期執行 AI 摘要並傳遞 JSON 資料至 Copilot Studio 代理時的點數計費問題。",
+        "代理內部使用 prompt tool 根據需求來結構化輸出結果。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Google (Gemini)",
@@ -2498,6 +5265,30 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-07",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Harness – Preserve Connected Agent Response",
+      "highlights": [
+        "Hello Everyone, We are implementing a reusable Generic Document Readiness Gatekeeper using Copilot Studio and the Microsoft Copilot harness. The Gatekeeper is configured as a connected agent and validates documents before downstream skills are executed. We have successfully tested both instruction-based and skill-based validation approaches."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/microsoft-copilot-harness-preserve-connected-agent-response/m-p/4579787#M339",
+      "fetched_at": "2026-12-24",
+      "id": "bd62175c6dce",
+      "zh_title": "使用 Microsoft Copilot Harness 保留連線代理的回應內容",
+      "zh_highlights": [
+        "實作可重複使用的通用文件備妥檢查器（Generic Document Readiness Gatekeeper），並將其設定為連線代理以驗證下游技能。",
+        "已成功測試基於指令與基於技能的驗證方法。"
+      ],
+      "tags": [
+        "功能更新",
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Google (Gemini)",
@@ -2613,6 +5404,29 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-02",
+      "category": "文章快訊",
+      "title": "Agent can't read text-based PDFs retrieved from a SharePoint URL",
+      "highlights": [
+        "Hi everyone, We built a Copilot Studio agent (generative orchestration, with agent skills) that reads public tender documents and fills in a structured summary. The tender documents are text-based PDFs (selectable text, not scans), stored in SharePoint Online."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/agent-can-t-read-text-based-pdfs-retrieved-from-a-sharepoint-url/m-p/4578439#M334",
+      "fetched_at": "2026-12-24",
+      "id": "ba38feeb25ef",
+      "zh_title": "Copilot Studio 代理無法讀取 SharePoint URL 文字型 PDF 的問題",
+      "zh_highlights": [
+        "建立具備生成式協調與代理技能的 Copilot Studio 代理，旨在讀取並總結儲存在 SharePoint Online 的公開標案 PDF 文件。",
+        "遭遇代理無法正確讀取文字型 PDF 的狀況。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -2820,11 +5634,43 @@
         "ChatGPT 圖片 2.6 ｜ Cowork 使用 ChatGPT Images 2.6 來生成圖片。 ｜ 產生圖片",
         "控制本機瀏覽器操作 ｜ Cowork 可以在使用者的裝置上執行 Microsoft Edge 的網頁任務，使用該使用者的瀏覽器設定檔及現有登入紀錄。管理員可以控制誰可以使用本機瀏覽器動作，以及這些動作可以存取哪些網站。 ｜ 管理 Copilot Cowork 的本機瀏覽器使用",
         "在 Copilot Cowork 與 Chat 中使用專案 ｜ 在 Copilot Cowork 和 Chat 中使用專案，將相關任務、指示與情境整合在一起。 ｜ 在 Copilot Cowork 與 Chat 中使用專案",
-        "Mistral Large 4 型號 ｜ 用於日常文件與資料處理。 Mistral Large 4 是一款開放權重模型，從未包含在 Auto 裡。 ｜ 開源與開放權重模型"
+        "Mistral Large 4 型號 ｜ 用於日常文件與資料處理。 Mistral Large 4 是一款開放權重模型，從未包含在 Auto 裡。 ｜ 開源與開放權重模型",
+        "Claude Opus 5.6 模型 ｜ Opus 5.6 可在模型選擇器中取得，適用於複雜且高風險的工作。 ｜ 為 Cowork 選擇模型",
+        "Claude Sonnet 5.6 模型 ｜ Sonnet 5.6 可在模型選擇器中選用，作為日常工作中高效的選擇。 ｜ 為 Cowork 選擇模型"
       ],
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#new-features",
-      "fetched_at": "2026-12-22",
+      "fetched_at": "2026-12-25",
       "id": "afded84b6e82"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12",
+      "category": "文章快訊",
+      "title": "Microsoft Designer Outage: Projects, Media and Image Generation Not Working Since 13 December 2026",
+      "highlights": [
+        "Microsoft Designer service failure and inaccessible projects Since the evening of 13 December 2026, Microsoft Designer has stopped functioning correctly. I'm experiencing several problems:..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-designer-outage-projects-media-and-image-generation-not-working-since-/4582293",
+      "fetched_at": "2026-12-24",
+      "id": "9b7b3c828fc0",
+      "zh_title": "Microsoft Designer 自 2026 年 12 月 13 日起發生專案、多媒體與圖像生成故障",
+      "ai_summary": "Microsoft Designer 自 2026 年 12 月 13 日晚間起停止正常運作，導致專案無法存取、多媒體與圖像生成功能失效。",
+      "zh_highlights": [
+        "Microsoft Designer 自 2026 年 12 月 13 日晚間起停止正常運作，導致專案無法存取、多媒體與圖像生成功能失效。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "高",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "Microsoft Designer",
+        "圖像生成",
+        "災情"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -2840,6 +5686,29 @@
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements",
       "fetched_at": "2026-12-22",
       "id": "e2aed9b17730"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-30",
+      "category": "文章快訊",
+      "title": "Understanding the Different Types of Harnesses in Microsoft Copilot Studio and When to Use Them",
+      "highlights": [
+        "I would like to understand the different types of harnesses available in Microsoft Copilot Studio and their respective purposes. What are the different types of harnesses available in Copilot Studio? What is the purpose of each harness, and how do they differ from one another? In which scenarios should we use a particular harness? What are the key…"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/understanding-the-different-types-of-harnesses-in-microsoft/m-p/4577898#M332",
+      "fetched_at": "2026-12-24",
+      "id": "6f16a3c6c04c",
+      "zh_title": "深入解析 Microsoft Copilot Studio 中不同 Harness 類型的應用情境",
+      "zh_highlights": [
+        "探討 Microsoft Copilot Studio 中可用之不同 Harness 類型及其個別目的。",
+        "釐清各種 Harness 的差異以及在特定情境下的最佳使用方式。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -2954,6 +5823,52 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-20",
+      "category": "文章快訊",
+      "title": "Copilot Studio agent: OpenAIModelTokenLimit, ContentFiltered, duplicate replies and raw JSON in chat",
+      "highlights": [
+        "Hi everyone, While testing an agent in Copilot Studio, I’m running into the following errors and would appreciate any guidance. OpenAIModelTokenLimit: “The request is resulting in too much data to handle” The agent returns this error instead of an answer, even for short, single questions."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-agent-openaimodeltokenlimit-contentfiltered/m-p/4575189#M325",
+      "fetched_at": "2026-12-24",
+      "id": "bee443b8a1f0",
+      "zh_title": "Copilot Studio 代理程式常見錯誤與 Token 限制問題討論",
+      "zh_highlights": [
+        "測試 Copilot Studio 代理程式時遇到 OpenAIModelTokenLimit 錯誤。",
+        "即使是簡短的單一問題，系統也回報請求資料過多無法處理。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-20",
+      "category": "文章快訊",
+      "title": "Pass a variable in topic to agent flow",
+      "highlights": [
+        "Hi there, How do we pass an output variable from a topic to be used as input in agent flow? I have stored the output of an action into a variable. In my agent flow, I could not find my variable from my topic. Any advice how to do that? Thank you"
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/pass-a-variable-in-topic-to-agent-flow/m-p/4575021#M324",
+      "fetched_at": "2026-12-24",
+      "id": "ea88a3e1ee06",
+      "zh_title": "如何在 Copilot Studio 主題中傳遞變數至代理程式流程",
+      "zh_highlights": [
+        "探討如何將主題中的輸出變數作為輸入傳遞給代理程式流程。",
+        "使用者在流程中無法直接找到已儲存動作輸出的變數。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
       "release_date": "2026-11-20",
@@ -2983,6 +5898,36 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-11-19",
+      "category": "文章快訊",
+      "title": "Office at Ignite 2026: From apps to agentic system of work",
+      "highlights": [
+        "Work no longer happens in a silo. A single project can start as a question in an AI chat, become a Word draft, turn into a PowerPoint deck, and end as a decision in an email thread. People expect their context, and their AI, to come along at every step."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/office-at-ignite-2026-from-apps-to-agentic-system-of-work/ba-p/4572226",
+      "fetched_at": "2026-12-24",
+      "id": "3a200ff2af9e",
+      "zh_title": "Ignite 2026 Office 發表：從應用程式邁向代理式工作系統",
+      "ai_summary": "介紹工作不再侷限於單一孤島，AI 聊天、Word 草稿、PowerPoint 簡報與郵件串流將能無縫銜接上下文與 AI 支援。",
+      "zh_highlights": [
+        "介紹工作不再侷限於單一孤島，AI 聊天、Word 草稿、PowerPoint 簡報與郵件串流將能無縫銜接上下文與 AI 支援。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Ignite 2026",
+        "Office",
+        "agents"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Google (Gemini)",
@@ -3015,6 +5960,80 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-11-18",
+      "category": "文章快訊",
+      "title": "What's new in Copilot Cowork at Ignite 2026",
+      "highlights": [
+        "Copilot Cowork is changing how work gets done. Sellers turn a quarter of account activity into a business review deck and follow-up plan. Finance teams pull forecasts from several workbooks into a board-ready variance memo."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-copilot-cowork-at-ignite-2026/ba-p/4572242",
+      "fetched_at": "2026-12-24",
+      "id": "b763b45a137c",
+      "zh_title": "Ignite 2026 中 Copilot Cowork 的最新功能",
+      "ai_summary": "介紹 Copilot Cowork 如何協助銷售團隊將帳戶活動轉為商業檢報與追蹤計畫，以及財務團隊彙整多個活頁簿產出差異備忘錄。",
+      "zh_highlights": [
+        "介紹 Copilot Cowork 如何協助銷售團隊將帳戶活動轉為商業檢報與追蹤計畫，以及財務團隊彙整多個活頁簿產出差異備忘錄。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Cowork",
+        "Ignite 2026",
+        "新功能"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-11-18",
+      "category": "文章快訊",
+      "title": "Home: Your starting place for work in the Microsoft Copilot app",
+      "highlights": [
+        "Work rarely begins and ends with a single request. A quick question turns into a document, a launch plan grows into a weeks-long project, and some tasks need to keep moving after you step away. As AI takes on more of that work, using it should get simpler, without making you choose from a growing list of tools before you begin."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/home-your-starting-place-for-work-in-the-microsoft-copilot-app/ba-p/4573945",
+      "fetched_at": "2026-12-24",
+      "id": "09983b7b07fa",
+      "zh_title": "Microsoft Copilot App 推出全新的 Home 工作起點功能",
+      "zh_highlights": [
+        "協助使用者在單一請求之外，更順暢地處理從快速問題到長期專案的各種日常工作任務。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Blog (Tech Community)",
+      "release_date": "2026-11-18",
+      "category": "文章快訊",
+      "title": "Learning Agent: Build AI and Copilot skills through everyday work",
+      "highlights": [
+        "Earlier this year, we introduced Learning Agent in Microsoft 365 Copilot as the enterprise learning front door to help employees build their AI fluency in the flow of work. Since then, we have seen customers roll out Learning Agent alongside Copilot to help their employees get a jump start on using AI."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/learning-agent-build-ai-and-copilot-skills-through-everyday-work/ba-p/4573000",
+      "fetched_at": "2026-12-24",
+      "id": "b4e602681a4a",
+      "zh_title": "Learning Agent 協助員工在日常工作中建立 AI 與 Copilot 技能",
+      "zh_highlights": [
+        "作為企業學習的前端入口，協助員工在日常工作流程中提升 AI 熟練度。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -3286,6 +6305,29 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-16",
+      "category": "文章快訊",
+      "title": "Copilot Studio Agent Unable to Retrieve Information from Attached Knowledge Base",
+      "highlights": [
+        "Hi everyone, I have built an agent in Copilot Studio that validates tasks against predefined criteria stored in its knowledge base. The issue I am facing is that the agent is unable to retrieve information from the attached knowledge base. Whenever it attempts to validate a task, it responds that the required knowledge base criteria are unavailable."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-agent-unable-to-retrieve-information-from/m-p/4573675#M321",
+      "fetched_at": "2026-12-24",
+      "id": "998c2091eca6",
+      "zh_title": "Copilot Studio 代理程式無法從附加知識庫檢索資訊問題",
+      "zh_highlights": [
+        "建置用於驗證任務的代理程式時，無法從附加的知識庫中取得資訊。",
+        "代理程式在嘗試驗證任務時，回應所需的知識庫標準無法使用。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
       "vendor": "Anthropic (Claude)",
       "source": "API Release Notes",
       "release_date": "2026-11-16",
@@ -3311,6 +6353,29 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-15",
+      "category": "文章快訊",
+      "title": "Copilot Studio MCP Runtime Only Loads 3 Tools While Tool Configuration Discovers 7",
+      "highlights": [
+        "Copilot Studio MCP Runtime Only Exposes First 3 Tools Although MCP Discovery Finds All Tools I'm encountering what appears to be a Copilot Studio MCP runtime issue and would appreciate urgent guidance from Microsoft engineering or anyone who has successfully resolved a similar problem."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/copilot-studio-mcp-runtime-only-loads-3-tools-while-tool/m-p/4573528#M320",
+      "fetched_at": "2026-12-24",
+      "id": "16ed2658b83c",
+      "zh_title": "Copilot Studio MCP 執行階段僅載入三個工具之異常探討",
+      "zh_highlights": [
+        "工具設定可發現七個工具，但 Copilot Studio MCP 執行階段僅載入前三個工具。",
+        "遭遇 MCP 執行階段問題，尋求微軟工程團隊或相關解決方案。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -3539,6 +6604,29 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-11-05",
+      "category": "文章快訊",
+      "title": "Architecting Multi-Agent Systems in Copilot Studio: Orchestration, Delegation, and Handoffs",
+      "highlights": [
+        "Executive Summary As enterprise conversational AI matures, organizations quickly run into the \"Monolithic Agent Dilemma\": a single bot tasked with answering IT questions, navigating HR benefits, generating financial forecasts, and resetting passwords quickly becomes unmanageable."
+      ],
+      "url": "https://techcommunity.microsoft.com/t5/copilot-studio/architecting-multi-agent-systems-in-copilot-studio-orchestration/m-p/4570448#M306",
+      "fetched_at": "2026-12-24",
+      "id": "5532b7255450",
+      "zh_title": "在 Copilot Studio 中架構多代理程式系統：協調與委派",
+      "zh_highlights": [
+        "探討企業對話式 AI 發展成熟所面臨的單一代理程式困境。",
+        "單一機器人需同時處理 IT、HR、財務與密碼重設等任務時將難以管理。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Google (Gemini)",
@@ -4461,6 +7549,28 @@
       "source": "Announcements",
       "release_date": "",
       "category": "官方公告",
+      "title": "Previewing the Model Hardware Standard",
+      "highlights": [
+        "We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers."
+      ],
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "fetched_at": "2026-12-24",
+      "id": "3bfed50e8945",
+      "zh_title": "Anthropic 開放 Model Hardware Standard 研究預覽版",
+      "zh_highlights": [
+        "針對首批科學研究實驗室與先進製造商，推出 Model Hardware Standard (MHS) 的研究預覽。"
+      ],
+      "tags": [
+        "開發者/API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-24"
+    },
+    {
+      "vendor": "Anthropic (Claude)",
+      "source": "Announcements",
+      "release_date": "",
+      "category": "官方公告",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "highlights": [
         "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
@@ -4534,7 +7644,17 @@
       ],
       "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "fetched_at": "2026-12-23",
-      "id": "2c4de68436ef"
+      "id": "2c4de68436ef",
+      "zh_title": "物理學家 Christopher Stubbs 加入 Anthropic 長期利益信託",
+      "zh_highlights": [
+        "前哈佛大學科學學院院長兼實驗物理學家 Dr. Christopher Stubbs 加入 Anthropic 長期利益信託。",
+        "為信託帶來數十年在觀測宇宙學與精密量測領域的科學專業知識。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -4547,7 +7667,17 @@
       ],
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "fetched_at": "2026-12-23",
-      "id": "bb76c24ed670"
+      "id": "bb76c24ed670",
+      "zh_title": "Anthropic 擴大資安驗證計畫以支援合規資安專家",
+      "zh_highlights": [
+        "推出全新且擴大版本的 Cyber Verification Program。",
+        "向符合資格的資安專業人員提供先進的網路能力與降低阻擋的分類器。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -4560,7 +7690,17 @@
       ],
       "url": "https://www.anthropic.com/news/claude-frontier-academy",
       "fetched_at": "2026-12-23",
-      "id": "6185d6d8e8cd"
+      "id": "6185d6d8e8cd",
+      "zh_title": "Anthropic 投資 1 億美元成立 Claude Frontier Academy 培育工程師",
+      "zh_highlights": [
+        "Anthropic 投資 1 億美元於 Claude Frontier Academy，計畫於 2027 年底前培訓 10,000 名 Frontier Deployed Engineers。",
+        "來自 Accenture、Bain、CBA、Deloitte、McKinsey、Morgan Stanley 與 Novo Nordisk 的首批學員已經展開培訓。"
+      ],
+      "tags": [
+        "教學彙整"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -4573,7 +7713,17 @@
       ],
       "url": "https://www.anthropic.com/news/barclays-scales-claude",
       "fetched_at": "2026-12-23",
-      "id": "e74f38bcc907"
+      "id": "e74f38bcc907",
+      "zh_title": "英國巴克萊銀行導入 Claude 以升級全球營運與客戶體驗",
+      "zh_highlights": [
+        "Barclays 正在擴大與 Anthropic 的策略合作。",
+        "於其全球營運中整合安全且具備企業級標準的 AI 系統。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     },
     {
       "vendor": "Anthropic (Claude)",
@@ -4586,7 +7736,17 @@
       ],
       "url": "https://www.anthropic.com/news/life-sciences-verification-program",
       "fetched_at": "2026-12-23",
-      "id": "744fc83bd38a"
+      "id": "744fc83bd38a",
+      "zh_title": "Anthropic 推出生命科學驗證計畫並放寬生物領域限制",
+      "zh_highlights": [
+        "推出 Life Sciences Verification Program（LSVP）計畫。",
+        "讓生命科學專業人員存取 Claude Mythos、Opus 與 Sonnet 模型，並針對生物相關工作提供更具彈性的調整防護措施。"
+      ],
+      "tags": [
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24"
     }
   ]
 }
