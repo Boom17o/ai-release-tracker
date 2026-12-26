@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 16:07",
-  "total_count": 342,
+  "updated_at": "2026-12-26 11:56",
+  "total_count": 365,
   "items": [
     {
       "vendor": "OpenAI",
@@ -654,6 +654,19 @@
       ],
       "priority": "low",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-26",
+      "category": "文章快訊",
+      "title": "restrictions on age",
+      "highlights": [
+        "I need help with Microsoft Copilot on my personal Microsoft account. When I try to use the AI chat feature, I get the following error message: \"Copilot Chat isn't available for your age group. You ca..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/restrictions-on-age/4579981",
+      "fetched_at": "2026-12-26",
+      "id": "764d6937cd52"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -4203,6 +4216,61 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Try computer use in the Gemini app for Mac for free",
+      "title": "",
+      "highlights": [
+        "What: Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web—like pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in…",
+        "Why: Repetitive desktop work often spans local files, apps, and web portals that take dozens of clicks. Expanding computer use to free users lets more people on Mac offload everyday digital chores while staying focused and in control."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "aa15704acd93"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Connect Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac",
+      "title": "",
+      "highlights": [
+        "What: Gemini now connects directly to Apple Mail, Notes, Reminders, Calendar, and Messages—helping you stay on top of buried threads, turn rough notes into plans, and draft replies before anything slips through the cracks.",
+        "Why: Important deadlines, meeting context, and follow-ups are usually scattered across five different Mac apps, making it easy to miss things. Connecting them directly turns buried threads and rough notes into organized plans and ready-to-send drafts from one place."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "d663c4707dcf"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Create ready-to-use files across formats and work side by side in the Gemini app for Mac",
+      "title": "",
+      "highlights": [
+        "What: Go straight from connected folders, CSVs, notes, and PDFs to finished docs, decks, spreadsheets, PDFs, and interactive web apps—whether you work in Google Workspace or downloadable formats (.docx,.pptx,.xlsx,.csv,.md,.pdf).",
+        "Why: Real work shouldn’t stay trapped inside a chat feed—or limited to one file format. Opening Gemini-generated files in a persistent tabbed workspace beside your conversation lets you inspect drafts, make live edits, refine them with Gemini, and walk away with finished work in Drive or on your Mac faster."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "42624f286e64"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-15",
+      "category": "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows",
+      "title": "",
+      "highlights": [
+        "Why: Everyday desktop work on Windows moves fast across apps, folders, and open windows. Quick-access mini chat, local folder workflows, and seamless window sharing help you get more done across your PC without breaking your flow."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "f4c49df093f9"
+    },
+    {
       "vendor": "Microsoft 365 Copilot",
       "source": "Copilot Studio FAQ / Discussions",
       "release_date": "2026-12-15",
@@ -4575,6 +4643,34 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-14",
+      "category": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation",
+      "title": "",
+      "highlights": [
+        "What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works.",
+        "Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "f5161b074e85"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-12-14",
+      "category": "Talk it out, and watch Gemini get to work",
+      "title": "",
+      "highlights": [
+        "What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence.",
+        "Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "1cc8c516a582"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -5900,6 +5996,20 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-19",
+      "category": "Get tasks done across your Mac apps and the web with Computer use",
+      "title": "",
+      "highlights": [
+        "What: With Computer use in the Gemini app for Mac, Gemini can handle multi-step clicking, typing, and form-filling across the desktop apps and websites. It works in its own separate window—so you can watch the live preview, stop anytime in one click, or keep using your screen and cursor uninterrupted.",
+        "Why: Many everyday tasks span desktop apps and websites that don’t connect to each other. Computer use handles the tedious steps in the background so you can save time without giving up your screen or cursor."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "516459168eb1"
+    },
+    {
       "vendor": "Microsoft 365 Copilot",
       "source": "Copilot Blog (Tech Community)",
       "release_date": "2026-11-19",
@@ -6089,6 +6199,76 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Find Ways to Save Time and Money with Tasks in Gemini, now available free of charge",
+      "title": "",
+      "highlights": [
+        "What: Starting now, Tasks in Gemini is rolling out free of charge for hundreds of millions of users in the US, India, Canada, Australia, Japan, and Korea, running on our new Hydrogen 4 model. Tasks in Gemini work on your behalf in the background to tackle multi-step projects and recurring routines to save you time and energy.",
+        "Why: We want to make Gemini the most helpful AI assistant for everyone. By bringing Tasks in Gemini to more people at no cost, we are transforming Gemini from an assistant that simply answers your questions into one that proactively takes action—freeing you up to focus on the work that matters most."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "1d783ba5283e"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Checkout with Google Pay in Tasks in Gemini",
+      "title": "",
+      "highlights": [
+        "What: With Google Pay in Tasks in Gemini, you can ask Gemini to watch for restocks and price drops, reorder everyday household staples within your budget cap, and complete the purchase under your direction. Simply set your item and maximum price limit when starting a Task.",
+        "Why: By bringing single-use Google Pay virtual-card checkout to Tasks in Gemini, Gemini turns “found it” into “done” to save you both time and money, while waiting for your explicit approval before any money moves."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "c68e93d11bee"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Hand off tasks and steer them on the go by texting Gemini",
+      "title": "",
+      "highlights": [
+        "What: You can now text Gemini and manage Tasks in Gemini right from Google Messages or iMessage. After a one-time phone verification at gemini.google.com/channels, you can text a request, snap a photo of a school flyer to add dates to your Google Calendar, or get scheduled check-ins in a private 1:1 thread.",
+        "Why: Everyday to-dos often come up when you are on the go, and switching apps slows you down. You can now text Gemini directly and hand off tasks in seconds, steer multi-step runs in real time by replying, and get timely updates without opening a separate app."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "89aa25d16367"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Forward an email, get the task done",
+      "title": "",
+      "highlights": [
+        "What: You can now email Gemini at gemini@google.com to kick off Tasks in Gemini straight from your inbox. Forward a batch of school emails to add key dates to Google Calendar, spot schedule conflicts, or send over threads and PDFs to sort out medical bills and track insurance renewals.",
+        "Why: Many of your biggest weekly tasks arrive disguised as an email thread or PDF attachment. You can now hand off that busywork with a single forward from the email app you already use—saving you from downloading files, switching tabs, or copying details into spreadsheets and calendars by hand."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "3e02a10f4ca4"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-11-17",
+      "category": "Ask Gemini to call US businesses for you with Tasks in Gemini",
+      "title": "",
+      "highlights": [
+        "What: Calling around to check tire stock or open service bays always seems to happen right when you don’t have 15 minutes to spare or time to wait on long hold. Now, Gemini can place calls on your behalf, even dialing multiple shops at once, scheduling calls during business hours, or placing recurring calls.",
+        "Why: Getting simple answers often means making repetitive phone calls, talking during working hours, or waiting on hold. You can hand off the legwork—bringing back the exact information or confirmation you need without disrupting your day."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "a41750b94433"
     },
     {
       "vendor": "Google (Gemini)",
@@ -7068,6 +7248,48 @@
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-10-13",
+      "category": "Introducing Gemini 4 Argon: our frontier model for complex tasks",
+      "title": "",
+      "highlights": [
+        "What: Starting today, Gemini 4 Argon is rolling out globally for Google AI Pro & Ultra subscribers in the Gemini app. 4 Argon is our newest frontier model, built to take your most complex tasks from start to finish.",
+        "Why: We want to make Gemini the most helpful AI assistant for everyone. With the frontier performance of Gemini 4 Argon, you can now turn your most ambitious ideas into real projects."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "3b37974b19ba"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
+      "category": "Code, prototype, and build with Google Antigravity in the Gemini macOS app",
+      "title": "",
+      "highlights": [
+        "What: Google Antigravity is now built into the Gemini macOS app, so go straight from brainstorming in chat to coding apps, building web experiences, and prototyping ideas. Spin up a coding agent in Antigravity, approve its plan, and head right back to your Gemini chat.",
+        "Why: We want to help you turn ambitious ideas into working code and prototypes faster, right where you already work on your Mac. With Antigravity built into the Gemini app, you get an agentic coding partner that plans, builds, and verifies complex code, making it easier to bring your projects to life."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "d2e4abdb2fcb"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
+      "category": "An easier way to customize how Gemini works for you and more connected apps",
+      "title": "",
+      "highlights": [
+        "What: Open the left menu and click Customize to tailor how Gemini responds and connects to your everyday tools in one place. You can discover apps and add skills so Gemini can tackle your most repetitive tasks, like writing in your style or following your formatting rules. You can connect more than 40 apps or services to get things done in one conversation.",
+        "Why: We want to make Gemini work the way you do. By bringing your favorite apps and custom skills together in a single conversation, Gemini helps you skip the context switching and get more done, faster and easier. Customize is rolling out globally across web, mobile, and the Gemini desktop app on Windows and macOS, for all user tiers."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "9e1105466a08"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-10-13",
       "category": "隆重推出 Gemini 4 Argon：專門處理複雜任務的前沿模型",
       "title": "",
       "highlights": [
@@ -7217,6 +7439,20 @@
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-09-10",
+      "category": "Bring Google Gemini to your PC with the new Windows app",
+      "title": "",
+      "highlights": [
+        "What: The Gemini app is now available on Windows. Press Alt + Space to summon Gemini instantly from anywhere on your PC whenever you need it. You can get quick answers, draft messages, and brainstorm ideas right alongside your active applications. Inside your dedicated desktop workspace, you have access to everything you love about Gemini.",
+        "Why: Your desktop is where you get work done. Bringing Gemini straight to your PC with instant shortcut access keeps you in your flow, making it simple to get answers and create visuals right alongside your everyday tools."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "40bc987a6b2e"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-09-10",
       "category": "全新 Windows 應用程式登場，體驗電腦版 Google Gemini",
       "title": "",
       "highlights": [
@@ -7324,6 +7560,20 @@
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-07-29",
+      "category": "Create and edit with your voice, anywhere on your desktop with Gemini on macOS",
+      "title": "",
+      "highlights": [
+        "What: We’re introducing a new way to work with Gemini using just your voice, right where you are. Press and hold the Fn key to dictate into your active window and have Gemini transcribe your spoken words into clean, polished text directly at your cursor.",
+        "Why: Speaking your thoughts lets you work at the speed of thought—allowing you to ramble, hesitate, or self-correct while Gemini seamlessly makes sense of it. By taking in your screen context and outputting results directly at your cursor in any app, Gemini works right alongside you to keep you in your flow."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "9f8f052e59be"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-07-29",
       "category": "使用 macOS 版 Gemini，隨時隨地透過語音創作和編輯",
       "title": "",
       "highlights": [
@@ -7338,6 +7588,20 @@
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-07-21",
+      "category": "3.6 Flash: An upgraded model for your daily life",
+      "title": "",
+      "highlights": [
+        "What: We’re introducing Gemini 3.6 Flash, an upgraded version of our Flash model, to help you tackle everyday tasks. Try using it for quick tasks like analyzing several documents or multi-step projects like building a working prototype with the Canvas tool. We're excited to bring this model to all Gemini app users globally.",
+        "Why: We want to make Gemini the most helpful AI assistant for everyone. With Gemini 3.6 Flash, you can now tackle your everyday tasks with greater confidence, without choosing between speed and quality."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "bbcf513b0b34"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-07-21",
       "category": "3.6 Flash：升級版模型登場，生活大小事輕鬆搞定",
       "title": "",
       "highlights": [
@@ -7347,6 +7611,20 @@
       "url": "https://gemini.google/release-notes/",
       "fetched_at": "2026-12-23",
       "id": "551f6f05c562"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-06-30",
+      "category": "Hand off the heavy lifting to Gemini Spark, now available in the macOS app",
+      "title": "",
+      "highlights": [
+        "What: Gemini Spark, your personal AI agent, is coming to the Gemini app for macOS. It helps you navigate your digital life by working on tasks on your behalf. Operating autonomously and under your direction, it organizes folders, uses your local files to build documents, and handles complex workflows across Google Workspace.",
+        "Why: We built this to help you automate your daily busywork, from managing local files to streamlining multi-step projects. With Gemini Spark, we are transforming Gemini from an AI assistant that answers your questions into one that actually works proactively on your behalf."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "e6b0bb9e43e6"
     },
     {
       "vendor": "Google (Gemini)",
@@ -7410,6 +7688,47 @@
       "url": "https://learn.microsoft.com/zh-tw/microsoft-365/copilot/cowork/whats-new#enhancements-5",
       "fetched_at": "2026-12-22",
       "id": "46d668bfe1a2"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Gemini Omni is your creative partner for video creation.",
+      "title": "",
+      "highlights": [
+        "What: Gemini Omni helps you create and edit videos as easily as having a conversation. It’s like Nano Banana for videos. Blend any combination of text, photos, and video to create high-quality video. You can even drop yourself right into the action by creating a custom AI avatar that looks and sounds like you.",
+        "Why: We want to empower users to create, regardless of their technical skill set or access to complex software. With Gemini Omni, your natural language is the only tool you need to direct, refine, and produce captivating videos."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "44a6ddef7673"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "Daily Brief is your personalized overview of what matters today.",
+      "title": "",
+      "highlights": [
+        "Why: The hardest part of the day shouldn't be figuring out where to begin. Daily Brief replaces the morning mental gymnastics of checking various apps with a single, prioritized digest so you can save your cognitive energy for the work that really matters."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "a0ac93343cf1"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini App Release Notes (zh-TW)",
+      "release_date": "2026-05-19",
+      "category": "3.5 Flash delivers frontier-level intelligence for your daily life.",
+      "title": "",
+      "highlights": [
+        "What: Gemini 3.5 Flash is our best model yet for getting challenging tasks done quickly and efficiently, giving you frontier-level intelligence at speed. Whether you need help with everyday tasks, like analyzing multiple documents quickly or multi-step projects, like prototyping or vibe coding, 3.5 Flash is designed to navigate real-world complexity and…",
+        "Why: We want to make Gemini the most helpful AI assistant for everyone. With Gemini 3.5 Flash, you can now tackle your everyday tasks with greater confidence, without choosing between speed and quality."
+      ],
+      "url": "https://gemini.google/release-notes/",
+      "fetched_at": "2026-12-26",
+      "id": "df0baa1c1dda"
     },
     {
       "vendor": "Google (Gemini)",
