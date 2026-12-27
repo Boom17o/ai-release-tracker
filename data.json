@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:56",
+  "updated_at": "2026-12-27 11:37",
   "total_count": 365,
   "items": [
     {
@@ -666,7 +666,24 @@
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/restrictions-on-age/4579981",
       "fetched_at": "2026-12-26",
-      "id": "764d6937cd52"
+      "id": "764d6937cd52",
+      "zh_title": "個人帳號使用 Copilot Chat 遇到年齡限制錯誤",
+      "ai_summary": "個人 Microsoft 帳號在使用 AI 聊天功能時出現「Copilot Chat isn't available for your age group」的年齡限制錯誤訊息。",
+      "zh_highlights": [
+        "個人 Microsoft 帳號在使用 AI 聊天功能時出現「Copilot Chat isn't available for your age group」的年齡限制錯誤訊息。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot Chat",
+        "帳號設定",
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-27",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -4645,6 +4662,37 @@
       "ai_enriched_at": "2026-12-23"
     },
     {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-14",
+      "category": "文章快訊",
+      "title": "It’s been three days since Copilot stopped generating images for me.”",
+      "highlights": [
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 78 78 views 1 1 kudo 2 2 replies",
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 79 79 views 1 1 kudo 2 2 replies"
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot/4581943",
+      "fetched_at": "2026-12-27",
+      "id": "38d487fe15e8",
+      "zh_title": "Copilot 無法生成圖片問題已持續三天",
+      "ai_summary": "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。",
+      "zh_highlights": [
+        "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "中",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "圖片生成",
+        "異常",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-24",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini App Release Notes (zh-TW)",
       "release_date": "2026-12-14",
@@ -4694,36 +4742,6 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-24"
-    },
-    {
-      "vendor": "Microsoft 365 Copilot",
-      "source": "Copilot FAQ / Discussions",
-      "release_date": "2026-12-14",
-      "category": "文章快訊",
-      "title": "It’s been three days since Copilot stopped generating images for me.”",
-      "highlights": [
-        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 78 78 views 1 1 kudo 2 2 replies"
-      ],
-      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot/4581943",
-      "fetched_at": "2026-12-24",
-      "id": "38d487fe15e8",
-      "zh_title": "Copilot 無法生成圖片問題已持續三天",
-      "ai_summary": "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。",
-      "zh_highlights": [
-        "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。"
-      ],
-      "ai_category": "異常災情",
-      "impact_scope": "全體用戶",
-      "severity": "中",
-      "action_suggestion": "建議至管理中心確認",
-      "tags": [
-        "圖片生成",
-        "異常",
-        "注意/停用"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-24",
-      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Google (Gemini)",
