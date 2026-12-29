@@ -260,24 +260,35 @@ def truncate_text(text, limit=MAX_HIGHLIGHT_LEN):
     return cut.rstrip() + "…"
 
 
-def extract_date(text):
+def extract_date(text, allow_future=False):
     if not text:
         return None
+
+    today_str = datetime.now(TW_TZ).strftime("%Y-%m-%d")
+
+    def accept(val):
+        if not val or allow_future:
+            return val
+        if len(val) == 10 and val > today_str:
+            return None
+        if len(val) == 7 and val > today_str[:7]:
+            return None
+        return val
 
     m = re.search(r"(20\d{2})\s*年\s*(\d{1,2})\s*月(?:\s*(\d{1,2})\s*日)?", text)
     if m:
         y, mo, d = int(m.group(1)), int(m.group(2)), m.group(3)
         if 1 <= mo <= 12:
             if d and 1 <= int(d) <= 31:
-                return f"{y:04d}-{mo:02d}-{int(d):02d}"
-            return f"{y:04d}-{mo:02d}"
+                return accept(f"{y:04d}-{mo:02d}-{int(d):02d}")
+            return accept(f"{y:04d}-{mo:02d}")
 
     m = re.search(r"\b(20\d{2})[-/.](0?[1-9]|1[0-2])(?:[-/.](0?[1-9]|[12]\d|3[01]))?\b", text)
     if m:
         y, mo, d = int(m.group(1)), int(m.group(2)), m.group(3)
         if d:
-            return f"{y:04d}-{mo:02d}-{int(d):02d}"
-        return f"{y:04d}-{mo:02d}"
+            return accept(f"{y:04d}-{mo:02d}-{int(d):02d}")
+        return accept(f"{y:04d}-{mo:02d}")
 
     m = re.search(
         r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(?:(\d{1,2}),?\s+)?(20\d{2})\b",
@@ -288,8 +299,8 @@ def extract_date(text):
         mo = MONTH_MAP[m.group(1)[:3].lower()]
         d, y = m.group(2), int(m.group(3))
         if d and 1 <= int(d) <= 31:
-            return f"{y:04d}-{mo:02d}-{int(d):02d}"
-        return f"{y:04d}-{mo:02d}"
+            return accept(f"{y:04d}-{mo:02d}-{int(d):02d}")
+        return accept(f"{y:04d}-{mo:02d}")
 
     m = re.search(
         r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d{2})\b",
@@ -299,7 +310,7 @@ def extract_date(text):
     if m:
         d, mo, y = int(m.group(1)), MONTH_MAP[m.group(2)[:3].lower()], int(m.group(3))
         if 1 <= d <= 31:
-            return f"{y:04d}-{mo:02d}-{d:02d}"
+            return accept(f"{y:04d}-{mo:02d}-{d:02d}")
 
     return None
 

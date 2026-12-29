@@ -1532,8 +1532,9 @@
 
     function formatShortDate(dateStr) {
       if (!dateStr) return '近期';
+      const curYear = new Date().getFullYear();
       const m = dateStr.match(/^(\d{4})-(\d{2})-(\d{2})$/);
-      if (m) return `${Number(m[2])}月${Number(m[3])}日`;
+      if (m) return Number(m[1]) === curYear ? `${Number(m[2])}月${Number(m[3])}日` : `${m[1]}年${Number(m[2])}月${Number(m[3])}日`;
       const m2 = dateStr.match(/^(\d{4})-(\d{2})$/);
       if (m2) return `${m2[1]}年${Number(m2[2])}月`;
       return dateStr;
@@ -1687,7 +1688,12 @@
       if (sortMode === 'recommended') {
         filtered.sort((a, b) => b._score - a._score || (b.release_date || '').localeCompare(a.release_date || ''));
       } else {
-        filtered.sort((a, b) => (b.release_date || '').localeCompare(a.release_date || '') || (b.fetched_at || '').localeCompare(a.fetched_at || ''));
+        const today = new Date().toISOString().slice(0, 10);
+        const effDate = (item) => {
+          const d = item.release_date || '';
+          return d > today ? (item.fetched_at || '').slice(0, 10) : d;
+        };
+        filtered.sort((a, b) => effDate(b).localeCompare(effDate(a)) || (b.fetched_at || '').localeCompare(a.fetched_at || ''));
       }
       return filtered;
     }
