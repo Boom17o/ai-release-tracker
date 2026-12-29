@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 12:00",
-  "total_count": 365,
+  "updated_at": "2026-12-29 13:23",
+  "total_count": 377,
   "items": [
     {
       "vendor": "OpenAI",
@@ -654,6 +654,173 @@
       ],
       "priority": "low",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "In development",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "highlights": [
+        "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+        "Status: In development ｜ Target: February CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583881",
+      "fetched_at": "2026-12-29",
+      "id": "33ae631a66a8"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "In development",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+      "highlights": [
+        "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583880",
+      "fetched_at": "2026-12-29",
+      "id": "80bf15e8a474"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "In development",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+      "highlights": [
+        "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.",
+        "Status: In development ｜ Target: February CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583879",
+      "fetched_at": "2026-12-29",
+      "id": "09feab678a4d"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "In development",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC",
+      "highlights": [
+        "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.",
+        "Status: In development ｜ Target: January CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583878",
+      "fetched_at": "2026-12-29",
+      "id": "54814369e931"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "Launched",
+      "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
+      "highlights": [
+        "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.",
+        "Status: Launched ｜ Target: December CY2025"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=513284",
+      "fetched_at": "2026-12-29",
+      "id": "deced92ee505"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "Launched",
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
+      "highlights": [
+        "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.",
+        "Status: Launched ｜ Target: December CY2025"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=515161",
+      "fetched_at": "2026-12-29",
+      "id": "2bfd76a5d62b"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-29",
+      "category": "In development",
+      "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+      "highlights": [
+        "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI, Claude Code, Codex, Cursor, and OpenCode.",
+        "Status: In development ｜ Target: March CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=582581",
+      "fetched_at": "2026-12-29",
+      "id": "b6a933198143"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "Two people built the same Copilot report two different ways. Who tells them?",
+      "highlights": [
+        "In a Copilot workshop I ran for a financial services firm, one person walked the room through how he builds a standard client report with Copilot. The person next to him said she was building the sam..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/two-people-built-the-same-copilot-report-two-different-ways-who-tells-them/4585967",
+      "fetched_at": "2026-12-29",
+      "id": "2daea34a81ab"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "Microsoft 365 Premium: Gmail & Google Drive Connectors Missing in Copilot (India)",
+      "highlights": [
+        "Hi everyone, I'm using Microsoft 365 Premium with a personal Microsoft..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-365-premium-gmail--google-drive-connectors-missing-in-copilot-india/4585219",
+      "fetched_at": "2026-12-29",
+      "id": "c6ea0bb44632"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "Workspace VS a Channel",
+      "highlights": [
+        "as a new user it's not at all clear to me whether I should be using a workspace for a project or a channel. Ideally I feel I should be able to create a workspace within a channel So the channel might..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/workspace-vs-a-channel/4585210",
+      "fetched_at": "2026-12-29",
+      "id": "5e5c0e473c5c"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "Display of mathematical equations in Copilot.",
+      "highlights": [
+        "Hello! The display of mathematical equations in Copilot is erratic. Sometimes formal often just something like this appears in place of formulas: \\ {\\partial y}\\neq 0} Servic..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/display-of-mathematical-equations-in-copilot-/4585025",
+      "fetched_at": "2026-12-29",
+      "id": "0e939beedbc0",
+      "zh_title": "Copilot 數學公式顯示異常",
+      "ai_summary": "使用者回報 Copilot 在顯示數學公式時出現不穩定狀況，有時會直接顯示原始碼而非正確格式。",
+      "zh_highlights": [
+        "使用者回報 Copilot 在顯示數學公式時出現不穩定狀況，有時會直接顯示原始碼而非正確格式。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "特定應用",
+      "severity": "中",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot",
+        "數學公式",
+        "異常"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-29",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -3038,6 +3205,43 @@
       ],
       "priority": "high",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "AI Studio Changelog",
+      "release_date": "2026-12-22",
+      "category": "Changelog",
+      "title": "",
+      "highlights": [
+        "Agent templates, stateful managed agents, and baseenvironment",
+        "deprecation (effective January 15, 2027): Released versioned",
+        "Agent templates",
+        "(/v1beta/agents/templates), PATCH /v1beta/agents/{id}, and persistent",
+        "agent-owned environments (environment and environmentid on Agent) on",
+        "v1beta. Managed agents created with environment or from a template",
+        "provision a persistent sandbox reused automatically across interactions",
+        "(omit environment on interactions.create to resume it, and deleting the"
+      ],
+      "url": "https://aistudio.google.com/docs/changelog#12-22-2026",
+      "fetched_at": "2026-12-29",
+      "id": "3f80732f9ef3",
+      "zh_title": "Google AI Studio 代理程式範本與環境重大變更",
+      "ai_summary": "Google 發布代理程式範本、具狀態受管代理程式等更新，並宣布部分舊版 v1beta 代理程式範本與環境將於 2027 年 1 月 15 日起停用。",
+      "zh_highlights": [
+        "Google 發布代理程式範本、具狀態受管代理程式等更新，並宣布部分舊版 v1beta 代理程式範本與環境將於 2027 年 1 月 15 日起停用。"
+      ],
+      "ai_category": "重大變更",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "高",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "Agents",
+        "注意/停用",
+        "API"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-29",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
