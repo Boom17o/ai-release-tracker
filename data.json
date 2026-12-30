@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 13:23",
-  "total_count": 377,
+  "updated_at": "2026-12-30 12:19",
+  "total_count": 383,
   "items": [
     {
       "vendor": "OpenAI",
@@ -658,6 +658,186 @@
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "M365 Roadmap (Copilot)",
+      "release_date": "2026-12-30",
+      "category": "In development",
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "highlights": [
+        "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving.",
+        "Status: In development ｜ Target: February CY2027"
+      ],
+      "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583883",
+      "fetched_at": "2026-12-30",
+      "id": "1d84671b35cd",
+      "zh_title": "Copilot Studio: 針對 GCCHigh 環境的 Agent 觸發機制",
+      "ai_summary": "允許 Agent 依據事件或排程自動回應，減少手動操作並持續推進工作。預計於 2027 年 2 月推出。",
+      "zh_highlights": [
+        "允許 Agent 依據事件或排程自動回應，減少手動操作並持續推進工作。預計於 2027 年 2 月推出。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot Studio",
+        "Agents",
+        "GCCHigh"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-30",
+      "category": "文章快訊",
+      "title": "Copilot persistent memory not working with Microsoft 365 Premium in Brazil",
+      "highlights": [
+        "Hi everyone, I'm a Microsoft 365 Premium subscriber in Brazil, and I've been having trouble getting Copilot's persistent memory features to work. On my Samsung Android phone, the \"Reference saved m..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot-persistent-memory-not-working-with-microsoft-365-premium-in-brazil/4585880",
+      "fetched_at": "2026-12-30",
+      "id": "32965ed5c0b8",
+      "zh_title": "巴西 Microsoft 365 Premium 用戶回報 Copilot 持久記憶功能失效",
+      "ai_summary": "有巴西的 M365 Premium 訂閱用戶在 Samsung Android 手機上遇到 Copilot 持久記憶與儲存參考功能無法運作的問題。",
+      "zh_highlights": [
+        "有巴西的 M365 Premium 訂閱用戶在 Samsung Android 手機上遇到 Copilot 持久記憶與儲存參考功能無法運作的問題。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "特定應用",
+      "severity": "中",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Android",
+        "記憶功能",
+        "異常"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-30",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Update – Missing Projects, Lost Work and No Support Response",
+      "highlights": [
+        "Dear Microsoft Team, I am writing to express my serious dissatisfaction with the Copilot updates introduced in recent months. What was once a useful platform for long-term projects has become..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-copilot-update-%E2%80%93-missing-projects-lost-work-and-no-support-response/4585589",
+      "fetched_at": "2026-12-30",
+      "id": "8a9f19e43aaf",
+      "zh_title": "用戶反映 Microsoft Copilot 更新導致專案遺失與工作遺失且無支援回應",
+      "ai_summary": "使用者抱怨近幾個月的 Copilot 更新導致長期專案遺失、工作內容遺失，且未收到客服支援回應。",
+      "zh_highlights": [
+        "使用者抱怨近幾個月的 Copilot 更新導致長期專案遺失、工作內容遺失，且未收到客服支援回應。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "高",
+      "action_suggestion": "建議通知IT或治理單位",
+      "tags": [
+        "更新災情",
+        "專案遺失",
+        "客服"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2026-12-30",
+      "category": "文章快訊",
+      "title": "Prebuilt agent templates or custom agents in Copilot Studio: which got you to production faster?",
+      "highlights": [
+        "Hi everyone, I'd like to hear how teams are actually choosing between starting from a ready-made agent template and building a custom agent from scratch. On paper, a template looks quicker: th..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/prebuilt-agent-templates-or-custom-agents-in-copilot-studio-which-got-you-to-pro/4585840",
+      "fetched_at": "2026-12-30",
+      "id": "c04d44efae47",
+      "zh_title": "Copilot Studio 討論：預建 Agent 範本與自訂 Agent 的上線效率比較",
+      "ai_summary": "社群討論團隊在實務上如何選擇從現成的 Agent 範本開始，或是從頭建立自訂 Agent 以更快達成量產。",
+      "zh_highlights": [
+        "社群討論團隊在實務上如何選擇從現成的 Agent 範本開始，或是從頭建立自訂 Agent 以更快達成量產。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Copilot Studio",
+        "範本",
+        "開發討論"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "60 of our biggest announcements in 2026",
+      "highlights": [
+        "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "fetched_at": "2026-12-30",
+      "id": "0b37f9d2b198",
+      "zh_title": "Google 發布 2026 年度 60 項重大公告回顧",
+      "ai_summary": "Google 整理了 2026 年在產品、硬體與 AI 領域推出的 60 項重大發表與更新視覺內容。",
+      "zh_highlights": [
+        "Google 整理了 2026 年在產品、硬體與 AI 領域推出的 60 項重大發表與更新視覺內容。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Google",
+        "Gemini",
+        "2026回顧"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Google (Gemini)",
+      "source": "Gemini Blog",
+      "release_date": "2026-12-29",
+      "category": "文章快訊",
+      "title": "The latest AI news we announced in December 2026",
+      "highlights": [
+        "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "fetched_at": "2026-12-30",
+      "id": "1793fdddced0",
+      "zh_title": "Google 2026年12月最新 AI 消息與模型更新",
+      "ai_summary": "Gemini Blog 公布了 2026 年 12 月的最新 AI 訊息，包含 Gemini Titanium、Nano Banana 3 與 Lyria 4 等模型相關內容。",
+      "zh_highlights": [
+        "Gemini Blog 公布了 2026 年 12 月的最新 AI 訊息，包含 Gemini Titanium、Nano Banana 3 與 Lyria 4 等模型相關內容。"
+      ],
+      "ai_category": "模型發布",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Gemini",
+        "模型發布"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "M365 Roadmap (Copilot)",
       "release_date": "2026-12-29",
       "category": "In development",
       "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
@@ -667,7 +847,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583881",
       "fetched_at": "2026-12-29",
-      "id": "33ae631a66a8"
+      "id": "33ae631a66a8",
+      "zh_title": "Copilot Studio: GCC High 環境支援工作流程共同擁有與協同編輯",
+      "ai_summary": "創作者可在 GCC High 環境中與其他用戶共享工作流程並設定為共同擁有者，以便共同檢視、編輯與管理。",
+      "zh_highlights": [
+        "創作者可在 GCC High 環境中與其他用戶共享工作流程並設定為共同擁有者，以便共同檢視、編輯與管理。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "中",
+      "action_suggestion": "建議通知IT或治理單位",
+      "tags": [
+        "Copilot Studio",
+        "工作流程",
+        "GCC High"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -681,7 +878,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583880",
       "fetched_at": "2026-12-29",
-      "id": "80bf15e8a474"
+      "id": "80bf15e8a474",
+      "zh_title": "Copilot Studio: GCC 環境支援工作流程共同擁有與協同編輯",
+      "ai_summary": "創作者可在 GCC 環境中與其他用戶共享工作流程並設定為共同擁有者，以便共同檢視、編輯與管理。",
+      "zh_highlights": [
+        "創作者可在 GCC 環境中與其他用戶共享工作流程並設定為共同擁有者，以便共同檢視、編輯與管理。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "中",
+      "action_suggestion": "建議通知IT或治理單位",
+      "tags": [
+        "Copilot Studio",
+        "工作流程",
+        "GCC"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -695,7 +909,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583879",
       "fetched_at": "2026-12-29",
-      "id": "09feab678a4d"
+      "id": "09feab678a4d",
+      "zh_title": "Copilot Studio: GCC High 環境支援以服務主體作為工作流程擁有者",
+      "ai_summary": "在 GCC High 環境中，工作流程的擁有者可以改為服務主體（Microsoft Entra 應用程式註冊），而非具名使用者帳戶。",
+      "zh_highlights": [
+        "在 GCC High 環境中，工作流程的擁有者可以改為服務主體（Microsoft Entra 應用程式註冊），而非具名使用者帳戶。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "IT/管理員",
+      "severity": "中",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "Copilot Studio",
+        "服務主體",
+        "GCC High"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -709,7 +940,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=583878",
       "fetched_at": "2026-12-29",
-      "id": "54814369e931"
+      "id": "54814369e931",
+      "zh_title": "Copilot Studio: GCC 環境支援以服務主體作為工作流程擁有者",
+      "ai_summary": "在 GCC 環境中，工作流程現在可以由服務主體（Microsoft Entra 應用程式註冊）擁有，取代原先的具名使用者帳戶。",
+      "zh_highlights": [
+        "在 GCC 環境中，工作流程現在可以由服務主體（Microsoft Entra 應用程式註冊）擁有，取代原先的具名使用者帳戶。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "IT/管理員",
+      "severity": "中",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "Copilot Studio",
+        "服務主體",
+        "GCC"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -723,7 +971,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=513284",
       "fetched_at": "2026-12-29",
-      "id": "deced92ee505"
+      "id": "deced92ee505",
+      "zh_title": "Microsoft 365 Copilot 整合 SharePoint Server",
+      "ai_summary": "客戶現在可以將 Microsoft 365 Copilot 連接到 SharePoint Server，利用 Copilot 連接器來查詢和管理企業文件。",
+      "zh_highlights": [
+        "客戶現在可以將 Microsoft 365 Copilot 連接到 SharePoint Server，利用 Copilot 連接器來查詢和管理企業文件。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "IT/管理員",
+      "severity": "中",
+      "action_suggestion": "建議通知IT或治理單位",
+      "tags": [
+        "SharePoint",
+        "Connectors",
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -737,7 +1002,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=515161",
       "fetched_at": "2026-12-29",
-      "id": "2bfd76a5d62b"
+      "id": "2bfd76a5d62b",
+      "zh_title": "Microsoft 365 Copilot 整合 PagerDuty 擴充功能",
+      "ai_summary": "客戶可以透過 Copilot 連接器將 M365 Copilot 與 PagerDuty 連線，以存取升級策略與值班排班表。",
+      "zh_highlights": [
+        "客戶可以透過 Copilot 連接器將 M365 Copilot 與 PagerDuty 連線，以存取升級策略與值班排班表。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "中",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "PagerDuty",
+        "Extensibility",
+        "Agents"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -751,7 +1033,24 @@
       ],
       "url": "https://www.microsoft.com/zh-tw/microsoft-365/roadmap?featureid=582581",
       "fetched_at": "2026-12-29",
-      "id": "b6a933198143"
+      "id": "b6a933198143",
+      "zh_title": "Power Automate 推出桌面流程 AI 程式碼助理 MCP 伺服器",
+      "ai_summary": "推出 Power Automate for desktop MCP 伺服器公開預覽，讓開發者能使用慣用的 AI 程式碼助理（如 GitHub Copilot CLI、Claude Code 等）來建立與維護桌面流程。",
+      "zh_highlights": [
+        "推出 Power Automate for desktop MCP 伺服器公開預覽，讓開發者能使用慣用的 AI 程式碼助理（如 GitHub Copilot CLI、Claude Code 等）來建立與維護桌面流程。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Power Automate",
+        "MCP",
+        "GitHub Copilot"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -764,7 +1063,24 @@
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/two-people-built-the-same-copilot-report-two-different-ways-who-tells-them/4585967",
       "fetched_at": "2026-12-29",
-      "id": "2daea34a81ab"
+      "id": "2daea34a81ab",
+      "zh_title": "不同使用者透過 Copilot 建立相同報表的討論",
+      "ai_summary": "在金融服務公司的 Copilot 工作坊中，兩位參與者展示了使用 Copilot 以兩種不同方式建立相同標準客戶報表的情況。",
+      "zh_highlights": [
+        "在金融服務公司的 Copilot 工作坊中，兩位參與者展示了使用 Copilot 以兩種不同方式建立相同標準客戶報表的情況。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Workshop",
+        "Reporting",
+        "注意/停用"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -777,7 +1093,24 @@
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-365-premium-gmail--google-drive-connectors-missing-in-copilot-india/4585219",
       "fetched_at": "2026-12-29",
-      "id": "c6ea0bb44632"
+      "id": "c6ea0bb44632",
+      "zh_title": "Microsoft 365 Premium：Copilot 中缺少 Gmail 與 Google Drive 連接器（印度）",
+      "ai_summary": "有使用者反映在個人帳戶的 Microsoft 365 Premium 中，於 Copilot 內找不到 Gmail 與 Google Drive 連接器。",
+      "zh_highlights": [
+        "有使用者反映在個人帳戶的 Microsoft 365 Premium 中，於 Copilot 內找不到 Gmail 與 Google Drive 連接器。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "特定應用",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Gmail",
+        "Google Drive",
+        "Connectors"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -790,7 +1123,24 @@
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/workspace-vs-a-channel/4585210",
       "fetched_at": "2026-12-29",
-      "id": "5e5c0e473c5c"
+      "id": "5e5c0e473c5c",
+      "zh_title": "Workspace 與 Channel 的使用混淆",
+      "ai_summary": "新用戶反映在專案中不易區分該使用 Workspace 還是 Channel，並期望能在 Channel 內建立 Workspace。",
+      "zh_highlights": [
+        "新用戶反映在專案中不易區分該使用 Workspace 還是 Channel，並期望能在 Channel 內建立 Workspace。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Workspace",
+        "Channel",
+        "使用體驗"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-30",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
@@ -4874,10 +5224,11 @@
       "highlights": [
         "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 78 78 views 1 1 kudo 2 2 replies",
         "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 79 79 views 1 1 kudo 2 2 replies",
-        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 81 81 views 1 1 kudo 2 2 replies"
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 81 81 views 1 1 kudo 2 2 replies",
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 82 82 views 1 1 kudo 2 2 replies"
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot/4581943",
-      "fetched_at": "2026-12-28",
+      "fetched_at": "2026-12-30",
       "id": "38d487fe15e8",
       "zh_title": "Copilot 無法生成圖片問題已持續三天",
       "ai_summary": "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。",
