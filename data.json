@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 12:19",
-  "total_count": 383,
+  "updated_at": "2026-12-31 12:29",
+  "total_count": 386,
   "items": [
     {
       "vendor": "OpenAI",
@@ -654,6 +654,95 @@
       ],
       "priority": "low",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-31",
+      "category": "文章快訊",
+      "title": "basic version of Copilot Chat—available to school",
+      "highlights": [
+        "Has the model update for the basic version of Copilot Chat—available to school users—been discontinued? Previously, I could select \"Deep Thinking\" (GPT-5.6-sol), but now only \"Automatic\" is available..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/basic-version-of-copilot-chat%E2%80%94available-to-school/4586443",
+      "fetched_at": "2026-12-31",
+      "id": "ae08b2c76419",
+      "zh_title": "學校版基礎 Copilot Chat 模型選項變更",
+      "ai_summary": "學校版 Copilot Chat 用戶反應先前可選擇的深度思考模式已消失，目前僅剩自動模式可使用。",
+      "zh_highlights": [
+        "學校版 Copilot Chat 用戶反應先前可選擇的深度思考模式已消失，目前僅剩自動模式可使用。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "特定應用",
+      "severity": "中",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot Chat",
+        "教育版",
+        "注意/停用"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-31",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-31",
+      "category": "文章快訊",
+      "title": "Microsoft Copilot Cannot Access OneDrive or Local Files and ZIP Uploads Fail",
+      "highlights": [
+        "Hello Microsoft Community, I'm experiencing several issues with Microsoft Copilot: I cannot upload ZIP files to Copilot. Copilot cannot access files stored in my personal OneDrive account. Copil..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/microsoft-copilot-cannot-access-onedrive-or-local-files-and-zip-uploads-fail/4586381",
+      "fetched_at": "2026-12-31",
+      "id": "c1c92fb9bb73",
+      "zh_title": "Microsoft Copilot 無法存取 OneDrive、本機檔案且 ZIP 上傳失敗",
+      "ai_summary": "用戶回報在使用 Microsoft Copilot 時，遭遇無法上傳 ZIP 檔案以及無法存取個人 OneDrive 儲存空間等異常狀況。",
+      "zh_highlights": [
+        "用戶回報在使用 Microsoft Copilot 時，遭遇無法上傳 ZIP 檔案以及無法存取個人 OneDrive 儲存空間等異常狀況。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "全體用戶",
+      "severity": "高",
+      "action_suggestion": "建議至管理中心確認",
+      "tags": [
+        "OneDrive",
+        "檔案上傳",
+        "異常災情"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-31",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12-31",
+      "category": "文章快訊",
+      "title": "How can a Copilot research contributor seek recognition or MVP nomination?",
+      "highlights": [
+        "Hello everyone, I am a multilingual researcher with more than twenty years of experience in languages, comparative religion, and AI training. Over a long period, across two Microsoft accounts, I..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/how-can-a-copilot-research-contributor-seek-recognition-or-mvp-nomination/4586369",
+      "fetched_at": "2026-12-31",
+      "id": "bc504eaf8983",
+      "zh_title": "Copilot 研究貢獻者如何尋求肯定或 MVP 提名",
+      "ai_summary": "多語研究與 AI 訓練貢獻者詢問如何為其長期的研究與貢獻爭取 MVP 提名或相關肯定。",
+      "zh_highlights": [
+        "多語研究與 AI 訓練貢獻者詢問如何為其長期的研究與貢獻爭取 MVP 提名或相關肯定。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "全體用戶",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "社群討論",
+        "MVP"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-31",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
