@@ -1,660 +1,7 @@
 {
-  "updated_at": "2026-12-31 12:29",
+  "updated_at": "2027-01-01 12:45",
   "total_count": 386,
   "items": [
-    {
-      "vendor": "OpenAI",
-      "source": "Release Notes (zh-TW)",
-      "release_date": "2026-12-23",
-      "category": "產品發布",
-      "title": "將於 2027 年 1 月 15 日終止對搭載 Intel 處理器的 Mac 的支援",
-      "highlights": [
-        "自 2027 年 1 月 15 日起，OpenAI 將不再為搭載 Intel 處理器的 Mac 上的 ChatGPT 桌面版應用程式、Codex CLI（包括 codex exec）和 Codex IDE 擴充功能提供官方支援。已安裝的版本不會停用。",
-        "請確認你的 Mac 使用哪種處理器，以瞭解這項變更對你的影響。如果你的 Mac 已搭載 Apple 晶片，但執行的是 Intel 版 ChatGPT 或 Codex，你可以在同一部 Mac 上安裝原生版本。"
-      ],
-      "url": "https://openai.com/zh-Hant/products/release-notes/",
-      "fetched_at": "2026-12-23",
-      "id": "f9776b9add36"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "一般更新",
-      "title": "",
-      "highlights": [
-        "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "3ea668909f30",
-      "zh_title": "終止支援 Intel 架構 Mac 的 ChatGPT 桌面應用程式與 Codex 工具",
-      "zh_highlights": [
-        "OpenAI 將於 2027 年 1 月 15 日終止對 Intel 架構 Mac 上的 ChatGPT 桌面 app、Codex CLI 及 Codex IDE 擴充功能的官方支援。",
-        "現有的安裝不會被停用，使用者可透過檢查 Mac 處理器來了解是否受影響。"
-      ],
-      "tags": [
-        "注意/停用"
-      ],
-      "priority": "high",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Your dot on Apple Watch",
-      "title": "",
-      "highlights": [
-        "You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch. You can also add shortcuts for chat, dictation, and voice calls to your watch face.",
-        "Once you sign in with your iPhone, your watch can connect over Wi-Fi or cellular on its own. You can leave your phone at home and talk to your dot through ChatGPT while you walk.",
-        "You’ll need an active dot, watchOS 26 or later, and the latest ChatGPT app on your paired iPhone. Regular ChatGPT conversations aren’t available on Apple Watch.",
-        "The ChatGPT watch app is available to eligible ChatGPT Plus, Pro, and Business users ages 18 and older globally. It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "46af9fce918f",
-      "zh_title": "推出 Apple Watch 專用 ChatGPT 應用程式與互動功能",
-      "zh_highlights": [
-        "全新 Apple Watch 版 ChatGPT app 支援查看訊息、輸入或語音回覆、發起語音通話，並可加入錶面捷徑。",
-        "登入 iPhone 後手錶可透過 Wi-Fi 或行動網路獨立連線，將手機留在家中也能使用。",
-        "適用於全球 18 歲以上符合資格的 ChatGPT Plus、Pro 與 Business 用戶，watchOS 需為 26 或更新版本。",
-        "不支援 Enterprise、Edu、Healthcare 工作區及啟用 Advanced Account Security 的帳號。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Use Reminders, Contacts, Home and Alarms on iPhone",
-      "title": "",
-      "highlights": [
-        "ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up a contact and create a reminder to call them tomorrow, turn off the living room lights or set an alarm. You can manage alarms you set in ChatGPT from the Alarms plugin settings. They won’t appear in the Clock app.",
-        "To get started, just ask your dot or ChatGPT to connect, or go to the Plugin directory in ChatGPT, choose an app and review the permissions it requests. Learn more in Connecting and managing app accounts in ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "e6600b922d25",
-      "zh_title": "iPhone 版 ChatGPT 支援存取提醒事項、聯絡人、智慧家庭與鬧鐘",
-      "zh_highlights": [
-        "iPhone 上的 ChatGPT Plus 與 Pro 用戶可要求尋找聯絡人、建立提醒事項、控制智慧燈泡或設定鬧鐘。",
-        "透過 ChatGPT 設定的鬧鐘可在外掛程式設定中管理，不會顯示於內建的 Clock app 中。",
-        "可透過向 dot 或 ChatGPT 詢問來開始使用，或至外掛程式目錄選擇應用程式並檢視權限。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Email your dot on ChatGPT Plus",
-      "title": "",
-      "highlights": [
-        "We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "03e562b13778",
-      "zh_title": "ChatGPT Plus 用戶專屬：為 dot 啟用電子郵件收發功能",
-      "zh_highlights": [
-        "OpenAI 正在向 ChatGPT Plus 用戶推出 dot 電子郵件功能，用戶可為 dot 申領專屬信箱。",
-        "可從收件匣指派任務、轉寄郵件執行緒或附件，或將 dot 副本（CC）至對話中協助處理，dot 也能回信與發送更新。",
-        "使用此功能無須將個人收件匣連線至 ChatGPT。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Updated voices in Read Aloud",
-      "title": "",
-      "highlights": [
-        "Open ChatGPT on the web (this setting is unavailable on mobile apps.)",
-        "Go to Settings → Voice → Read Aloud → Model.",
-        "Select Legacy.",
-        "This setting is only available on the web, but your choice applies across all your devices. You can switch back to Latest at any time during this period. On January 5, 2027, we’ll retire the Legacy model and remove the model selection setting. If you’re still using Legacy, you’ll automatically switch to the new model."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "371236b26955",
-      "zh_title": "Read Aloud 朗讀功能更新與舊版語音模型退場時程",
-      "zh_highlights": [
-        "網頁版用戶可前往 Settings 至 Voice 中的 Read Aloud 模型設定選擇 Legacy。",
-        "選擇設定會套用至所有裝置，但此設定僅限網頁版操作。",
-        "OpenAI 將於 2027 年 1 月 5 日退役 Legacy 模型並移除模型選單，屆時將自動切換至新模型。"
-      ],
-      "tags": [
-        "注意/停用"
-      ],
-      "priority": "high",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Chat and Work are now in one place",
-      "title": "",
-      "highlights": [
-        "We're simplifying the ChatGPT experience so you no longer have to switch between Chat and Work tabs to get things done. From a quick question to your most ambitious project, you can now do it all in one conversation. As part of this update, we’re removing the separate Chat and Work tabs."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "23362da1429b",
-      "zh_title": "ChatGPT 整合聊天與工作介面，取消分頁切換",
-      "zh_highlights": [
-        "簡化 ChatGPT 操作體驗，不再需要切換 Chat 與 Work 分頁。",
-        "單一對話即可同時處理日常提問與大型專案。",
-        "在此更新中，系統已正式移除獨立的 Chat 與 Work 分頁。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Skydive in ChatGPT for Mac",
-      "title": "",
-      "highlights": [
-        "With Skydive, you can ask ChatGPT to show you how to do something on your Mac or do it for you. For example, while you’re working on a presentation, you can ask “How do I change this chart?” and Skydive can point to the right controls. Then say “Make it a bar chart and move the legend to the right” and watch Skydive make the changes.",
-        "To get started, select Skydive at the bottom of the sidebar in the ChatGPT app for Mac and follow the prompts to give it permission to see your screen and interact with your apps. You can speak or type, change direction as you go, or select Stop at any time.",
-        "Skydive is rolling out to Pro users outside the European Economic Area, the UK, and Switzerland, and to ChatGPT Business users with a Premium seat everywhere ChatGPT is available. Learn more."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "3e9f23bec631",
-      "zh_title": "推出 ChatGPT for Mac 的 Skydive 功能，協助操作電腦畫面",
-      "zh_highlights": [
-        "透過 Skydive 功能，可讓 ChatGPT 指導或直接在 Mac 上協助操作應用程式。",
-        "支援語音或文字指令，可隨時更改方向或停止操作。",
-        "目前正向歐洲經濟區、英國與瑞士以外的 Pro 用戶，以及全球 ChatGPT Business 頂級席位用戶推出。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "GPT-6.3 Astra in ChatGPT",
-      "title": "",
-      "highlights": [
-        "We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "b9f93a628e26",
-      "zh_title": "ChatGPT 正式導入 GPT-6.3 Astra 模型提升多工效能",
-      "zh_highlights": [
-        "推出 GPT-6.3 Astra，全面提升程式碼編寫、視覺設計與分析能力。",
-        "可將草圖轉為適用於手機與桌機的網站，或比較兩份報告的證據差異。",
-        "在 Codex 中，Astra 可遵循專案慣例並測試所做的變更。"
-      ],
-      "tags": [
-        "模型發布",
-        "功能更新"
-      ],
-      "priority": "high",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Analyze uploaded videos with GPT-6.3 Astra",
-      "title": "",
-      "highlights": [
-        "With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate, and audio support varies by model and client.",
-        "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans. Access to audio and video analysis can differ between Work and Codex, even on the same account. In a managed workspace, access can also depend on your workspace settings.",
-        "For supported file formats and troubleshooting, see Analyze uploaded videos with Video Understanding."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "05eb8c36d9fa",
-      "zh_title": "透過 GPT-6.3 Astra 分析上傳的影片與影音內容",
-      "zh_highlights": [
-        "使用 GPT-6.3 Astra 可針對上傳影片中的畫面與聲音內容進行提問。",
-        "支援附加螢幕錄影並查詢警示音響起前的畫面變化細節。",
-        "適用於 ChatGPT Work 與 Codex 的 Plus、Pro、Business 及 Enterprise 方案符合條件的用戶。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Analyze uploaded audio with GPT-6.3 Astra",
-      "title": "",
-      "highlights": [
-        "Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans. Access to audio can differ between Work and Codex. In ChatGPT Work or Codex on the ChatGPT desktop app, start a new conversation with GPT‑6.3 Astra and attach an audio file."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "c4d099cad2b0",
-      "zh_title": "透過 GPT-6.3 Astra 支援上傳與分析音訊檔案",
-      "zh_highlights": [
-        "具備 Audio Understanding 功能的 GPT-6.3 Astra 正在 ChatGPT Work 與 Codex 方案中推出。",
-        "不同方案或工具間的音訊存取權限可能會有所差異。",
-        "可在桌面版應用程式中透過 GPT-6.3 Astra 開始新對話並附加音訊檔案。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Advanced and Standard Voice retired in ChatGPT",
-      "title": "",
-      "highlights": [
-        "As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default.",
-        "How to use Voice with video",
-        "Eligible subscribers can still share live video or their screen in the ChatGPT app for iOS and Android.",
-        "Tap Voice (the waveform icon) to start a conversation.",
-        "Tap the plus (+) button, then More.",
-        "Choose Live video to share what your camera sees, or Share screen to show what’s on your screen.",
-        "If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation. These features still use Advanced Voice. You don’t need to change your settings. Learn more."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "3fdee04394fd",
-      "zh_title": "ChatGPT 正式淘汰傳統語音功能並預設啟用 GPT-Live",
-      "zh_highlights": [
-        "官方已全面停用傳統的 Advanced 和 Standard Voice，現在 ChatGPT Voice 預設改用 GPT-Live。",
-        "符合資格的訂戶仍可在 iOS 與 Android 的 ChatGPT 應用程式中使用即時視訊或畫面分享功能。"
-      ],
-      "tags": [
-        "注意/停用",
-        "功能更新"
-      ],
-      "priority": "high",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Shop your ChatGPT Images Designs and Merchandise",
-      "title": "",
-      "highlights": [
-        "Now you can order custom gifts with designs you create using ChatGPT Images.",
-        "Create a new image on Instant by describing an idea or uploading a photo.",
-        "On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop. Don’t see the option? Ask “How can I order this?” in the same chat.",
-        "Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout.",
-        "Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "fbdcedf12463",
-      "zh_title": "透過 ChatGPT Images 打造個人化設計並直接訂製周邊商品",
-      "zh_highlights": [
-        "使用者現在可以將透過 ChatGPT Images 產生的設計或上傳的照片製作成客製化禮品與周邊商品。",
-        "結帳與出貨由合作夥伴 Fourthwall 負責處理，此功能目前僅在美國推出。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Connect your lab results and find healthcare appointments in ChatGPT",
-      "title": "",
-      "highlights": [
-        "You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results. Learn more about Health in ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "698d7bdf9618",
-      "zh_title": "在 ChatGPT 中連結 Labcorp 與 Quest Diagnostics 檢驗報告",
-      "zh_highlights": [
-        "使用者現在可以將來自 Labcorp 與 Quest Diagnostics 的檢驗報告連結至 ChatGPT 中的 Health 功能。",
-        "可檢視檢驗數據隨時間的變化趨勢，或協助準備下次看診時要詢問醫生的問題。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Email your dot",
-      "title": "",
-      "highlights": [
-        "You can now give your dot its own email address and send it tasks from your inbox. Forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.",
-        "For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone.",
-        "You don’t need to connect your inbox. Your dot can only respond to emails and instructions from you.",
-        "To get started, ask your dot to set up an email address, or you can set it up from your dot’s profile on web and desktop.",
-        "Rolling out globally to ChatGPT Pro and Business plans. On Enterprise, email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings.",
-        "Learn more about setting up and using your dot’s email"
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "3ba9215c0fbb",
-      "zh_title": "為您的 dot 設定專屬電子郵件地址以接收並處理任務",
-      "zh_highlights": [
-        "使用者可為 dot 指派專屬電子郵件地址，透過轉寄郵件串、附件或將其設為副本（CC）來交辦任務。",
-        "針對 ChatGPT Enterprise 用戶，此電子郵件功能在預覽期間預設為關閉，管理員可於後台手動啟用。"
-      ],
-      "tags": [
-        "功能更新",
-        "管理員/合規"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Real Estate Agent in ChatGPT",
-      "title": "",
-      "highlights": [
-        "The Real Estate Agent plugin helps residential real estate agents prepare listing and marketing materials, compare properties, organize deal deadlines, and draft client follow-ups. Find Real Estate Agent in Plugins in ChatGPT, or browse the Real Estate collection for related tools.",
-        "Available on web and desktop for ChatGPT Free, Go, Plus, Pro, and ChatGPT Business Standard and Premium. Some workflows require a separate app connection or depend on the tools available in your account."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "0c2b9aef7f87",
-      "zh_title": "推出 Real Estate Agent 插件協助房仲業者處理行銷與行政作業",
-      "zh_highlights": [
-        "Real Estate Agent 插件可協助住宅不動產經紀人準備物件刊登與行銷素材、比較房產、管理交易期限及草擬客戶追蹤信件。",
-        "支援網頁版與桌面版，適用於多種 ChatGPT 個人與企業方案。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Composer predictions for ChatGPT Pro",
-      "title": "",
-      "highlights": [
-        "Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead.",
-        "Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "09ec30b24f1a",
-      "zh_title": "ChatGPT Pro 的 Composer predictions 功能正式結束預覽",
-      "zh_highlights": [
-        "Composer predictions 功能現已正式推出，會在對話回覆後提供下一步訊息建議。",
-        "桌面或網頁版按下 Tab 鍵、行動版按下空白鍵即可將建議加入訊息框並進行編輯。",
-        "產生建議不需額外費用或消耗額度，僅在發送訊息時計入一般用量限制與計費。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Tax Checkup in ChatGPT",
-      "title": "",
-      "highlights": [
-        "Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.",
-        "Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup.",
-        "Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation.",
-        "For more information, see: Finances in ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "757e831f4c6b",
-      "zh_title": "推出 Tax Checkup 工具協助美國用戶整理報稅資訊",
-      "zh_highlights": [
-        "Tax Checkup 協助用戶收集與組織報稅資訊，並預估應繳稅額或退稅金額以及適用之減免。",
-        "目前正逐步向美國地區符合資格的 Free、Go、Plus 與 Pro 用戶推出。",
-        "此工具不代為申報或付款，用戶須自行核對記錄並於需要時諮詢專業稅務人員。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Edit plugins directly in ChatGPT",
-      "title": "",
-      "highlights": [
-        "You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills.",
-        "Learn more about editing plugins."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "5d2745026f09",
-      "zh_title": "支援直接在 ChatGPT 內編輯外掛程式而無需開啟對話",
-      "zh_highlights": [
-        "具備編輯權限的用戶現在可以直接在 ChatGPT 中修改外掛程式。",
-        "視覺化編輯器支援更新單一指令、修正參考檔案、重新命名、更改描述及增刪技能。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland",
-      "title": "",
-      "highlights": [
-        "Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland. Your dot is a proactive assistant in ChatGPT that can keep working between conversations."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "fed0c56dfd18",
-      "zh_title": "Dots 主動式助理擴大開放給支援地區的 Plus 與 Pro 用戶",
-      "zh_highlights": [
-        "滿 18 歲的 ChatGPT Plus 用戶可在支援地區使用 Dots。",
-        "歐洲經濟區 (EEA)、英國和瑞士的滿 18 歲 ChatGPT Pro 用戶現在也可以使用 Dots。",
-        "Dots 是 ChatGPT 中的主動式助理，能在對話之間持續運作。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "An updated ChatGPT mobile experience",
-      "title": "",
-      "highlights": [
-        "We’re also gradually rolling out an updated mobile experience to ChatGPT Plus, Pro, and Business users, including those on iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "cd35d8f7c14f",
-      "zh_title": "推出更新的 ChatGPT 行動版體驗與標籤列自訂功能",
-      "zh_highlights": [
-        "正逐步向 Plus、Pro 與 Business 用戶（包含 iPhone Duo 用戶）推出更新的行動體驗。",
-        "用戶可以將最愛的功能釘選到標籤列，並透過「更多」標籤探索更多功能。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "low",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Sign in to websites with 1Password in ChatGPT Work and dots",
-      "title": "",
-      "highlights": [
-        "You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model. When you’re prompted to sign in, select 1Password."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "07a0c9d0c4a9",
-      "zh_title": "ChatGPT 整合 1Password：企業版工作區安全登入網站",
-      "zh_highlights": [
-        "支援 ChatGPT Plus、Pro 與 Business 方案的 ChatGPT Work 使用 1Password。",
-        "使用者可直接從已連結的 1Password 選擇並核准已儲存的登入資訊。",
-        "密碼不會揭露給 AI 模型，保障企業帳號存取安全。"
-      ],
-      "tags": [
-        "功能更新",
-        "管理員/合規"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Updated Salesforce workflows in ChatGPT (beta)",
-      "title": "",
-      "highlights": [
-        "The updated Salesforce plugin brings more sales, marketing, and revenue operations work into ChatGPT. If your workspace has access, you can use the Salesforce data and workflows your team already works with.",
-        "Sales Cloud. Review deals at risk, prepare for customer meetings, draft follow-ups, and prepare updates to opportunities.",
-        "Marketing Cloud. Draft targeted campaigns for review, assess performance, and identify what to improve.",
-        "Revenue Cloud. Use Salesforce product and pricing data to build or revise quotes and route them through Salesforce for approval.",
-        "Use the Salesforce plugin across ChatGPT, in voice or with your dot. For example, you can talk through what’s changed on an account using voice in ChatGPT, then ask your dot to keep the meeting brief up to date and flag changes in Slack. Access to individual workflows, voice, and dots depends on your plan and workspace settings."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "a7cbfecb902f",
-      "zh_title": "更新版 Salesforce 工作流程（Beta）：串聯業務、行銷與營收作業",
-      "zh_highlights": [
-        "更新版 Salesforce 插件將更多銷售、行銷與營收營運工作帶入 ChatGPT。",
-        "支援 Sales Cloud 檢視風險交易、Prepare 客戶會議及更新機會。",
-        "支援 Marketing Cloud 草擬與評估行銷活動，以及 Revenue Cloud 建立與修訂報價單。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "medium",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Find movies and showtimes in ChatGPT",
-      "title": "",
-      "highlights": [
-        "ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider’s website. Ask about a movie, theater, or location to plan your next trip to the movies.",
-        "Movie search is rolling out gradually in the United States on ChatGPT Free, Go, and Plus, and when you’re not signed in. It may not be available to everyone yet. You don’t need to connect to a ticket-provider account to search. Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats.",
-        "For more information, see Searching the web with ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "1173b45d7c6b",
-      "zh_title": "ChatGPT 新增電影與場次搜尋功能",
-      "zh_highlights": [
-        "ChatGPT 現在可協助尋找附近上映的電影、比較戲院與場次，並開啟供應商網站的購票連結。",
-        "美國地區正在逐步向 ChatGPT Free、Go 與 Plus 以及未登入用戶推出。",
-        "購票作業於 Fandango 進行，ChatGPT 本身不直接購買門票或保留座位。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "low",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Buy gift cards directly in ChatGPT",
-      "title": "",
-      "highlights": [
-        "We’re introducing a new way to buy digital gift cards directly in ChatGPT, alongside existing retailer options.",
-        "This is rolling out in the United States on ChatGPT web and desktop. When Buy a gift card appears in Settings, choose an amount and design, then send your gift card. Recipients can redeem their gift card at chatgpt.com/redeem and use the balance for eligible subscription and credit purchases on ChatGPT web.",
-        "Learn how to buy and redeem OpenAI gift cards."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "d83a9d2c8460",
-      "zh_title": "直接在 ChatGPT 購買數位禮品卡",
-      "zh_highlights": [
-        "推出直接在 ChatGPT 內購買數位禮品卡的新方式，適用於 ChatGPT 網頁版與桌面版。",
-        "美國地區使用者可在設定中選擇金額與設計並發送禮品卡。",
-        "收件人可在 chatgpt.com/redeem 兌換餘額，用於購買 ChatGPT 網頁版的符合資格訂閱與點數。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "low",
-      "ai_enriched_at": "2026-12-23"
-    },
-    {
-      "vendor": "OpenAI",
-      "source": "ChatGPT Release Notes",
-      "release_date": "2026-12-23",
-      "category": "Find live events in ChatGPT",
-      "title": "",
-      "highlights": [
-        "ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. Search for events in a city or at a venue, review the event details, and follow a ticket-provider link to buy tickets on the provider’s website. Live event results or ticket links do not reserve a ticket; purchases must be completed to secure a ticket.",
-        "Live event search is rolling out gradually in the United States for paid and free ChatGPT users, excluding Teams, Business, and Enterprise.",
-        "For more information, see Searching the web with ChatGPT."
-      ],
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "fetched_at": "2026-12-23",
-      "id": "3e129ebb19a6",
-      "zh_title": "ChatGPT 推出即時活動搜尋功能",
-      "zh_highlights": [
-        "ChatGPT 可協助探索演唱會、體育賽事、喜劇與戲劇等即時活動。",
-        "使用者可搜尋特定城市或場地的活動細節，並透過供應商連結前往購買。",
-        "美國地區的付費與免費 ChatGPT 用戶（不含 Teams、Business 與 Enterprise）正逐步推出。"
-      ],
-      "tags": [
-        "功能更新"
-      ],
-      "priority": "low",
-      "ai_enriched_at": "2026-12-23"
-    },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Copilot FAQ / Discussions",
@@ -3505,6 +2852,659 @@
       "ai_enriched_at": "2026-12-24"
     },
     {
+      "vendor": "OpenAI",
+      "source": "Release Notes (zh-TW)",
+      "release_date": "2026-12-23",
+      "category": "產品發布",
+      "title": "將於 2027 年 1 月 15 日終止對搭載 Intel 處理器的 Mac 的支援",
+      "highlights": [
+        "自 2027 年 1 月 15 日起，OpenAI 將不再為搭載 Intel 處理器的 Mac 上的 ChatGPT 桌面版應用程式、Codex CLI（包括 codex exec）和 Codex IDE 擴充功能提供官方支援。已安裝的版本不會停用。",
+        "請確認你的 Mac 使用哪種處理器，以瞭解這項變更對你的影響。如果你的 Mac 已搭載 Apple 晶片，但執行的是 Intel 版 ChatGPT 或 Codex，你可以在同一部 Mac 上安裝原生版本。"
+      ],
+      "url": "https://openai.com/zh-Hant/products/release-notes/",
+      "fetched_at": "2026-12-23",
+      "id": "f9776b9add36"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "一般更新",
+      "title": "",
+      "highlights": [
+        "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled. Check which processor your Mac uses to see how this change affects you."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3ea668909f30",
+      "zh_title": "終止支援 Intel 架構 Mac 的 ChatGPT 桌面應用程式與 Codex 工具",
+      "zh_highlights": [
+        "OpenAI 將於 2027 年 1 月 15 日終止對 Intel 架構 Mac 上的 ChatGPT 桌面 app、Codex CLI 及 Codex IDE 擴充功能的官方支援。",
+        "現有的安裝不會被停用，使用者可透過檢查 Mac 處理器來了解是否受影響。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Your dot on Apple Watch",
+      "title": "",
+      "highlights": [
+        "You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch. You can also add shortcuts for chat, dictation, and voice calls to your watch face.",
+        "Once you sign in with your iPhone, your watch can connect over Wi-Fi or cellular on its own. You can leave your phone at home and talk to your dot through ChatGPT while you walk.",
+        "You’ll need an active dot, watchOS 26 or later, and the latest ChatGPT app on your paired iPhone. Regular ChatGPT conversations aren’t available on Apple Watch.",
+        "The ChatGPT watch app is available to eligible ChatGPT Plus, Pro, and Business users ages 18 and older globally. It is not available for Enterprise, Edu, or Healthcare workspaces, or in any workspace that requires single sign-on. Standard multi-factor authentication works, but you can’t currently sign in with Advanced Account Security turned on."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "46af9fce918f",
+      "zh_title": "推出 Apple Watch 專用 ChatGPT 應用程式與互動功能",
+      "zh_highlights": [
+        "全新 Apple Watch 版 ChatGPT app 支援查看訊息、輸入或語音回覆、發起語音通話，並可加入錶面捷徑。",
+        "登入 iPhone 後手錶可透過 Wi-Fi 或行動網路獨立連線，將手機留在家中也能使用。",
+        "適用於全球 18 歲以上符合資格的 ChatGPT Plus、Pro 與 Business 用戶，watchOS 需為 26 或更新版本。",
+        "不支援 Enterprise、Edu、Healthcare 工作區及啟用 Advanced Account Security 的帳號。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Use Reminders, Contacts, Home and Alarms on iPhone",
+      "title": "",
+      "highlights": [
+        "ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up a contact and create a reminder to call them tomorrow, turn off the living room lights or set an alarm. You can manage alarms you set in ChatGPT from the Alarms plugin settings. They won’t appear in the Clock app.",
+        "To get started, just ask your dot or ChatGPT to connect, or go to the Plugin directory in ChatGPT, choose an app and review the permissions it requests. Learn more in Connecting and managing app accounts in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "e6600b922d25",
+      "zh_title": "iPhone 版 ChatGPT 支援存取提醒事項、聯絡人、智慧家庭與鬧鐘",
+      "zh_highlights": [
+        "iPhone 上的 ChatGPT Plus 與 Pro 用戶可要求尋找聯絡人、建立提醒事項、控制智慧燈泡或設定鬧鐘。",
+        "透過 ChatGPT 設定的鬧鐘可在外掛程式設定中管理，不會顯示於內建的 Clock app 中。",
+        "可透過向 dot 或 ChatGPT 詢問來開始使用，或至外掛程式目錄選擇應用程式並檢視權限。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Email your dot on ChatGPT Plus",
+      "title": "",
+      "highlights": [
+        "We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "03e562b13778",
+      "zh_title": "ChatGPT Plus 用戶專屬：為 dot 啟用電子郵件收發功能",
+      "zh_highlights": [
+        "OpenAI 正在向 ChatGPT Plus 用戶推出 dot 電子郵件功能，用戶可為 dot 申領專屬信箱。",
+        "可從收件匣指派任務、轉寄郵件執行緒或附件，或將 dot 副本（CC）至對話中協助處理，dot 也能回信與發送更新。",
+        "使用此功能無須將個人收件匣連線至 ChatGPT。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Updated voices in Read Aloud",
+      "title": "",
+      "highlights": [
+        "Open ChatGPT on the web (this setting is unavailable on mobile apps.)",
+        "Go to Settings → Voice → Read Aloud → Model.",
+        "Select Legacy.",
+        "This setting is only available on the web, but your choice applies across all your devices. You can switch back to Latest at any time during this period. On January 5, 2027, we’ll retire the Legacy model and remove the model selection setting. If you’re still using Legacy, you’ll automatically switch to the new model."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "371236b26955",
+      "zh_title": "Read Aloud 朗讀功能更新與舊版語音模型退場時程",
+      "zh_highlights": [
+        "網頁版用戶可前往 Settings 至 Voice 中的 Read Aloud 模型設定選擇 Legacy。",
+        "選擇設定會套用至所有裝置，但此設定僅限網頁版操作。",
+        "OpenAI 將於 2027 年 1 月 5 日退役 Legacy 模型並移除模型選單，屆時將自動切換至新模型。"
+      ],
+      "tags": [
+        "注意/停用"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Chat and Work are now in one place",
+      "title": "",
+      "highlights": [
+        "We're simplifying the ChatGPT experience so you no longer have to switch between Chat and Work tabs to get things done. From a quick question to your most ambitious project, you can now do it all in one conversation. As part of this update, we’re removing the separate Chat and Work tabs."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "23362da1429b",
+      "zh_title": "ChatGPT 整合聊天與工作介面，取消分頁切換",
+      "zh_highlights": [
+        "簡化 ChatGPT 操作體驗，不再需要切換 Chat 與 Work 分頁。",
+        "單一對話即可同時處理日常提問與大型專案。",
+        "在此更新中，系統已正式移除獨立的 Chat 與 Work 分頁。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Skydive in ChatGPT for Mac",
+      "title": "",
+      "highlights": [
+        "With Skydive, you can ask ChatGPT to show you how to do something on your Mac or do it for you. For example, while you’re working on a presentation, you can ask “How do I change this chart?” and Skydive can point to the right controls. Then say “Make it a bar chart and move the legend to the right” and watch Skydive make the changes.",
+        "To get started, select Skydive at the bottom of the sidebar in the ChatGPT app for Mac and follow the prompts to give it permission to see your screen and interact with your apps. You can speak or type, change direction as you go, or select Stop at any time.",
+        "Skydive is rolling out to Pro users outside the European Economic Area, the UK, and Switzerland, and to ChatGPT Business users with a Premium seat everywhere ChatGPT is available. Learn more."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3e9f23bec631",
+      "zh_title": "推出 ChatGPT for Mac 的 Skydive 功能，協助操作電腦畫面",
+      "zh_highlights": [
+        "透過 Skydive 功能，可讓 ChatGPT 指導或直接在 Mac 上協助操作應用程式。",
+        "支援語音或文字指令，可隨時更改方向或停止操作。",
+        "目前正向歐洲經濟區、英國與瑞士以外的 Pro 用戶，以及全球 ChatGPT Business 頂級席位用戶推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "GPT-6.3 Astra in ChatGPT",
+      "title": "",
+      "highlights": [
+        "We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "b9f93a628e26",
+      "zh_title": "ChatGPT 正式導入 GPT-6.3 Astra 模型提升多工效能",
+      "zh_highlights": [
+        "推出 GPT-6.3 Astra，全面提升程式碼編寫、視覺設計與分析能力。",
+        "可將草圖轉為適用於手機與桌機的網站，或比較兩份報告的證據差異。",
+        "在 Codex 中，Astra 可遵循專案慣例並測試所做的變更。"
+      ],
+      "tags": [
+        "模型發布",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Analyze uploaded videos with GPT-6.3 Astra",
+      "title": "",
+      "highlights": [
+        "With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate, and audio support varies by model and client.",
+        "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans. Access to audio and video analysis can differ between Work and Codex, even on the same account. In a managed workspace, access can also depend on your workspace settings.",
+        "For supported file formats and troubleshooting, see Analyze uploaded videos with Video Understanding."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "05eb8c36d9fa",
+      "zh_title": "透過 GPT-6.3 Astra 分析上傳的影片與影音內容",
+      "zh_highlights": [
+        "使用 GPT-6.3 Astra 可針對上傳影片中的畫面與聲音內容進行提問。",
+        "支援附加螢幕錄影並查詢警示音響起前的畫面變化細節。",
+        "適用於 ChatGPT Work 與 Codex 的 Plus、Pro、Business 及 Enterprise 方案符合條件的用戶。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Analyze uploaded audio with GPT-6.3 Astra",
+      "title": "",
+      "highlights": [
+        "Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans. Access to audio can differ between Work and Codex. In ChatGPT Work or Codex on the ChatGPT desktop app, start a new conversation with GPT‑6.3 Astra and attach an audio file."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "c4d099cad2b0",
+      "zh_title": "透過 GPT-6.3 Astra 支援上傳與分析音訊檔案",
+      "zh_highlights": [
+        "具備 Audio Understanding 功能的 GPT-6.3 Astra 正在 ChatGPT Work 與 Codex 方案中推出。",
+        "不同方案或工具間的音訊存取權限可能會有所差異。",
+        "可在桌面版應用程式中透過 GPT-6.3 Astra 開始新對話並附加音訊檔案。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Advanced and Standard Voice retired in ChatGPT",
+      "title": "",
+      "highlights": [
+        "As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default.",
+        "How to use Voice with video",
+        "Eligible subscribers can still share live video or their screen in the ChatGPT app for iOS and Android.",
+        "Tap Voice (the waveform icon) to start a conversation.",
+        "Tap the plus (+) button, then More.",
+        "Choose Live video to share what your camera sees, or Share screen to show what’s on your screen.",
+        "If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation. These features still use Advanced Voice. You don’t need to change your settings. Learn more."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3fdee04394fd",
+      "zh_title": "ChatGPT 正式淘汰傳統語音功能並預設啟用 GPT-Live",
+      "zh_highlights": [
+        "官方已全面停用傳統的 Advanced 和 Standard Voice，現在 ChatGPT Voice 預設改用 GPT-Live。",
+        "符合資格的訂戶仍可在 iOS 與 Android 的 ChatGPT 應用程式中使用即時視訊或畫面分享功能。"
+      ],
+      "tags": [
+        "注意/停用",
+        "功能更新"
+      ],
+      "priority": "high",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Shop your ChatGPT Images Designs and Merchandise",
+      "title": "",
+      "highlights": [
+        "Now you can order custom gifts with designs you create using ChatGPT Images.",
+        "Create a new image on Instant by describing an idea or uploading a photo.",
+        "On mobile, tap the shopping bag in the bottom-left corner of the image ChatGPT creates. On the web, hover over the image and click Shop. Don’t see the option? Ask “How can I order this?” in the same chat.",
+        "Choose a product, preview your design and add it to your cart. Check out with our partner Fourthwall, who’ll print and ship your gift. You’ll see an estimated delivery date at checkout.",
+        "Ordering is rolling out in the U.S. only. It’s available for new images created in that chat. To use an existing image, upload it or choose it from your Library and ask ChatGPT to recreate it. Not all product types are supported, and we’re working to expand the catalog over time."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "fbdcedf12463",
+      "zh_title": "透過 ChatGPT Images 打造個人化設計並直接訂製周邊商品",
+      "zh_highlights": [
+        "使用者現在可以將透過 ChatGPT Images 產生的設計或上傳的照片製作成客製化禮品與周邊商品。",
+        "結帳與出貨由合作夥伴 Fourthwall 負責處理，此功能目前僅在美國推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Connect your lab results and find healthcare appointments in ChatGPT",
+      "title": "",
+      "highlights": [
+        "You can now connect your lab results from Labcorp and Quest Diagnostics to Health in ChatGPT to see how they’ve changed over time or prepare questions for your next doctor’s visit. Open Health in ChatGPT to connect your lab results. Learn more about Health in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "698d7bdf9618",
+      "zh_title": "在 ChatGPT 中連結 Labcorp 與 Quest Diagnostics 檢驗報告",
+      "zh_highlights": [
+        "使用者現在可以將來自 Labcorp 與 Quest Diagnostics 的檢驗報告連結至 ChatGPT 中的 Health 功能。",
+        "可檢視檢驗數據隨時間的變化趨勢，或協助準備下次看診時要詢問醫生的問題。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Email your dot",
+      "title": "",
+      "highlights": [
+        "You can now give your dot its own email address and send it tasks from your inbox. Forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT.",
+        "For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone.",
+        "You don’t need to connect your inbox. Your dot can only respond to emails and instructions from you.",
+        "To get started, ask your dot to set up an email address, or you can set it up from your dot’s profile on web and desktop.",
+        "Rolling out globally to ChatGPT Pro and Business plans. On Enterprise, email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings.",
+        "Learn more about setting up and using your dot’s email"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3ba9215c0fbb",
+      "zh_title": "為您的 dot 設定專屬電子郵件地址以接收並處理任務",
+      "zh_highlights": [
+        "使用者可為 dot 指派專屬電子郵件地址，透過轉寄郵件串、附件或將其設為副本（CC）來交辦任務。",
+        "針對 ChatGPT Enterprise 用戶，此電子郵件功能在預覽期間預設為關閉，管理員可於後台手動啟用。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Real Estate Agent in ChatGPT",
+      "title": "",
+      "highlights": [
+        "The Real Estate Agent plugin helps residential real estate agents prepare listing and marketing materials, compare properties, organize deal deadlines, and draft client follow-ups. Find Real Estate Agent in Plugins in ChatGPT, or browse the Real Estate collection for related tools.",
+        "Available on web and desktop for ChatGPT Free, Go, Plus, Pro, and ChatGPT Business Standard and Premium. Some workflows require a separate app connection or depend on the tools available in your account."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "0c2b9aef7f87",
+      "zh_title": "推出 Real Estate Agent 插件協助房仲業者處理行銷與行政作業",
+      "zh_highlights": [
+        "Real Estate Agent 插件可協助住宅不動產經紀人準備物件刊登與行銷素材、比較房產、管理交易期限及草擬客戶追蹤信件。",
+        "支援網頁版與桌面版，適用於多種 ChatGPT 個人與企業方案。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Composer predictions for ChatGPT Pro",
+      "title": "",
+      "highlights": [
+        "Composer predictions are now out of beta. After a reply in a chat, you may see a suggested next message based on your current conversation. To add a suggestion to the message box, press Tab on desktop or web, or Space on mobile - you can edit it before sending or write your own message instead.",
+        "Generating suggestions doesn’t cost extra, use credits, or count toward usage limits. Normal limits and billing apply when you send a message."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "09ec30b24f1a",
+      "zh_title": "ChatGPT Pro 的 Composer predictions 功能正式結束預覽",
+      "zh_highlights": [
+        "Composer predictions 功能現已正式推出，會在對話回覆後提供下一步訊息建議。",
+        "桌面或網頁版按下 Tab 鍵、行動版按下空白鍵即可將建議加入訊息框並進行編輯。",
+        "產生建議不需額外費用或消耗額度，僅在發送訊息時計入一般用量限制與計費。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Tax Checkup in ChatGPT",
+      "title": "",
+      "highlights": [
+        "Tax Checkup helps you gather and organize information to prepare for tax season. It estimates what you may owe or get back and explores tax breaks that may apply to you. Start with the information you already have and refine your estimate as you get new details. You can get started without tax documents or a linked bank account.",
+        "Tax Checkup is rolling out in Chat to eligible Free, Go, Plus, and Pro users in the U.S. To start, ask ChatGPT to run a tax checkup.",
+        "Tax Checkup does not file your return or make payments for you. Make sure to check important details against your records, and consult a qualified tax professional if you need advice about your situation.",
+        "For more information, see: Finances in ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "757e831f4c6b",
+      "zh_title": "推出 Tax Checkup 工具協助美國用戶整理報稅資訊",
+      "zh_highlights": [
+        "Tax Checkup 協助用戶收集與組織報稅資訊，並預估應繳稅額或退稅金額以及適用之減免。",
+        "目前正逐步向美國地區符合資格的 Free、Go、Plus 與 Pro 用戶推出。",
+        "此工具不代為申報或付款，用戶須自行核對記錄並於需要時諮詢專業稅務人員。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Edit plugins directly in ChatGPT",
+      "title": "",
+      "highlights": [
+        "You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions. For example, you can open a skill and update a single instruction or correct a detail in a reference file. The visual editor also lets you rename the plugin, change its description, and add or remove skills.",
+        "Learn more about editing plugins."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "5d2745026f09",
+      "zh_title": "支援直接在 ChatGPT 內編輯外掛程式而無需開啟對話",
+      "zh_highlights": [
+        "具備編輯權限的用戶現在可以直接在 ChatGPT 中修改外掛程式。",
+        "視覺化編輯器支援更新單一指令、修正參考檔案、重新命名、更改描述及增刪技能。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland",
+      "title": "",
+      "highlights": [
+        "Dots are available to ChatGPT Plus users aged 18 and older in supported regions. ChatGPT Pro users aged 18 and older can now also use dots in the European Economic Area (EEA), the UK, and Switzerland. Your dot is a proactive assistant in ChatGPT that can keep working between conversations."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "fed0c56dfd18",
+      "zh_title": "Dots 主動式助理擴大開放給支援地區的 Plus 與 Pro 用戶",
+      "zh_highlights": [
+        "滿 18 歲的 ChatGPT Plus 用戶可在支援地區使用 Dots。",
+        "歐洲經濟區 (EEA)、英國和瑞士的滿 18 歲 ChatGPT Pro 用戶現在也可以使用 Dots。",
+        "Dots 是 ChatGPT 中的主動式助理，能在對話之間持續運作。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "An updated ChatGPT mobile experience",
+      "title": "",
+      "highlights": [
+        "We’re also gradually rolling out an updated mobile experience to ChatGPT Plus, Pro, and Business users, including those on iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "cd35d8f7c14f",
+      "zh_title": "推出更新的 ChatGPT 行動版體驗與標籤列自訂功能",
+      "zh_highlights": [
+        "正逐步向 Plus、Pro 與 Business 用戶（包含 iPhone Duo 用戶）推出更新的行動體驗。",
+        "用戶可以將最愛的功能釘選到標籤列，並透過「更多」標籤探索更多功能。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Sign in to websites with 1Password in ChatGPT Work and dots",
+      "title": "",
+      "highlights": [
+        "You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business. If you have a dot, you can also use 1Password when your dot asks you to sign in. When 1Password is offered, you can choose and approve a saved login from your connected 1Password vault. Your password isn’t shown to the AI model. When you’re prompted to sign in, select 1Password."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "07a0c9d0c4a9",
+      "zh_title": "ChatGPT 整合 1Password：企業版工作區安全登入網站",
+      "zh_highlights": [
+        "支援 ChatGPT Plus、Pro 與 Business 方案的 ChatGPT Work 使用 1Password。",
+        "使用者可直接從已連結的 1Password 選擇並核准已儲存的登入資訊。",
+        "密碼不會揭露給 AI 模型，保障企業帳號存取安全。"
+      ],
+      "tags": [
+        "功能更新",
+        "管理員/合規"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Updated Salesforce workflows in ChatGPT (beta)",
+      "title": "",
+      "highlights": [
+        "The updated Salesforce plugin brings more sales, marketing, and revenue operations work into ChatGPT. If your workspace has access, you can use the Salesforce data and workflows your team already works with.",
+        "Sales Cloud. Review deals at risk, prepare for customer meetings, draft follow-ups, and prepare updates to opportunities.",
+        "Marketing Cloud. Draft targeted campaigns for review, assess performance, and identify what to improve.",
+        "Revenue Cloud. Use Salesforce product and pricing data to build or revise quotes and route them through Salesforce for approval.",
+        "Use the Salesforce plugin across ChatGPT, in voice or with your dot. For example, you can talk through what’s changed on an account using voice in ChatGPT, then ask your dot to keep the meeting brief up to date and flag changes in Slack. Access to individual workflows, voice, and dots depends on your plan and workspace settings."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "a7cbfecb902f",
+      "zh_title": "更新版 Salesforce 工作流程（Beta）：串聯業務、行銷與營收作業",
+      "zh_highlights": [
+        "更新版 Salesforce 插件將更多銷售、行銷與營收營運工作帶入 ChatGPT。",
+        "支援 Sales Cloud 檢視風險交易、Prepare 客戶會議及更新機會。",
+        "支援 Marketing Cloud 草擬與評估行銷活動，以及 Revenue Cloud 建立與修訂報價單。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Find movies and showtimes in ChatGPT",
+      "title": "",
+      "highlights": [
+        "ChatGPT can now help you find movies playing nearby, compare theaters and showtimes, and open ticket links on the provider’s website. Ask about a movie, theater, or location to plan your next trip to the movies.",
+        "Movie search is rolling out gradually in the United States on ChatGPT Free, Go, and Plus, and when you’re not signed in. It may not be available to everyone yet. You don’t need to connect to a ticket-provider account to search. Ticket purchases happen on Fandango; ChatGPT does not buy tickets or reserve seats.",
+        "For more information, see Searching the web with ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "1173b45d7c6b",
+      "zh_title": "ChatGPT 新增電影與場次搜尋功能",
+      "zh_highlights": [
+        "ChatGPT 現在可協助尋找附近上映的電影、比較戲院與場次，並開啟供應商網站的購票連結。",
+        "美國地區正在逐步向 ChatGPT Free、Go 與 Plus 以及未登入用戶推出。",
+        "購票作業於 Fandango 進行，ChatGPT 本身不直接購買門票或保留座位。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Buy gift cards directly in ChatGPT",
+      "title": "",
+      "highlights": [
+        "We’re introducing a new way to buy digital gift cards directly in ChatGPT, alongside existing retailer options.",
+        "This is rolling out in the United States on ChatGPT web and desktop. When Buy a gift card appears in Settings, choose an amount and design, then send your gift card. Recipients can redeem their gift card at chatgpt.com/redeem and use the balance for eligible subscription and credit purchases on ChatGPT web.",
+        "Learn how to buy and redeem OpenAI gift cards."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "d83a9d2c8460",
+      "zh_title": "直接在 ChatGPT 購買數位禮品卡",
+      "zh_highlights": [
+        "推出直接在 ChatGPT 內購買數位禮品卡的新方式，適用於 ChatGPT 網頁版與桌面版。",
+        "美國地區使用者可在設定中選擇金額與設計並發送禮品卡。",
+        "收件人可在 chatgpt.com/redeem 兌換餘額，用於購買 ChatGPT 網頁版的符合資格訂閱與點數。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "OpenAI",
+      "source": "ChatGPT Release Notes",
+      "release_date": "2026-12-23",
+      "category": "Find live events in ChatGPT",
+      "title": "",
+      "highlights": [
+        "ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. Search for events in a city or at a venue, review the event details, and follow a ticket-provider link to buy tickets on the provider’s website. Live event results or ticket links do not reserve a ticket; purchases must be completed to secure a ticket.",
+        "Live event search is rolling out gradually in the United States for paid and free ChatGPT users, excluding Teams, Business, and Enterprise.",
+        "For more information, see Searching the web with ChatGPT."
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "fetched_at": "2026-12-23",
+      "id": "3e129ebb19a6",
+      "zh_title": "ChatGPT 推出即時活動搜尋功能",
+      "zh_highlights": [
+        "ChatGPT 可協助探索演唱會、體育賽事、喜劇與戲劇等即時活動。",
+        "使用者可搜尋特定城市或場地的活動細節，並透過供應商連結前往購買。",
+        "美國地區的付費與免費 ChatGPT 用戶（不含 Teams、Business 與 Enterprise）正逐步推出。"
+      ],
+      "tags": [
+        "功能更新"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2026-12-23"
+    },
+    {
       "vendor": "Google (Gemini)",
       "source": "Gemini Blog",
       "release_date": "2026-12-23",
@@ -5314,10 +5314,11 @@
         "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 78 78 views 1 1 kudo 2 2 replies",
         "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 79 79 views 1 1 kudo 2 2 replies",
         "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 81 81 views 1 1 kudo 2 2 replies",
-        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 82 82 views 1 1 kudo 2 2 replies"
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 82 82 views 1 1 kudo 2 2 replies",
+        "Copilot It’s been three days since Copilot stopped generating images for me.” Ilhem Copper Contributor Dec 14 2026 Microsoft Copilot 83 83 views 1 1 kudo 2 2 replies"
       ],
       "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/copilot/4581943",
-      "fetched_at": "2026-12-30",
+      "fetched_at": "2027-01-01",
       "id": "38d487fe15e8",
       "zh_title": "Copilot 無法生成圖片問題已持續三天",
       "ai_summary": "有使用者反映 Microsoft Copilot 無法正常產生圖片的問題已經持續了三天。",
