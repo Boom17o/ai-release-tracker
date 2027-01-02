@@ -1,7 +1,127 @@
 {
-  "updated_at": "2027-01-01 12:45",
-  "total_count": 386,
+  "updated_at": "2027-01-02 12:12",
+  "total_count": 391,
   "items": [
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2027-01-02",
+      "category": "文章快訊",
+      "title": "White Faded Borders, Incomplete Edges and Unwanted Vignette Effect",
+      "highlights": [
+        "Hello Microsoft Copilot Community, I would like to report a recurring image generation issue in Microsoft Copilot and request technical guidance from the community and, if possible, the Microsof..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/white-faded-borders-incomplete-edges-and-unwanted-vignette-effect/4587265",
+      "fetched_at": "2027-01-02",
+      "id": "4d47fd36ae42",
+      "zh_title": "Microsoft Copilot 影像生成的邊緣淡出與暈影異常",
+      "ai_summary": "有使用者回報 Microsoft Copilot 在進行影像生成時，持續出現白色淡化邊緣、邊框不完整以及非預期的暈影效果等問題。",
+      "zh_highlights": [
+        "有使用者回報 Microsoft Copilot 在進行影像生成時，持續出現白色淡化邊緣、邊框不完整以及非預期的暈影效果等問題。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "特定應用",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Copilot",
+        "影像生成",
+        "異常"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2027-01-02",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2027-01-02",
+      "category": "文章快訊",
+      "title": "How do I block Business Central data from being queried in Copilot Cowork",
+      "highlights": [
+        "Hi all, We have been trying to block Business Central data from being pulled into Copilot Cowork for a couple of weeks and haven't had much luck. We have tried blocking a few things to no avail sin..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/how-do-i-block-business-central-data-from-being-queried-in-copilot-cowork/4587110",
+      "fetched_at": "2027-01-02",
+      "id": "868a41ecbd22",
+      "zh_title": "如何在 Copilot Cowork 中封鎖 Business Central 資料查詢",
+      "ai_summary": "有企業用戶嘗試封鎖 Business Central 資料被納入 Copilot Cowork 查詢，但經過幾週的嘗試與封鎖仍無法成功。",
+      "zh_highlights": [
+        "有企業用戶嘗試封鎖 Business Central 資料被納入 Copilot Cowork 查詢，但經過幾週的嘗試與封鎖仍無法成功。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "IT/管理員",
+      "severity": "中",
+      "action_suggestion": "建議通知IT或治理單位",
+      "tags": [
+        "Copilot Cowork",
+        "Business Central",
+        "資料治理"
+      ],
+      "priority": "medium",
+      "ai_enriched_at": "2027-01-02",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2027-01-02",
+      "category": "文章快訊",
+      "title": "Build a reliable, system-specific knowledge environment for Copilot? (60–100 technical documents)",
+      "highlights": [
+        "Hello, I'm looking for advice from people who have experimented with Microsoft Copilot for knowledge-intensive engineering work, particularly in relatively small, well-defined technical domains. My..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/build-a-reliable-system-specific-knowledge-environment-for-copilot-60%E2%80%93100-techni/4586745",
+      "fetched_at": "2027-01-02",
+      "id": "345ec06f6a57",
+      "zh_title": "建立適用於 Copilot 且具備可靠性的系統專屬知識環境",
+      "ai_summary": "有技術人員尋求建議，探討如何利用 Microsoft Copilot 針對 60 到 100 份技術文件等小型且明確的領域，建立可靠的知識環境。",
+      "zh_highlights": [
+        "有技術人員尋求建議，探討如何利用 Microsoft Copilot 針對 60 到 100 份技術文件等小型且明確的領域，建立可靠的知識環境。"
+      ],
+      "ai_category": "一般討論",
+      "impact_scope": "IT/管理員",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "知識庫",
+        "技術文件",
+        "Copilot"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2027-01-02",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot Studio FAQ / Discussions",
+      "release_date": "2027-01-02",
+      "category": "文章快訊",
+      "title": "PowerPoint Generation with Custom Brand Kit in Copilot Studio",
+      "highlights": [
+        "Hi Microsoft Community, Is it possible to generate PowerPoint presentations directly from a custom Copilot Studio agent while applying an organization's existing Brand Kit (templates, layouts, fonts..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/copilot-studio/powerpoint-generation-with-custom-brand-kit-in-copilot-studio/4586915",
+      "fetched_at": "2027-01-02",
+      "id": "63529dc95e76",
+      "zh_title": "在 Copilot Studio 中使用自訂品牌套件進行 PowerPoint 生成",
+      "ai_summary": "有社群成員詢問是否能直接透過自訂的 Copilot Studio Agent 生成 PowerPoint 簡報，並套用組織現有的品牌套件。",
+      "zh_highlights": [
+        "有社群成員詢問是否能直接透過自訂的 Copilot Studio Agent 生成 PowerPoint 簡報，並套用組織現有的品牌套件。"
+      ],
+      "ai_category": "功能更新",
+      "impact_scope": "Copilot Studio 開發者",
+      "severity": "低",
+      "action_suggestion": "可列入推廣宣導",
+      "tags": [
+        "Copilot Studio",
+        "PowerPoint",
+        "品牌套件"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2027-01-02",
+      "ai_prompt_version": "v3-triage-5sec"
+    },
     {
       "vendor": "Microsoft 365 Copilot",
       "source": "Copilot FAQ / Discussions",
@@ -6382,6 +6502,36 @@
       ],
       "priority": "medium",
       "ai_enriched_at": "2026-12-23"
+    },
+    {
+      "vendor": "Microsoft 365 Copilot",
+      "source": "Copilot FAQ / Discussions",
+      "release_date": "2026-12",
+      "category": "文章快訊",
+      "title": "Has Copilot Email Search Been Removed for Microsoft 365 Family Users?",
+      "highlights": [
+        "Hello Microsoft Copilot Community, I am a Microsoft 365 Family subscriber using a personal Microsoft account. Until December 2026, I was able to use Copilot to search my Outlook mailbox, locate spe..."
+      ],
+      "url": "https://techcommunity.microsoft.com/discussions/microsoft-copilot/has-copilot-email-search-been-removed-for-microsoft-365-family-users/4587171",
+      "fetched_at": "2027-01-02",
+      "id": "de2a14c9298c",
+      "zh_title": "Microsoft 365 專業版/家庭版用戶的 Copilot 電子郵件搜尋功能移除疑慮",
+      "ai_summary": "有 Microsoft 365 傳統家庭版訂閱者反映，原本可用的 Copilot 信箱搜尋功能似乎已被移除或無法使用。",
+      "zh_highlights": [
+        "有 Microsoft 365 傳統家庭版訂閱者反映，原本可用的 Copilot 信箱搜尋功能似乎已被移除或無法使用。"
+      ],
+      "ai_category": "異常災情",
+      "impact_scope": "特定應用",
+      "severity": "低",
+      "action_suggestion": "先觀察",
+      "tags": [
+        "Outlook",
+        "郵件搜尋",
+        "異常"
+      ],
+      "priority": "low",
+      "ai_enriched_at": "2027-01-02",
+      "ai_prompt_version": "v3-triage-5sec"
     },
     {
       "vendor": "Microsoft 365 Copilot",
